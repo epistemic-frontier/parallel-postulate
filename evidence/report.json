@@ -1,0 +1,5673 @@
+{
+  "added": 363,
+  "added_axioms": 0,
+  "artifact_sha256": "16885b0e3426a845c94d5e518449f9d2c1b4c676aa5c3901bf9cb28a15ce48ec",
+  "bytes": 53125334,
+  "endpoints": {
+    "ppflatne": {
+      "ax_labels": [
+        "ax-1",
+        "ax-10",
+        "ax-11",
+        "ax-12",
+        "ax-1cn",
+        "ax-1ne0",
+        "ax-1rid",
+        "ax-2",
+        "ax-3",
+        "ax-4",
+        "ax-5",
+        "ax-6",
+        "ax-7",
+        "ax-8",
+        "ax-9",
+        "ax-addass",
+        "ax-addcl",
+        "ax-addrcl",
+        "ax-cnex",
+        "ax-cnre",
+        "ax-distr",
+        "ax-ext",
+        "ax-gen",
+        "ax-i2m1",
+        "ax-icn",
+        "ax-inf2",
+        "ax-mp",
+        "ax-mulass",
+        "ax-mulcl",
+        "ax-mulcom",
+        "ax-mulrcl",
+        "ax-nul",
+        "ax-pow",
+        "ax-pr",
+        "ax-pre-ltadd",
+        "ax-pre-lttri",
+        "ax-pre-lttrn",
+        "ax-pre-mulgt0",
+        "ax-pre-sup",
+        "ax-rep",
+        "ax-resscn",
+        "ax-rnegex",
+        "ax-rrecex",
+        "ax-sep",
+        "ax-un"
+      ],
+      "axiom_and_definition_count": 349,
+      "disjoint": [],
+      "hypotheses": [],
+      "project_proofs_including_self": 5,
+      "statement": "|- ( TarskiG i^i TarskiGE ) =/= (/)"
+    },
+    "ppindep": {
+      "ax_labels": [
+        "ax-1",
+        "ax-10",
+        "ax-11",
+        "ax-12",
+        "ax-13",
+        "ax-1cn",
+        "ax-1ne0",
+        "ax-1rid",
+        "ax-2",
+        "ax-3",
+        "ax-4",
+        "ax-5",
+        "ax-6",
+        "ax-7",
+        "ax-8",
+        "ax-9",
+        "ax-addass",
+        "ax-addcl",
+        "ax-addrcl",
+        "ax-cnex",
+        "ax-cnre",
+        "ax-distr",
+        "ax-ext",
+        "ax-gen",
+        "ax-i2m1",
+        "ax-icn",
+        "ax-inf2",
+        "ax-mp",
+        "ax-mulass",
+        "ax-mulcl",
+        "ax-mulcom",
+        "ax-mulrcl",
+        "ax-nul",
+        "ax-pow",
+        "ax-pr",
+        "ax-pre-ltadd",
+        "ax-pre-lttri",
+        "ax-pre-lttrn",
+        "ax-pre-mulgt0",
+        "ax-pre-sup",
+        "ax-rep",
+        "ax-resscn",
+        "ax-rnegex",
+        "ax-rrecex",
+        "ax-sep",
+        "ax-un"
+      ],
+      "axiom_and_definition_count": 358,
+      "disjoint": [],
+      "hypotheses": [],
+      "project_proofs_including_self": 320,
+      "statement": "|- ( ( TarskiG i^i TarskiGE ) =/= (/) /\\ ( TarskiG \\ TarskiGE ) =/= (/) )"
+    },
+    "ppnegative": {
+      "ax_labels": [
+        "ax-1",
+        "ax-10",
+        "ax-11",
+        "ax-12",
+        "ax-13",
+        "ax-1cn",
+        "ax-1ne0",
+        "ax-1rid",
+        "ax-2",
+        "ax-3",
+        "ax-4",
+        "ax-5",
+        "ax-6",
+        "ax-7",
+        "ax-8",
+        "ax-9",
+        "ax-addass",
+        "ax-addcl",
+        "ax-addrcl",
+        "ax-cnex",
+        "ax-cnre",
+        "ax-distr",
+        "ax-ext",
+        "ax-gen",
+        "ax-i2m1",
+        "ax-icn",
+        "ax-inf2",
+        "ax-mp",
+        "ax-mulass",
+        "ax-mulcl",
+        "ax-mulcom",
+        "ax-mulrcl",
+        "ax-nul",
+        "ax-pow",
+        "ax-pr",
+        "ax-pre-ltadd",
+        "ax-pre-lttri",
+        "ax-pre-lttrn",
+        "ax-pre-mulgt0",
+        "ax-pre-sup",
+        "ax-rep",
+        "ax-resscn",
+        "ax-rnegex",
+        "ax-rrecex",
+        "ax-sep",
+        "ax-un"
+      ],
+      "axiom_and_definition_count": 358,
+      "disjoint": [],
+      "hypotheses": [],
+      "project_proofs_including_self": 315,
+      "statement": "|- ( TarskiG \\ TarskiGE ) =/= (/)"
+    }
+  },
+  "metamath_exe": "pass",
+  "mmverify": "pass",
+  "proof_session": "pass",
+  "proofs": 48981,
+  "rejected_truncations": {
+    "ppdiskxy": "final_stack_size",
+    "ppflatne": "final_stack_size",
+    "ppmraw": "final_stack_size",
+    "ppnegax": "final_stack_size",
+    "pprayex": "final_stack_size",
+    "ppsepno": "final_stack_size"
+  },
+  "rpn_steps": 136958,
+  "set_mm_787": "model separation verified locally",
+  "theorems": {
+    "ppafcancel": {
+      "contract_sha256": "7d1b6efcd7249cbc92cbb3966c46562f6991948fee56ee74981d299a45842a88",
+      "essential": [
+        "ppafcancel.r1",
+        "ppafcancel.r2",
+        "ppafcancel.r3",
+        "ppafcancel.r4",
+        "ppafcancel.r5",
+        "ppafcancel.r6",
+        "ppafcancel.r7",
+        "ppafcancel.r8",
+        "ppafcancel.r9",
+        "ppafcancel.nz",
+        "ppafcancel.val"
+      ],
+      "module": "normalize",
+      "needs": [
+        "ppcvxmul"
+      ],
+      "steps": 334
+    },
+    "ppaffdisk": {
+      "contract_sha256": "7ad854c4e17400aa6fdf842e69cdcfadded51cec85c4e8a2b7a5520e4ff42c32",
+      "essential": [
+        "ppaffdisk.p",
+        "ppaffdisk.d",
+        "ppaffdisk.m1",
+        "ppaffdisk.m2",
+        "ppaffdisk.m3",
+        "ppaffdisk.m4",
+        "ppaffdisk.r1",
+        "ppaffdisk.r2",
+        "ppaffdisk.aff"
+      ],
+      "module": "affine",
+      "needs": [
+        "ppaffpol",
+        "ppdisk1red",
+        "ppdisk2red"
+      ],
+      "steps": 610
+    },
+    "ppaffheight": {
+      "contract_sha256": "043ad5d061f9751182c9e340f3249ed36aadb8d4b7655d48840af18bccdf7d0d",
+      "essential": [
+        "ppaffheight.p",
+        "ppaffheight.d",
+        "ppaffheight.m1",
+        "ppaffheight.m2",
+        "ppaffheight.m3",
+        "ppaffheight.m4",
+        "ppaffheight.ne",
+        "ppaffheight.r1",
+        "ppaffheight.r2",
+        "ppaffheight.aff"
+      ],
+      "module": "move",
+      "needs": [
+        "ppafcancel",
+        "ppaffdisk",
+        "pplifthpos",
+        "pplifthre",
+        "ppliftmre",
+        "ppliftpair"
+      ],
+      "steps": 868
+    },
+    "ppaffmove": {
+      "contract_sha256": "3caca747fda781a647748e762b44ae2534b00cfe63cf565bc1aa08c0d6511b63",
+      "essential": [
+        "ppaffmove.p",
+        "ppaffmove.d",
+        "ppaffmove.m1",
+        "ppaffmove.m2",
+        "ppaffmove.m3",
+        "ppaffmove.m4",
+        "ppaffmove.ne",
+        "ppaffmove.r1",
+        "ppaffmove.r2",
+        "ppaffmove.aff"
+      ],
+      "module": "move",
+      "needs": [
+        "ppaffheight",
+        "ppafsolve",
+        "pplifthpos",
+        "pplifthre",
+        "ppliftmre",
+        "ppweightpos"
+      ],
+      "steps": 332
+    },
+    "ppaffpol": {
+      "contract_sha256": "3ce61bdacbc0185e09fb685ab9cb07ae89a62a6e1d8adb86b40ce8db8b963568",
+      "essential": [
+        "ppaffpol.r1",
+        "ppaffpol.r2",
+        "ppaffpol.r3",
+        "ppaffpol.r4",
+        "ppaffpol.r5",
+        "ppaffpol.r6",
+        "ppaffpol.r7",
+        "ppaffpol.r8",
+        "ppaffpol.st"
+      ],
+      "module": "affine",
+      "needs": [
+        "ppaffsub",
+        "ppcvxadd",
+        "ppcvxmul"
+      ],
+      "steps": 516
+    },
+    "ppaffqx": {
+      "contract_sha256": "b6246d536df5e6d07cb64e894980c57b60d0d8a8eef6ccd7ed8d62fb108df5bb",
+      "essential": [
+        "ppaffqx.p",
+        "ppaffqx.d",
+        "ppaffqx.m1",
+        "ppaffqx.m2",
+        "ppaffqx.m3",
+        "ppaffqx.ne",
+        "ppaffqx.r1",
+        "ppaffqx.r2",
+        "ppaffqx.aff"
+      ],
+      "module": "chain",
+      "needs": [
+        "ppaffmove",
+        "ppbetare",
+        "ppliftm1",
+        "ppliftmcom"
+      ],
+      "steps": 1123
+    },
+    "ppaffqy": {
+      "contract_sha256": "0dffac43bf53594970cdaaaa639d1016c737973843a7a3bc8a71c277502bcb5f",
+      "essential": [
+        "ppaffqy.p",
+        "ppaffqy.d",
+        "ppaffqy.m1",
+        "ppaffqy.m2",
+        "ppaffqy.m3",
+        "ppaffqy.ne",
+        "ppaffqy.r1",
+        "ppaffqy.r2",
+        "ppaffqy.aff"
+      ],
+      "module": "chain",
+      "needs": [
+        "ppaffmove",
+        "ppalphare",
+        "ppliftm1",
+        "ppliftmcom"
+      ],
+      "steps": 963
+    },
+    "ppaffqz": {
+      "contract_sha256": "cc86f40c0c9629b22870eb1b99d50819d7226aa34226943142ac8759da49d59f",
+      "essential": [
+        "ppaffqz.p",
+        "ppaffqz.d",
+        "ppaffqz.m1",
+        "ppaffqz.m2",
+        "ppaffqz.m3",
+        "ppaffqz.ne",
+        "ppaffqz.r1",
+        "ppaffqz.r2",
+        "ppaffqz.aff"
+      ],
+      "module": "chain",
+      "needs": [
+        "ppaffmove",
+        "ppliftm1"
+      ],
+      "steps": 168
+    },
+    "ppaffsub": {
+      "contract_sha256": "1b0898217c9204da126d2b39d2d20f2deb79bf8b649482f6059d2cbefdfa973a",
+      "essential": [
+        "ppaffsub.r1",
+        "ppaffsub.r2",
+        "ppaffsub.r3",
+        "ppaffsub.r4",
+        "ppaffsub.st"
+      ],
+      "module": "affine",
+      "needs": [
+        "pprayconst"
+      ],
+      "steps": 367
+    },
+    "ppafquot": {
+      "contract_sha256": "b90413ce3f736c22314bb65d38800c5d0128a81317588d3c5c26c09559880ef6",
+      "essential": [
+        "ppafquot.r1",
+        "ppafquot.r2",
+        "ppafquot.r3",
+        "ppafquot.nz"
+      ],
+      "module": "normalize",
+      "needs": [],
+      "steps": 59
+    },
+    "ppafsolve": {
+      "contract_sha256": "1095ce4bd7f331a1ff0e4942f2ba018e76178ae527a7e4a0633f057a1c10e341",
+      "essential": [
+        "ppafsolve.r1",
+        "ppafsolve.r2",
+        "ppafsolve.r3",
+        "ppafsolve.r4",
+        "ppafsolve.r5",
+        "ppafsolve.r6",
+        "ppafsolve.nz",
+        "ppafsolve.val"
+      ],
+      "module": "normalize",
+      "needs": [
+        "ppafquot",
+        "ppiso"
+      ],
+      "steps": 128
+    },
+    "ppalphare": {
+      "contract_sha256": "827eae01c10ee71fb3a40c7ff101485ef4f075c8bd193cd4ab7b98c19b43e55b",
+      "essential": [
+        "ppalphare.p",
+        "ppalphare.d",
+        "ppalphare.m1",
+        "ppalphare.m2",
+        "ppalphare.m3",
+        "ppalphare.ne",
+        "ppalphare.r1",
+        "ppalphare.r2",
+        "ppalphare.aff"
+      ],
+      "module": "move",
+      "needs": [
+        "pplifthpos",
+        "pplifthre",
+        "ppweightpos"
+      ],
+      "steps": 187
+    },
+    "ppanti": {
+      "contract_sha256": "0c9e1d2dc5b525cd4201143fca839aed6bc9242a3004dae89e477ef5722f1f81",
+      "essential": [
+        "ppanti.p",
+        "ppanti.i",
+        "ppanti.base",
+        "ppanti.itv"
+      ],
+      "module": "klein",
+      "needs": [
+        "ppdiskpu",
+        "ppdiskpv",
+        "ppdiskpx",
+        "ppdiskpy",
+        "ppdiskpz",
+        "ppdiskxu",
+        "ppfail",
+        "ppmid1",
+        "ppmid2",
+        "ppnegax"
+      ],
+      "steps": 226
+    },
+    "ppantistruct": {
+      "contract_sha256": "92e89ebdf273257874ca802b3f80aaf6c05a60cee7da9f781c93aaae0d2abe85",
+      "essential": [
+        "ppstructure.p",
+        "ppstructure.i"
+      ],
+      "module": "klein",
+      "needs": [
+        "ppanti",
+        "ppdiskex",
+        "ppmbase",
+        "ppmiex",
+        "ppmitv"
+      ],
+      "steps": 224
+    },
+    "ppasch7all": {
+      "contract_sha256": "eb95c9561c13cb7e8ca8f31ab0443f21f575ddc222984f036ba7277ded4853ef",
+      "essential": [
+        "ppasch7all.p",
+        "ppasch7all.i"
+      ],
+      "module": "paschfinal",
+      "needs": [
+        "ppasch7d"
+      ],
+      "steps": 649
+    },
+    "ppasch7closed": {
+      "contract_sha256": "0e7d49b0b98a9698ca6992e92daa1a45054f07d4985d8a65b68cb0988a74abac",
+      "essential": [],
+      "module": "paschfinal",
+      "needs": [
+        "ppasch7all"
+      ],
+      "steps": 388
+    },
+    "ppasch7d": {
+      "contract_sha256": "c2eff93884bcd17aaad32469de09e332f83473adfe0b4002c69ae8bc34159b8d",
+      "essential": [
+        "ppasch7d.p",
+        "ppasch7d.i",
+        "ppasch7d.1",
+        "ppasch7d.2",
+        "ppasch7d.3",
+        "ppasch7d.4",
+        "ppasch7d.5"
+      ],
+      "module": "paschfinal",
+      "needs": [
+        "ppaschred",
+        "ppdiskcvxd"
+      ],
+      "steps": 586
+    },
+    "ppaschcoef": {
+      "contract_sha256": "051633d47ee93cea51fca5fe1191d336adb0591628c2bd440d2649bc77b156b3",
+      "essential": [
+        "ppaschcoef.1",
+        "ppaschcoef.2",
+        "ppaschcoef.3",
+        "ppaschcoef.4",
+        "ppaschcoef.5",
+        "ppaschcoef.6",
+        "ppaschcoef.7",
+        "ppaschcoef.8",
+        "ppaschcoef.9",
+        "ppaschcoef.10"
+      ],
+      "module": "pasch",
+      "needs": [
+        "ppaschw"
+      ],
+      "steps": 95
+    },
+    "ppaschcoord": {
+      "contract_sha256": "684f4a050e402e0ef0bad097aae70c041c59b90cd150dc90643d61924e37e26c",
+      "essential": [
+        "ppaschcoord.1",
+        "ppaschcoord.2",
+        "ppaschcoord.3",
+        "ppaschcoord.4",
+        "ppaschcoord.5",
+        "ppaschcoord.6",
+        "ppaschcoord.7",
+        "ppaschcoord.8",
+        "ppaschcoord.9",
+        "ppaschcoord.10",
+        "ppaschcoord.11",
+        "ppaschcoord.12",
+        "ppaschcoord.13",
+        "ppaschcoord.14",
+        "ppaschcoord.15",
+        "ppaschcoord.16",
+        "ppaschcoord.17",
+        "ppaschcoord.18",
+        "ppaschcoord.19",
+        "ppaschcoord.20"
+      ],
+      "module": "pasch",
+      "needs": [
+        "ppaschsub"
+      ],
+      "steps": 1690
+    },
+    "ppaschh": {
+      "contract_sha256": "71b9a2adf55df1308895e116178b4da2be19df72342defef9c4b8f29c8cad5c2",
+      "essential": [
+        "ppaschh.p",
+        "ppaschh.i",
+        "ppaschh.cvx",
+        "ppaschh.1",
+        "ppaschh.2",
+        "ppaschh.3",
+        "ppaschh.4",
+        "ppaschh.5",
+        "ppaschh.6",
+        "ppaschh.7"
+      ],
+      "module": "paschred",
+      "needs": [
+        "ppaschm"
+      ],
+      "steps": 1293
+    },
+    "ppaschins": {
+      "contract_sha256": "2af20758db9f3fbf6068d6dd7324b1a1e54d9c2a8d2de107d33d80b9e6894dd0",
+      "essential": [
+        "ppaschins.1",
+        "ppaschins.2",
+        "ppaschins.3"
+      ],
+      "module": "paschdisk",
+      "needs": [
+        "ppaschmat"
+      ],
+      "steps": 360
+    },
+    "ppaschintro": {
+      "contract_sha256": "7af9b1af8f5b58a51c42dd4a7c3045385707d6c856ad80bc8e87ebeaa8763cd2",
+      "essential": [
+        "ppaschintro.i",
+        "ppaschintro.1",
+        "ppaschintro.2",
+        "ppaschintro.3",
+        "ppaschintro.4",
+        "ppaschintro.5",
+        "ppaschintro.6",
+        "ppaschintro.7",
+        "ppaschintro.8",
+        "ppaschintro.9"
+      ],
+      "module": "paschdisk",
+      "needs": [
+        "ppaschins",
+        "ppitv"
+      ],
+      "steps": 198
+    },
+    "ppaschm": {
+      "contract_sha256": "9700c5efeaccfdd1ccf4165b37c854226b31816b0e73844acc7bbdf967cc8ebe",
+      "essential": [
+        "ppaschm.p",
+        "ppaschm.i",
+        "ppaschm.cvx",
+        "ppaschm.1",
+        "ppaschm.2",
+        "ppaschm.3",
+        "ppaschm.4",
+        "ppaschm.5",
+        "ppaschm.6",
+        "ppaschm.7",
+        "ppaschm.8",
+        "ppaschm.9"
+      ],
+      "module": "paschred",
+      "needs": [
+        "ppaschr"
+      ],
+      "steps": 1431
+    },
+    "ppaschmat": {
+      "contract_sha256": "10463812f8c38f29eea61555938790475e1c91e512399b0136896986d1e6383b",
+      "essential": [
+        "ppaschmat.1",
+        "ppaschmat.2"
+      ],
+      "module": "paschdisk",
+      "needs": [],
+      "steps": 400
+    },
+    "ppaschr": {
+      "contract_sha256": "50d73e936e592ce47fa5d310d881c5286bf9c6554cc0102aef8ddd7ceee00bfa",
+      "essential": [
+        "ppaschr.p",
+        "ppaschr.i",
+        "ppaschr.cvx",
+        "ppaschr.1",
+        "ppaschr.2",
+        "ppaschr.3",
+        "ppaschr.4",
+        "ppaschr.5",
+        "ppaschr.6",
+        "ppaschr.7",
+        "ppaschr.8",
+        "ppaschr.9",
+        "ppaschr.10",
+        "ppaschr.11"
+      ],
+      "module": "paschred",
+      "needs": [
+        "ppaschcoef",
+        "ppaschwit"
+      ],
+      "steps": 2029
+    },
+    "ppaschred": {
+      "contract_sha256": "6183dcc90a5b177ca2c48c3634f59780c98f34cbc22652d5da20186068ce619e",
+      "essential": [
+        "ppaschred.p",
+        "ppaschred.i",
+        "ppaschred.cvx",
+        "ppaschred.1",
+        "ppaschred.2",
+        "ppaschred.3",
+        "ppaschred.4",
+        "ppaschred.5"
+      ],
+      "module": "paschred",
+      "needs": [
+        "ppaschh",
+        "ppaschren",
+        "ppdiskex",
+        "ppitv"
+      ],
+      "steps": 2545
+    },
+    "ppaschren": {
+      "contract_sha256": "9d2a82f237cbe20922f22946e8fcfce740ae329b6cefe7d8f933eda5c3d4137f",
+      "essential": [],
+      "module": "paschdisk",
+      "needs": [
+        "ppaschmat"
+      ],
+      "steps": 252
+    },
+    "ppaschsub": {
+      "contract_sha256": "07ebc4848f7399caaa56c7eb53b3028f53de615987c1cad13b38271b49cf42bf",
+      "essential": [
+        "ppaschw.1",
+        "ppaschw.2",
+        "ppaschw.3",
+        "ppaschw.4",
+        "ppaschw.5"
+      ],
+      "module": "pasch",
+      "needs": [],
+      "steps": 36
+    },
+    "ppaschunit": {
+      "contract_sha256": "dbb6bad9812fbe3b12b56d016c4e9f581ec8f836dc178db560649b3c6684419b",
+      "essential": [
+        "ppaschunit.1"
+      ],
+      "module": "pasch",
+      "needs": [],
+      "steps": 194
+    },
+    "ppaschw": {
+      "contract_sha256": "66ff8fc77ebc624dc2aff821b68dbe899f1ecf626a6f121491523712dd90b1b5",
+      "essential": [
+        "ppaschw.1",
+        "ppaschw.2",
+        "ppaschw.3",
+        "ppaschw.4",
+        "ppaschw.5"
+      ],
+      "module": "pasch",
+      "needs": [],
+      "steps": 67
+    },
+    "ppaschwit": {
+      "contract_sha256": "8a15eec8ee24d0c0a3d47fbff5d5a64fa8b91de0d4899885546e6f71060ca395",
+      "essential": [
+        "ppaschwit.p",
+        "ppaschwit.i",
+        "ppaschwit.1",
+        "ppaschwit.2",
+        "ppaschwit.3",
+        "ppaschwit.4",
+        "ppaschwit.5",
+        "ppaschwit.6",
+        "ppaschwit.7",
+        "ppaschwit.8",
+        "ppaschwit.9",
+        "ppaschwit.10",
+        "ppaschwit.11",
+        "ppaschwit.12",
+        "ppaschwit.13",
+        "ppaschwit.14",
+        "ppaschwit.15"
+      ],
+      "module": "paschwit",
+      "needs": [
+        "ppaschcoord",
+        "ppaschintro",
+        "ppaschunit",
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskex"
+      ],
+      "steps": 4430
+    },
+    "ppbetann": {
+      "contract_sha256": "58f0390da777a8870b61bd44f7e705a3a952b2ada8a8379bde68b58b7219c02c",
+      "essential": [
+        "ppbetann.p",
+        "ppbetann.d",
+        "ppbetann.m1",
+        "ppbetann.m2",
+        "ppbetann.m3",
+        "ppbetann.ne",
+        "ppbetann.r1",
+        "ppbetann.r2",
+        "ppbetann.aff"
+      ],
+      "module": "move",
+      "needs": [
+        "pplifthpos",
+        "pplifthre",
+        "ppweightpos"
+      ],
+      "steps": 371
+    },
+    "ppbetare": {
+      "contract_sha256": "a4bfb79fb9ce1e17ba9eb6ffef037acaee1c9f4fccf175e29e47ffee044b74b8",
+      "essential": [
+        "ppbetare.p",
+        "ppbetare.d",
+        "ppbetare.m1",
+        "ppbetare.m2",
+        "ppbetare.m3",
+        "ppbetare.ne",
+        "ppbetare.r1",
+        "ppbetare.r2",
+        "ppbetare.aff"
+      ],
+      "module": "move",
+      "needs": [
+        "pplifthpos",
+        "pplifthre",
+        "ppweightpos"
+      ],
+      "steps": 217
+    },
+    "ppbt2": {
+      "contract_sha256": "71872bb7afb2284a97a8e573751be7a247d5e3ba5f9b83870aeb2a436c014065",
+      "essential": [
+        "ppbt2.a",
+        "ppbt2.b",
+        "ppbt2.z"
+      ],
+      "module": "bt2",
+      "needs": [
+        "ppflatbase"
+      ],
+      "steps": 855
+    },
+    "ppbt2w": {
+      "contract_sha256": "a0742372c52ab7b4ae23c3cd66ab364c9befe07abe027161bf02f3f766e761ed",
+      "essential": [
+        "ppbt2.a",
+        "ppbt2.b",
+        "ppbt2.z"
+      ],
+      "module": "bt2",
+      "needs": [
+        "ppbt2",
+        "ppwtbi"
+      ],
+      "steps": 162
+    },
+    "ppbuild": {
+      "contract_sha256": "92b5ea04f5724f42cd21803858791c371dc26463dd650b6f8ce5e21e3e36c7f0",
+      "essential": [
+        "ppbuild.p",
+        "ppbuild.d",
+        "ppbuild.i",
+        "ppbuild.1",
+        "ppbuild.2",
+        "ppbuild.3",
+        "ppbuild.4",
+        "ppbuild.5"
+      ],
+      "module": "build",
+      "needs": [
+        "ppdiskdge",
+        "ppdiskdgt",
+        "ppdiskdre",
+        "ppliftmge",
+        "ppliftmre",
+        "ppliftms",
+        "ppmbuildray",
+        "ppxdacl",
+        "ppxdapos",
+        "ppxdnorm",
+        "ppxdpair",
+        "ppxdtcl",
+        "ppxdtge"
+      ],
+      "steps": 567
+    },
+    "ppbuilditv": {
+      "contract_sha256": "bd774e5c7d5bed3b9e489d7b0b40f549f030564a34111737b9d641026fb56f44",
+      "essential": [
+        "ppbuilditv.p",
+        "ppbuilditv.i",
+        "ppbuilditv.1",
+        "ppbuilditv.2",
+        "ppbuilditv.3",
+        "ppbuilditv.4",
+        "ppbuilditv.5",
+        "ppbuilditv.6",
+        "ppbuilditv.7",
+        "ppbuilditv.8",
+        "ppbuilditv.9",
+        "ppbuilditv.10",
+        "ppbuilditv.11"
+      ],
+      "module": "builditv",
+      "needs": [
+        "ppaschintro",
+        "ppbuildscalar",
+        "ppbuildwt",
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskex",
+        "ppproj1",
+        "ppproj2"
+      ],
+      "steps": 238
+    },
+    "ppbuildmul": {
+      "contract_sha256": "cd3e8c1350658d0f8232f3963ca0ca7a6f73ff801b52363190eee8ff5fee55c7",
+      "essential": [
+        "ppbuildmul.1",
+        "ppbuildmul.2",
+        "ppbuildmul.3",
+        "ppbuildmul.4"
+      ],
+      "module": "builditv",
+      "needs": [],
+      "steps": 79
+    },
+    "ppbuildscalar": {
+      "contract_sha256": "54fa54b4561a270411d2f1a00ee310d1a571fc45e9c554ce58a19ef693600858",
+      "essential": [
+        "ppbuildscalar.1",
+        "ppbuildscalar.2",
+        "ppbuildscalar.3",
+        "ppbuildscalar.4",
+        "ppbuildscalar.5",
+        "ppbuildscalar.6",
+        "ppbuildscalar.7",
+        "ppbuildscalar.8"
+      ],
+      "module": "builditv",
+      "needs": [
+        "ppbuildmul"
+      ],
+      "steps": 534
+    },
+    "ppbuildwt": {
+      "contract_sha256": "569eb359b608088b657584c757bfe7ac47eab1c9e32af717ac5bd5afd1c2439b",
+      "essential": [
+        "ppbuildwt.1",
+        "ppbuildwt.2",
+        "ppbuildwt.3",
+        "ppbuildwt.4",
+        "ppbuildwt.5",
+        "ppbuildwt.6",
+        "ppbuildwt.7"
+      ],
+      "module": "builditv",
+      "needs": [],
+      "steps": 178
+    },
+    "ppcbvmpovw2": {
+      "contract_sha256": "b938dede05e148f70da0421bcfd0a4fb6146b303403eb7c6ca0d850a5e85a08b",
+      "essential": [
+        "ppcbvmpovw2.1",
+        "ppcbvmpovw2.2",
+        "ppcbvmpovw2.3"
+      ],
+      "module": "compat",
+      "needs": [],
+      "steps": 170
+    },
+    "ppchain": {
+      "contract_sha256": "14edaf764b5b71071087eeacc0f2a0c4601f3ededb62577b3e6ec9d51c3e1cb8",
+      "essential": [
+        "ppchain.p",
+        "ppchain.d",
+        "ppchain.m1",
+        "ppchain.m2",
+        "ppchain.m3",
+        "ppchain.m4",
+        "ppchain.ne",
+        "ppchain.r1",
+        "ppchain.r2",
+        "ppchain.aff"
+      ],
+      "module": "chain",
+      "needs": [
+        "ppaffmove",
+        "ppaffqx",
+        "ppaffqy",
+        "ppaffqz",
+        "ppalphare",
+        "ppbetann",
+        "ppbetare",
+        "ppdiskdge",
+        "ppdiskdgt",
+        "ppdiskdre",
+        "ppma5eval"
+      ],
+      "steps": 358
+    },
+    "ppcoeq": {
+      "contract_sha256": "62dd71c99928e869972a3c4672f49aa81bddb83f51e8a8fbbe439c337d100bbc",
+      "essential": [
+        "ppcoeq.1",
+        "ppcoeq.2",
+        "ppcoeq.3",
+        "ppcoeq.4",
+        "ppcoeq.5",
+        "ppcoeq.6"
+      ],
+      "module": "diagonals",
+      "needs": [],
+      "steps": 377
+    },
+    "ppcompd": {
+      "contract_sha256": "07d80e71051dffcd54974d1014cdeb37b91f897bf825a91ae3e04b2dacdbf875",
+      "essential": [
+        "ppcompd.p",
+        "ppcompd.d",
+        "ppcompd.i",
+        "ppcompd.x",
+        "ppcompd.y",
+        "ppcompd.z",
+        "ppcompd.u",
+        "ppcompd.n"
+      ],
+      "module": "safe5",
+      "needs": [
+        "ppchain",
+        "ppdiskex",
+        "ppitv"
+      ],
+      "steps": 1160
+    },
+    "ppcontinuity": {
+      "contract_sha256": "56c4786a4d650a3c927788ea779c508b12626da083543c1d474e68a176c43b32",
+      "essential": [
+        "ppcontinuity.p",
+        "ppcontinuity.i",
+        "ppcontinuity.g",
+        "ppcontinuity.sub",
+        "ppcontinuity.conv"
+      ],
+      "module": "continuity",
+      "needs": [
+        "ppctran"
+      ],
+      "steps": 600
+    },
+    "ppcross": {
+      "contract_sha256": "6cadf86748f7da8d63559f287c526bc294e9d2f313befdfcb127009dfa11fbce",
+      "essential": [
+        "ppcross.b",
+        "ppcross.d",
+        "ppcross.e",
+        "ppcross.c",
+        "ppcross.bcap",
+        "ppcross.ccap"
+      ],
+      "module": "cross",
+      "needs": [
+        "ppcrosslogic",
+        "pprayimp",
+        "pprayimp2",
+        "ppsepx"
+      ],
+      "steps": 209
+    },
+    "ppcrosslogic": {
+      "contract_sha256": "f897b02e3a000772fbadea2247e2e78ebe3ccebdcc0cbe0394810352681ef50f",
+      "essential": [
+        "ppcrosslogic.1",
+        "ppcrosslogic.2",
+        "ppcrosslogic.3"
+      ],
+      "module": "cross",
+      "needs": [],
+      "steps": 45
+    },
+    "ppctat": {
+      "contract_sha256": "1dced1180c640ae1e6c57eaf8476d2dd40d8cf77d8df4fde927b3363c68101e7",
+      "essential": [
+        "ppctat.seg",
+        "ppctat.a",
+        "ppctat.b"
+      ],
+      "module": "transport",
+      "needs": [],
+      "steps": 224
+    },
+    "ppctbt": {
+      "contract_sha256": "379c1ebf4d6f39df1cf9063a8591514d0572d1b0edaf2bef2384c55619980241",
+      "essential": [
+        "ppctbt.inj",
+        "ppctbt.seg",
+        "ppctbt.a",
+        "ppctbt.b",
+        "ppctbt.c"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctat",
+        "ppctim"
+      ],
+      "steps": 99
+    },
+    "ppctclip": {
+      "contract_sha256": "91e5d1eaa2a85b9f7bae30e3337521909935d0908a3ee0e0cf25c7c4fb728e68",
+      "essential": [],
+      "module": "continuity",
+      "needs": [],
+      "steps": 65
+    },
+    "ppctclosed": {
+      "contract_sha256": "dc53c6afafb068ace78bd73400457c6edb9b884ee5cc597ecd8838361a763c09",
+      "essential": [
+        "ppctclosed.inj",
+        "ppctclosed.seg",
+        "ppctclosed.s",
+        "ppctclosed.t"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctat",
+        "ppctimcl"
+      ],
+      "steps": 353
+    },
+    "ppctcut": {
+      "contract_sha256": "a4daeeb4f6a1a4530731dd4eda1a98e5069db535e0e069efb44898fbd57f7fdc",
+      "essential": [
+        "ppctcut.cl"
+      ],
+      "module": "continuity",
+      "needs": [
+        "ppctclip"
+      ],
+      "steps": 580
+    },
+    "ppctflat": {
+      "contract_sha256": "7f28ee0cb3363ef411805f51e217daecd0d9543588fe39bf2ce51cfac06f5469",
+      "essential": [
+        "ppctflat.sub",
+        "ppctflat.conv"
+      ],
+      "module": "contflat",
+      "needs": [
+        "ppcontinuity",
+        "ppflatbase",
+        "ppflatg"
+      ],
+      "steps": 37
+    },
+    "ppctim": {
+      "contract_sha256": "7b59c851c44eedd3f5898840821406a452eb075f31b63165b93e750b6469d9f7",
+      "essential": [],
+      "module": "transport",
+      "needs": [],
+      "steps": 327
+    },
+    "ppctimcl": {
+      "contract_sha256": "75b0653ff1088b323ed16ea7ced754970a8b64417a47fd27db3742b304d7dce3",
+      "essential": [
+        "ppctimcl.fn",
+        "ppctimcl.s",
+        "ppctimcl.t"
+      ],
+      "module": "transport",
+      "needs": [],
+      "steps": 359
+    },
+    "ppctimpo": {
+      "contract_sha256": "23c2b7ac9c419f859a31409ff140a08f6bb22b06e7b8a8e7a3fac1e9abe99f5e",
+      "essential": [
+        "ppctimpo.fn",
+        "ppctimpo.s",
+        "ppctimpo.t"
+      ],
+      "module": "transport",
+      "needs": [],
+      "steps": 342
+    },
+    "ppctimpr": {
+      "contract_sha256": "e4ec6f4dc0223b4b9bfa6973bda0ecd8e4795f7c8753c9732920b5de978e0fd4",
+      "essential": [
+        "ppctimpr.fn",
+        "ppctimpr.s",
+        "ppctimpr.t"
+      ],
+      "module": "transport",
+      "needs": [],
+      "steps": 315
+    },
+    "ppctinst": {
+      "contract_sha256": "5bc3522d8143d3e077d9abd974327b16c4b0f7e3c4366ce20cee5ce919fd0bdd",
+      "essential": [
+        "ppctinst.p",
+        "ppctinst.j",
+        "ppctinst.g",
+        "ppctinst.inj",
+        "ppctinst.seg",
+        "ppctinst.s",
+        "ppctinst.t"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctclosed",
+        "ppctpost",
+        "ppctpre",
+        "ppctran",
+        "ppf1fd"
+      ],
+      "steps": 220
+    },
+    "ppctmap": {
+      "contract_sha256": "cb6940320275d83cf7dac1ea88fa00301353ef1eddea38e0c3ced3d9d1053949",
+      "essential": [
+        "ppctmap.p",
+        "ppctmap.j",
+        "ppctmap.g",
+        "ppctmap.inj",
+        "ppctmap.seg"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctinst"
+      ],
+      "steps": 213
+    },
+    "ppctmap2i": {
+      "contract_sha256": "25c7010e1f72d422c1a7713715061edf1734d7ad81937068c7bf75aa39cc68fe",
+      "essential": [
+        "ppctmap2i.inj",
+        "ppctmap2i.seg"
+      ],
+      "module": "transport2",
+      "needs": [
+        "ppctmap",
+        "ppflatbase",
+        "ppflatg"
+      ],
+      "steps": 130
+    },
+    "ppctpost": {
+      "contract_sha256": "1f70361c38586eaf492f05cf4373c0b02e21cef7d8cd26886bfe247e85527d9e",
+      "essential": [
+        "ppctpost.inj",
+        "ppctpost.seg",
+        "ppctpost.s",
+        "ppctpost.t"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctbt",
+        "ppctimpo"
+      ],
+      "steps": 732
+    },
+    "ppctpre": {
+      "contract_sha256": "5952e9c4abf91b9dd92d3f70eaff66dee2dfd49e95140c04305af8e0cce4a182",
+      "essential": [
+        "ppctpre.inj",
+        "ppctpre.seg",
+        "ppctpre.s",
+        "ppctpre.t"
+      ],
+      "module": "transport",
+      "needs": [
+        "ppctbt",
+        "ppctimpr"
+      ],
+      "steps": 753
+    },
+    "ppctran": {
+      "contract_sha256": "119f4d3d25bf2d4b2b3886a702adf6c39ef8cae8f1af276ec1d45dbf590e3291",
+      "essential": [
+        "ppctran.sub",
+        "ppctran.cl",
+        "ppctran.cont"
+      ],
+      "module": "continuity",
+      "needs": [
+        "ppctcut"
+      ],
+      "steps": 302
+    },
+    "ppctsub": {
+      "contract_sha256": "fc2804e72ee8147981c074ac6ce6806fbe9b94304400ae6921232d2a4dc7bbf9",
+      "essential": [
+        "ppctsub.inj",
+        "ppctsub.fwd"
+      ],
+      "module": "ctsub",
+      "needs": [],
+      "steps": 285
+    },
+    "ppcvx2": {
+      "contract_sha256": "1e072e0f3542e79a4d4d5fa8fe097ede3ea2fe585c6b27bdb7f29dfce125d417",
+      "essential": [
+        "ppcvx2.a",
+        "ppcvx2.b",
+        "ppcvx2.c",
+        "ppcvx2.d",
+        "ppcvx2.s",
+        "ppcvx2.t",
+        "ppcvx2.s0",
+        "ppcvx2.t0",
+        "ppcvx2.sum",
+        "ppcvx2.l",
+        "ppcvx2.r"
+      ],
+      "module": "cvx",
+      "needs": [
+        "ppcvxadd",
+        "ppcvxlt",
+        "ppcvxsq"
+      ],
+      "steps": 786
+    },
+    "ppcvxadd": {
+      "contract_sha256": "23d7974696c4713942cf8c497fd138de06b78b19d35146631a163dbda1d4b433",
+      "essential": [
+        "ppcvxadd.a",
+        "ppcvxadd.b",
+        "ppcvxadd.c",
+        "ppcvxadd.d",
+        "ppcvxadd.s",
+        "ppcvxadd.t"
+      ],
+      "module": "cvx",
+      "needs": [],
+      "steps": 199
+    },
+    "ppcvxlin": {
+      "contract_sha256": "d154dba14366a03077589e3d69c2796b972ae361e07ecd11f926279688e4a769",
+      "essential": [
+        "ppcvxlin.a",
+        "ppcvxlin.b",
+        "ppcvxlin.c",
+        "ppcvxlin.d",
+        "ppcvxlin.s",
+        "ppcvxlin.t",
+        "ppcvxlin.s0",
+        "ppcvxlin.t0",
+        "ppcvxlin.ac",
+        "ppcvxlin.bd"
+      ],
+      "module": "cvx",
+      "needs": [],
+      "steps": 62
+    },
+    "ppcvxlt": {
+      "contract_sha256": "f3dd66d4e50daf255e50d5efda57b4e1cd8d3c97223ccd0702bfd17bdb0f1ecf",
+      "essential": [
+        "ppcvxlt.a",
+        "ppcvxlt.b",
+        "ppcvxlt.s",
+        "ppcvxlt.t",
+        "ppcvxlt.s0",
+        "ppcvxlt.t0",
+        "ppcvxlt.sum",
+        "ppcvxlt.l",
+        "ppcvxlt.r"
+      ],
+      "module": "cvx",
+      "needs": [
+        "ppcvxlin",
+        "ppmax1d",
+        "ppmax2d",
+        "pprayconst"
+      ],
+      "steps": 270
+    },
+    "ppcvxmul": {
+      "contract_sha256": "ef21d002ca02b18a0939c65b6a385cdceec38998dca77342530e6e77370bec0a",
+      "essential": [
+        "ppcvxmul.a",
+        "ppcvxmul.b",
+        "ppcvxmul.c",
+        "ppcvxmul.s",
+        "ppcvxmul.t"
+      ],
+      "module": "cvx",
+      "needs": [],
+      "steps": 151
+    },
+    "ppcvxpol": {
+      "contract_sha256": "76e57e4e89780376e4951efa5d16a40d75b90ffd80a0cd062f12f2b8cf57b001",
+      "essential": [
+        "ppcvxpol.a",
+        "ppcvxpol.b",
+        "ppcvxpol.c",
+        "ppcvxpol.s",
+        "ppcvxpol.t",
+        "ppcvxpol.s0",
+        "ppcvxpol.t0",
+        "ppcvxpol.sum",
+        "ppcvxpol.val"
+      ],
+      "module": "cvx",
+      "needs": [
+        "ppcvxadd",
+        "ppcvxlin",
+        "ppcvxmul",
+        "ppdiskpol",
+        "pprayconst"
+      ],
+      "steps": 909
+    },
+    "ppcvxsq": {
+      "contract_sha256": "81ba958968345ec42eac90442cd69e58bdc50f81d1c05d8599213be5c319001b",
+      "essential": [
+        "ppcvxsq.a",
+        "ppcvxsq.b",
+        "ppcvxsq.s",
+        "ppcvxsq.t",
+        "ppcvxsq.s0",
+        "ppcvxsq.t0",
+        "ppcvxsq.sum"
+      ],
+      "module": "cvx",
+      "needs": [
+        "ppcvxpol"
+      ],
+      "steps": 274
+    },
+    "ppdcont": {
+      "contract_sha256": "fd5639886ab142cfc2aaca1040f86e0e3409859d6dc42105514251cf135199c0",
+      "essential": [
+        "ppdcont.p",
+        "ppdcont.i"
+      ],
+      "module": "dcont",
+      "needs": [
+        "ppctmap2i",
+        "ppf1",
+        "ppfima"
+      ],
+      "steps": 114
+    },
+    "ppdcont0": {
+      "contract_sha256": "0b0e9aa4c57f50528c28946a3e6991f483469394bfb92ffc8b9c497cd94098e9",
+      "essential": [],
+      "module": "dcont0",
+      "needs": [
+        "ppdcont"
+      ],
+      "steps": 388
+    },
+    "ppdisk1ltd": {
+      "contract_sha256": "165d01d111f3b9076c942ef16e760d09922a771eaf5249b0b947fa1a4a83ca95",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskrad2d",
+        "ppdiskxd"
+      ],
+      "steps": 32
+    },
+    "ppdisk1red": {
+      "contract_sha256": "fc13320199de121cc2d58ebefb735987d089f8c9ffcf4c7406a31adaaeb8a969",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskcoordsd"
+      ],
+      "steps": 37
+    },
+    "ppdisk2ltd": {
+      "contract_sha256": "2cd05666b908dbb3e9bd89b438aa9391bcdaabe86c22d9809259a89b2d1c7c00",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskrad2d",
+        "ppdiskyd"
+      ],
+      "steps": 32
+    },
+    "ppdisk2red": {
+      "contract_sha256": "2384bcac0adc81b8bb590045af7fa16bdd60d56fbf1b0510988ae93a85e3036f",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskcoordsd"
+      ],
+      "steps": 37
+    },
+    "ppdiska3d": {
+      "contract_sha256": "334a3a6e060ebf97806b87e9452b88fdf51522add529f88fa5d8a0ce24da178b",
+      "essential": [
+        "ppma3.P",
+        "ppma3.d",
+        "ppma3.A",
+        "ppma3.B",
+        "ppma3.C",
+        "ppma3.eq"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdiskdiag",
+        "ppdiskdval",
+        "ppdisksame"
+      ],
+      "steps": 212
+    },
+    "ppdiskabsd": {
+      "contract_sha256": "2f9ac9a5a20b48fe2d4592121c5d3f77ff53fdbd0d1a738432bc2d226dc1da4c",
+      "essential": [
+        "ppdiskabs.1",
+        "ppdiskabs.2"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 126
+    },
+    "ppdiskavg": {
+      "contract_sha256": "d92c4c464960ce69d2f232e802cf2799ea4c0248ef5479519fa8f1e92c0e7593",
+      "essential": [
+        "ppma3.rP",
+        "ppma3.ra",
+        "ppma3.rb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskdot",
+        "ppdiskdual2"
+      ],
+      "steps": 300
+    },
+    "ppdiskcancel": {
+      "contract_sha256": "b4d408e5a3931c84804626a94a5ab7d75bea252f4092f5ea1cb5087726149ea7",
+      "essential": [
+        "ppdcanc.1",
+        "ppdcanc.2",
+        "ppdcanc.3",
+        "ppdcanc.4",
+        "ppdcanc.5",
+        "ppdcanc.6"
+      ],
+      "module": "polar",
+      "needs": [],
+      "steps": 66
+    },
+    "ppdiskcapd": {
+      "contract_sha256": "7d88d5a40cb535214811d7b3ed4683638226be8f66b210ce236afeae4f4c9838",
+      "essential": [
+        "ppdiskabs.1",
+        "ppdiskabs.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskabsd"
+      ],
+      "steps": 30
+    },
+    "ppdiskcoordsd": {
+      "contract_sha256": "8e66c386e7338d9987362df68547dd43ea4a023cc74ee2510719ddfcf87221c5",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdiskpaird"
+      ],
+      "steps": 76
+    },
+    "ppdiskcvxd": {
+      "contract_sha256": "6e78451c145163dc97bbd22ea905e481c8ced15fca59e1e1eebf5667c8348cf6",
+      "essential": [
+        "ppdiskcvx.p",
+        "ppdiskcvx.a",
+        "ppdiskcvx.b",
+        "ppdiskcvx.s",
+        "ppdiskcvx.t",
+        "ppdiskcvx.s0",
+        "ppdiskcvx.t0",
+        "ppdiskcvx.sum"
+      ],
+      "module": "cvx",
+      "needs": [
+        "ppcvx2",
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskel",
+        "ppdiskrad2d"
+      ],
+      "steps": 235
+    },
+    "ppdiskdge": {
+      "contract_sha256": "1bece953b6f52acfd63ba076667a2ac6a67f5b44e6825f58a50a30b1b0f239b4",
+      "essential": [
+        "ppma3.valP",
+        "ppma3.valD",
+        "ppma3.va",
+        "ppma3.vb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskdval",
+        "ppdiskqge"
+      ],
+      "steps": 102
+    },
+    "ppdiskdgt": {
+      "contract_sha256": "b9118d8c15fe82e8d27fa288c4453bbe69e6eb863cf7170345ab34c77fe20ad5",
+      "essential": [
+        "ppma3.valP",
+        "ppma3.valD",
+        "ppma3.va",
+        "ppma3.vb",
+        "ppma3.vne"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskdval",
+        "ppdiskqgt"
+      ],
+      "steps": 103
+    },
+    "ppdiskdiag": {
+      "contract_sha256": "52cf9146e45f1f6e06bedb2f0a86c1c396ccf5668081d2f5663cc8a5e1857fa8",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisknd",
+        "ppdisknposd",
+        "ppgramdiag"
+      ],
+      "steps": 39
+    },
+    "ppdiskdot": {
+      "contract_sha256": "b2ea5af84c4a78a1d5da7249ed85d3e38ef0cb9632bec72109c9dbe62f456b91",
+      "essential": [
+        "ppddot.1",
+        "ppddot.2",
+        "ppddot.3",
+        "ppddot.4"
+      ],
+      "module": "polar",
+      "needs": [
+        "ppdiskpol"
+      ],
+      "steps": 412
+    },
+    "ppdiskdotred": {
+      "contract_sha256": "0c69105efdb810c04f72c271b14208c62b6c7f17494c1e9ac99d0ff9d0183d72",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a",
+        "ppma3.b"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red"
+      ],
+      "steps": 66
+    },
+    "ppdiskdre": {
+      "contract_sha256": "0cd1333b86acd73ad858e8ec055f9d999d460f2ef3af46afa7c670a42ed2d805",
+      "essential": [
+        "ppma3.valP",
+        "ppma3.valD",
+        "ppma3.va",
+        "ppma3.vb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskdval",
+        "ppdiskqre"
+      ],
+      "steps": 101
+    },
+    "ppdiskdual": {
+      "contract_sha256": "e511f4380e39282406cc7cb6809205fcb2e0d44a6858792853aa7355239eabfd",
+      "essential": [
+        "ppdlift.1",
+        "ppdlift.2",
+        "ppdlift.3",
+        "ppdlift.4"
+      ],
+      "module": "polar",
+      "needs": [],
+      "steps": 207
+    },
+    "ppdiskdual2": {
+      "contract_sha256": "6adbe8d4e75f5c3d402152211db890a97308f44cf662a1687a08ecd6124af408",
+      "essential": [
+        "ppddub.1",
+        "ppddub.2",
+        "ppddub.3",
+        "ppddub.4"
+      ],
+      "module": "range",
+      "needs": [],
+      "steps": 184
+    },
+    "ppdiskdval": {
+      "contract_sha256": "7a62078388a17cd93554cfc6d4621b038f4dc8964d618c4f8163a5b030e0f4aa",
+      "essential": [
+        "ppma3.P",
+        "ppma3.d",
+        "ppma3.A",
+        "ppma3.B"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppmdval"
+      ],
+      "steps": 93
+    },
+    "ppdiskel": {
+      "contract_sha256": "2bb481d5d1e9d0c7d183840102c1bab742bac03ddc5f8066e3cf4936f9fd1580",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskel.a",
+        "ppdiskel.b"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 350
+    },
+    "ppdiskeqd": {
+      "contract_sha256": "9f0236f879fb7b9dc1081daad11a0d92c648d4fa00d5f0c3953a859480cde901",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2",
+        "ppdiskp.3",
+        "ppdiskp.4",
+        "ppdiskp.5"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskpaird"
+      ],
+      "steps": 50
+    },
+    "ppdiskex": {
+      "contract_sha256": "9b8f1c723770a09d47a088d4da70f62b400153d4fdacaf68fd5f507df2d69931",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskss"
+      ],
+      "steps": 15
+    },
+    "ppdiskm2sq": {
+      "contract_sha256": "a50759d2e785bc0acc768926ce5e66bb0a63d555afe065af4a212b6cec28b2e8",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 29
+    },
+    "ppdiskmixpos": {
+      "contract_sha256": "bb8e1fd6b855dade84e56a12f5d0975f75058a2ae11c092a5ea06778e90b2ec5",
+      "essential": [
+        "ppma3.rP",
+        "ppma3.ra",
+        "ppma3.rb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskavg",
+        "ppdisknd",
+        "ppdisknposd",
+        "ppdisknred",
+        "ppgramhpos"
+      ],
+      "steps": 117
+    },
+    "ppdisknd": {
+      "contract_sha256": "b148cf171daa57c9959f5367598f68a96cc683bf05df2aac685b346536b707e7",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red"
+      ],
+      "steps": 93
+    },
+    "ppdisknposd": {
+      "contract_sha256": "531d69ac26e798a078180c663946dec43f705b7ebc107fbfdb8dabb64effb5f2",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskradmd"
+      ],
+      "steps": 148
+    },
+    "ppdisknred": {
+      "contract_sha256": "d7d451c80d1b45861198846db118cc1d311f9bf191a478c3a91adb599690ab7e",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a",
+        "ppma3.b"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red"
+      ],
+      "steps": 93
+    },
+    "ppdiskpaird": {
+      "contract_sha256": "4d87240ca8fcf6156f8aee86d293e92df3798f9065a8effc162f493b6e0c524c",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskrel"
+      ],
+      "steps": 38
+    },
+    "ppdiskpol": {
+      "contract_sha256": "13a8d600d18f80d0642bd618197cb5b2124601190652aa5204d78ff2071b363f",
+      "essential": [
+        "pppolar.1",
+        "pppolar.2"
+      ],
+      "module": "polar",
+      "needs": [],
+      "steps": 185
+    },
+    "ppdiskpol1": {
+      "contract_sha256": "3b2b17aa031781cf8d54ac3d222bbf1bf435f24b999bb85a4a02ff223911cedc",
+      "essential": [
+        "ppddot.1",
+        "ppddot.2",
+        "ppddot.3",
+        "ppddot.4",
+        "ppddot.le"
+      ],
+      "module": "polar",
+      "needs": [
+        "ppdiskcancel",
+        "ppdiskpol",
+        "ppdiskpoleq",
+        "ppdiskpolsplit"
+      ],
+      "steps": 153
+    },
+    "ppdiskpol2": {
+      "contract_sha256": "7efaa6d8df2e63761fff0032f3bb60bd704e612a67762c6fabcecc493010b981",
+      "essential": [
+        "ppddot.1",
+        "ppddot.2",
+        "ppddot.3",
+        "ppddot.4",
+        "ppddot.le"
+      ],
+      "module": "polar",
+      "needs": [
+        "ppdiskcancel",
+        "ppdiskpol",
+        "ppdiskpoleq",
+        "ppdiskpolsplit"
+      ],
+      "steps": 471
+    },
+    "ppdiskpoleq": {
+      "contract_sha256": "2393af89e4c16523d56ef1879728bf7b72a127c80b79792fd210c7a20cbc4c46",
+      "essential": [
+        "pppolar.1",
+        "pppolar.2",
+        "pppolar.le"
+      ],
+      "module": "polar",
+      "needs": [
+        "ppdiskpol"
+      ],
+      "steps": 449
+    },
+    "ppdiskpolsplit": {
+      "contract_sha256": "22ad221e0b4377bb17c00d952c3e957fa9416c6982c4748d023554c1d5b1fc1f",
+      "essential": [
+        "ppddot.1",
+        "ppddot.2",
+        "ppddot.3",
+        "ppddot.4",
+        "ppddot.le"
+      ],
+      "module": "polar",
+      "needs": [],
+      "steps": 271
+    },
+    "ppdiskpu": {
+      "contract_sha256": "7daaeafa1f181c004c270d02009c7b6427700614a31e25774bbdea55c6ec776c",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdisku"
+      ],
+      "steps": 42
+    },
+    "ppdiskpv": {
+      "contract_sha256": "f8b53471289be0a1b1f46846aea522b68922238342c7490f045b6d43f138f1a4",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdiskv"
+      ],
+      "steps": 42
+    },
+    "ppdiskpx": {
+      "contract_sha256": "bf22a06967024d1cb175f24c054ee81f2d1e0df9c04295642a72657572fc9c68",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdiskx"
+      ],
+      "steps": 56
+    },
+    "ppdiskpy": {
+      "contract_sha256": "232fecbca81e07208f4bcd608524b0c3dc7488bbc0c168ac96071f3034bf8955",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdisky"
+      ],
+      "steps": 49
+    },
+    "ppdiskpz": {
+      "contract_sha256": "ab0f46c2d25413fb5ba10fae3a2921fbbcdd99543b84d7f40e76192a45851aa5",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskel",
+        "ppdiskz"
+      ],
+      "steps": 49
+    },
+    "ppdiskqge": {
+      "contract_sha256": "51a1c6a9956e4dbd04bbe765b1d6691879b2311ef7a763c72eb1e87cb4288d80",
+      "essential": [
+        "ppma3.rP",
+        "ppma3.ra",
+        "ppma3.rb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskavg",
+        "ppdisknd",
+        "ppdisknposd",
+        "ppdisknred",
+        "ppgramge"
+      ],
+      "steps": 117
+    },
+    "ppdiskqgt": {
+      "contract_sha256": "cc0be26a4822e1af95d36ef13d18ce64c20448ba824f5a0649deb437ec171911",
+      "essential": [
+        "ppma3.rP",
+        "ppma3.ra",
+        "ppma3.rb",
+        "ppma3.rne"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskqge",
+        "ppdiskqre",
+        "ppdisksame"
+      ],
+      "steps": 787
+    },
+    "ppdiskqre": {
+      "contract_sha256": "f57a50423f39753850cdea13ba8bcc82e0a1bfb0ee179611facd30c9b4d46e9a",
+      "essential": [
+        "ppma3.rP",
+        "ppma3.ra",
+        "ppma3.rb"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdisknd",
+        "ppdisknposd",
+        "ppdisknred",
+        "ppgramreal"
+      ],
+      "steps": 107
+    },
+    "ppdiskrad2d": {
+      "contract_sha256": "ede0b0d19f06d171e1ab5ae324a41e602c1ac63e7135a20a1b40006995badb28",
+      "essential": [
+        "ppdiskp.1",
+        "ppdiskp.2"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskcoordsd"
+      ],
+      "steps": 37
+    },
+    "ppdiskradmd": {
+      "contract_sha256": "93e20bb38fbf62c24118cf847756d14bdf88ac0e0511ec89f670e9b5d94dc1be",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskrad2d"
+      ],
+      "steps": 111
+    },
+    "ppdiskrel": {
+      "contract_sha256": "f56e574f6196da5fc962fdb4e08f06a903c7cf300ed8c57071b058ea5244892e",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 29
+    },
+    "ppdiskreverse": {
+      "contract_sha256": "ff3c996da973c0178d147d771333b3c3ca2c2fd9ed58b3953c780bcf77695175",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a",
+        "ppma3.b",
+        "ppma3.e"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskdual",
+        "ppdisknd",
+        "ppdisknposd",
+        "ppdisknred",
+        "ppgramle"
+      ],
+      "steps": 362
+    },
+    "ppdisksame": {
+      "contract_sha256": "70e74862c2fb7adc3c9fd712f650b4e98b389e563d04eae362891afbf92c36e6",
+      "essential": [
+        "ppma3.p",
+        "ppma3.a",
+        "ppma3.b",
+        "ppma3.e"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskeqd",
+        "ppdiskpol1",
+        "ppdiskpol2",
+        "ppdiskreverse"
+      ],
+      "steps": 124
+    },
+    "ppdiskss": {
+      "contract_sha256": "4cdd2867a7e09e743ba5a3ef94659c54c483753b8423b3e02394a1c54a1229e6",
+      "essential": [
+        "ppdiskp.1"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 141
+    },
+    "ppdisku": {
+      "contract_sha256": "3e7e7688968d3c82cdeaffa47321502160ac679d4ae2e3ae1eae58877bee1aac",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 68
+    },
+    "ppdisku1": {
+      "contract_sha256": "b6fe344728a910014e03b101446d046d5ce2a9611334759dfa3ebd9caaa114d5",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 11
+    },
+    "ppdisku2": {
+      "contract_sha256": "5a2da088787264d486c89a9e2d91a138276dbc4b84ac37e9728f078adc2b4834",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 11
+    },
+    "ppdiskv": {
+      "contract_sha256": "ab86d4eccb9d9e0e43e30c4db87be897e6cc416a590d714c8f8030d6fde56538",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 68
+    },
+    "ppdiskv1": {
+      "contract_sha256": "42ee9b637b9e38d095387ac1452d0647705d789115bb633eb8d20a9dd9e088e9",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 11
+    },
+    "ppdiskv2": {
+      "contract_sha256": "996fcd3e703d91ce68afeb2e9ec24f19b2db3cc76c7a4c234c8cfc30dcc28e64",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 11
+    },
+    "ppdiskx": {
+      "contract_sha256": "04e07a3e50c6113bddafa7f876a56a9bc3011cc14dbfe73475008353c3a5e513",
+      "essential": [],
+      "module": "disk",
+      "needs": [
+        "ppdiskm2sq"
+      ],
+      "steps": 82
+    },
+    "ppdiskx1": {
+      "contract_sha256": "fa37361549bd6e63aa3c00087b8146944737898b5527551ac944e0495a5f73ea",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 19
+    },
+    "ppdiskx2": {
+      "contract_sha256": "6dd5ee1c22986b984095de8d778924638831d610a0ef5564465047c5ff308e78",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 19
+    },
+    "ppdiskxd": {
+      "contract_sha256": "e2721e75bc77a7ca191925a565cdcd036231bcdf88f0f000572f1e7be25258d9",
+      "essential": [
+        "ppdiskxy.1",
+        "ppdiskxy.2",
+        "ppdiskxy.3"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskcapd",
+        "ppdiskxsqd"
+      ],
+      "steps": 11
+    },
+    "ppdiskxsqd": {
+      "contract_sha256": "d42d5bef843a0759c503468ae9fbdc898cf1e482656ae41c68a8f513a440b7d1",
+      "essential": [
+        "ppdiskxy.1",
+        "ppdiskxy.2",
+        "ppdiskxy.3"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 93
+    },
+    "ppdiskxu": {
+      "contract_sha256": "b0a82e2e7fb180cb441300bc18a4e048ee0a9a03c1423f473c522d05d292fa8e",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 53
+    },
+    "ppdiskxy": {
+      "contract_sha256": "b58352dcb8aa7a329b5b36a9d5ca658fccca17c600af653fa21dde004c0eae5b",
+      "essential": [],
+      "module": "disk",
+      "needs": [
+        "ppdiskxd",
+        "ppdiskyd"
+      ],
+      "steps": 195
+    },
+    "ppdisky": {
+      "contract_sha256": "de4f411c66cdb47f861f430b13e4b9e500683aa807dab1f5d0ee9811cc05dd9b",
+      "essential": [],
+      "module": "disk",
+      "needs": [
+        "ppdiskm2sq"
+      ],
+      "steps": 75
+    },
+    "ppdisky1": {
+      "contract_sha256": "04583d73e5891bde82fe17219c620f321e22d6f5e680c7e591177a6fef777fbb",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 15
+    },
+    "ppdisky2": {
+      "contract_sha256": "5e510f18737dae81071e09092073809f8a5e7c0ec44f249f5dad618863276bd5",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 15
+    },
+    "ppdiskyd": {
+      "contract_sha256": "ecd90cc4b41a346ef155f4012b2cc6f2ee84d7c893e5f2c1acdc3c697aa010ab",
+      "essential": [
+        "ppdiskxy.1",
+        "ppdiskxy.2",
+        "ppdiskxy.3"
+      ],
+      "module": "disk",
+      "needs": [
+        "ppdiskcapd",
+        "ppdiskysqd"
+      ],
+      "steps": 11
+    },
+    "ppdiskysqd": {
+      "contract_sha256": "365743a2d7225ad0abb14a9c60e4063995c4246b212488db43a4ccd280e40ac9",
+      "essential": [
+        "ppdiskxy.1",
+        "ppdiskxy.2",
+        "ppdiskxy.3"
+      ],
+      "module": "disk",
+      "needs": [],
+      "steps": 93
+    },
+    "ppdiskz": {
+      "contract_sha256": "ba44893356829df1aa5ea0ff7f9b404ae52043ceee66abb1cff1f1a5c17cdc6f",
+      "essential": [],
+      "module": "disk",
+      "needs": [
+        "ppdiskm2sq"
+      ],
+      "steps": 75
+    },
+    "ppdiskz1": {
+      "contract_sha256": "6864c0ff0d270bd598ca3938d35f48915974031b9e7fa0d7a4cf68593e0e6ee8",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 15
+    },
+    "ppdiskz2": {
+      "contract_sha256": "782bc97f827ae59f86abd419016ef30ef023ec14e08c4168f51e862fb3f81790",
+      "essential": [],
+      "module": "disk",
+      "needs": [],
+      "steps": 15
+    },
+    "ppeecl": {
+      "contract_sha256": "88c0ab00b83404c7d894dd77cade9611b4211960502151d4f42892ea4c4ea750",
+      "essential": [
+        "ppeecl.a",
+        "ppeecl.b",
+        "ppeecl.z"
+      ],
+      "module": "eecoords",
+      "needs": [
+        "ppflatbase"
+      ],
+      "steps": 1384
+    },
+    "ppeeeq": {
+      "contract_sha256": "c191ba44bc35dc006b99673fd6ee090bb92fc51c3c0098ce511b5b6a2ec695ff",
+      "essential": [
+        "ppeeeq.1",
+        "ppeeeq.2",
+        "ppeeeq.3",
+        "ppeeeq.4"
+      ],
+      "module": "eecoords",
+      "needs": [],
+      "steps": 244
+    },
+    "ppf1": {
+      "contract_sha256": "f6dde219f698b2b23de078ec5eec795f691e6aa89b7d68285dab9d52a83cc2e0",
+      "essential": [
+        "ppf1.p",
+        "ppf1.f"
+      ],
+      "module": "fbridge",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskeqd",
+        "ppfcode",
+        "ppfcode1",
+        "ppfcode2"
+      ],
+      "steps": 1120
+    },
+    "ppf1fd": {
+      "contract_sha256": "d2cd096c2ba5b68c78782f745e795d08840fc4310ada89db4450bb336a64cf2b",
+      "essential": [
+        "ppf1fd.1"
+      ],
+      "module": "compat",
+      "needs": [],
+      "steps": 15
+    },
+    "ppfail": {
+      "contract_sha256": "e43f70fd69f6079948627e23f5527dab8627ce327fa6f1ba0ce94ef0cdd1b56d",
+      "essential": [
+        "ppfail.p",
+        "ppfail.i"
+      ],
+      "module": "obstruction",
+      "needs": [
+        "ppfailpair",
+        "ppnowit"
+      ],
+      "steps": 83
+    },
+    "ppfailclosed": {
+      "contract_sha256": "3531c4de6f7482f24d633bc6be3fce716e5181e7668ea3cb64a733dac3bafc70",
+      "essential": [],
+      "module": "obstruction",
+      "needs": [
+        "ppfail"
+      ],
+      "steps": 384
+    },
+    "ppfailpair": {
+      "contract_sha256": "806604e4edb5afa50b55d119f638170085291ed90163eb0876624b337410d083",
+      "essential": [
+        "ppfail.p",
+        "ppfail.i"
+      ],
+      "module": "obstruction",
+      "needs": [
+        "ppcoeq",
+        "ppcross",
+        "ppdisk1ltd",
+        "ppdisk1red",
+        "ppdisk2ltd",
+        "ppdisk2red",
+        "ppdiskex",
+        "ppdiskpv",
+        "ppdiskpx",
+        "ppdiskpy",
+        "ppdiskpz",
+        "ppdiskv1",
+        "ppdiskv2",
+        "ppdiskx1",
+        "ppdiskx2",
+        "ppdisky1",
+        "ppdisky2",
+        "ppdiskz1",
+        "ppdiskz2",
+        "ppitv"
+      ],
+      "steps": 1991
+    },
+    "ppfcl": {
+      "contract_sha256": "ebe253f4559b7db756baff7a4f9b408ba84ea6b11296559dfeecbe578fc5f57b",
+      "essential": [
+        "ppfval.f",
+        "ppfval.a",
+        "ppfcl.p"
+      ],
+      "module": "fbridge",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppfcode",
+        "ppfval"
+      ],
+      "steps": 72
+    },
+    "ppfcode": {
+      "contract_sha256": "f5de13bd44039c5b78815231cf32a7b5498a0f90282c78536059d01b37f19c87",
+      "essential": [],
+      "module": "fbridge",
+      "needs": [],
+      "steps": 338
+    },
+    "ppfcode1": {
+      "contract_sha256": "c9a69028b32bdf972d2fd3aee5e27ae44a7b7528112559c0e998782796beecdc",
+      "essential": [],
+      "module": "fbridge",
+      "needs": [
+        "ppfv1prop"
+      ],
+      "steps": 34
+    },
+    "ppfcode2": {
+      "contract_sha256": "fc0a040ffb395d413157c0e4e09e5f23bd4996c80eff60ceda1bd50c22f61ef3",
+      "essential": [],
+      "module": "fbridge",
+      "needs": [
+        "ppfv2prop"
+      ],
+      "steps": 34
+    },
+    "ppfcoord1": {
+      "contract_sha256": "61e2eb12ab5c544621318093ba61edea781eed532e31986a6fb0037063affdbc",
+      "essential": [
+        "ppfval.f",
+        "ppfval.a"
+      ],
+      "module": "fbridge",
+      "needs": [
+        "ppfcode1",
+        "ppfval"
+      ],
+      "steps": 50
+    },
+    "ppfcoord2": {
+      "contract_sha256": "9c3f683581e66ae241d3e01a8f350c540558feb6172b9d26f49d461394332114",
+      "essential": [
+        "ppfval.f",
+        "ppfval.a"
+      ],
+      "module": "fbridge",
+      "needs": [
+        "ppfcode2",
+        "ppfval"
+      ],
+      "steps": 50
+    },
+    "ppfima": {
+      "contract_sha256": "cc833d9e9234b82313779cde311522cb51bcc084f8e7e306dfa317c9a91afa76",
+      "essential": [
+        "ppfima.p",
+        "ppfima.f",
+        "ppfima.i"
+      ],
+      "module": "seg",
+      "needs": [
+        "ppfimad"
+      ],
+      "steps": 73
+    },
+    "ppfimad": {
+      "contract_sha256": "874b1cae98673f8a820b7ff5ab34ad2448b50dd7269b5a25dd484aaaa730e191",
+      "essential": [
+        "ppfimad.p",
+        "ppfimad.f",
+        "ppfimad.i",
+        "ppfimad.a",
+        "ppfimad.b"
+      ],
+      "module": "seg",
+      "needs": [
+        "ppctsub",
+        "ppeecl",
+        "ppf1",
+        "ppfcl",
+        "ppfrev",
+        "ppfseg",
+        "ppfsegel"
+      ],
+      "steps": 722
+    },
+    "ppflat0ne2": {
+      "contract_sha256": "66ef54ba037f39054ea836faae5983af661508103ab98774741c80fe702d9c2c",
+      "essential": [],
+      "module": "midpoint",
+      "needs": [],
+      "steps": 1
+    },
+    "ppflatbase": {
+      "contract_sha256": "1511d535dda05dfe8a7466a226c1cfb0196e7a0edea7f535ca96fa7dd4bda99e",
+      "essential": [],
+      "module": "flat",
+      "needs": [],
+      "steps": 16
+    },
+    "ppflatboth": {
+      "contract_sha256": "911da5738e24ce92bab87f80099795da7534b4cb592005e8f653bc07395e6d96",
+      "essential": [],
+      "module": "flat",
+      "needs": [
+        "ppflatg",
+        "ppflatge"
+      ],
+      "steps": 13
+    },
+    "ppflatcancel": {
+      "contract_sha256": "7c9454f1b3abffd5ad3bd283ecfc00b883c7ec241d089a636dd650ecf6393b2a",
+      "essential": [
+        "ppflatcancel.1",
+        "ppflatcancel.2"
+      ],
+      "module": "midpoint",
+      "needs": [],
+      "steps": 55
+    },
+    "ppflatg": {
+      "contract_sha256": "6542b93825c7052ae6a6d5bde5c90e3f8a613bb955c94264bb68fbd0e30ba15d",
+      "essential": [],
+      "module": "flat",
+      "needs": [],
+      "steps": 12
+    },
+    "ppflatge": {
+      "contract_sha256": "0f7525bada26df4bca5b1229d900f21f6d5b7f5a0609a6d2a6ef33e3239659a4",
+      "essential": [],
+      "module": "flat",
+      "needs": [],
+      "steps": 12
+    },
+    "ppflathalf": {
+      "contract_sha256": "ef08ae5f1e85caacd5880c18b5edc507c6cadc6ea2efd05ba8e51f98ec13616e",
+      "essential": [],
+      "module": "midpoint",
+      "needs": [],
+      "steps": 48
+    },
+    "ppflatin": {
+      "contract_sha256": "15b841c8e7c2f8fec844595a5e184eca397ab3aad760bccf62038931e31c6293",
+      "essential": [],
+      "module": "flat",
+      "needs": [
+        "ppflatboth"
+      ],
+      "steps": 26
+    },
+    "ppflatmidnp": {
+      "contract_sha256": "dd5f1c0947b3fd0df1add046e49508d987ba0102bc94b4fa72ea93f3e792fb2d",
+      "essential": [],
+      "module": "midpoint",
+      "needs": [
+        "ppflatmidpn"
+      ],
+      "steps": 37
+    },
+    "ppflatmidpn": {
+      "contract_sha256": "bcfcca0149ccd46c2943629d63d8526a623e3e5db417ea557885787f453f9a82",
+      "essential": [],
+      "module": "midpoint",
+      "needs": [
+        "ppflatcancel"
+      ],
+      "steps": 8
+    },
+    "ppflatne": {
+      "contract_sha256": "63a05272ea0b5c853c522779ae7cfce4d31c4020767e7063d5be8bd5c0ab195d",
+      "essential": [],
+      "module": "flat",
+      "needs": [
+        "ppflatin"
+      ],
+      "steps": 8
+    },
+    "ppflatneg": {
+      "contract_sha256": "f2ca75f91ff0e370ca84375757cbc133d41f550bbfca08354b3c59cb4141f8a0",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatpos"
+      ],
+      "steps": 6
+    },
+    "ppflatneg2ne0": {
+      "contract_sha256": "61183f03bdd74ab07f45174e9995b40522cec3c049c67552217f9bf2564f2951",
+      "essential": [],
+      "module": "midpoint",
+      "needs": [],
+      "steps": 4
+    },
+    "ppflatpos": {
+      "contract_sha256": "47d69431163ab95373736417245e31eee4b348a6020318096199ea4fdcdaccc8",
+      "essential": [],
+      "module": "points",
+      "needs": [],
+      "steps": 6
+    },
+    "ppflatpt": {
+      "contract_sha256": "1268816705dc68e7643a536e3819c47b618d1112a8f5afb4e634cf3ffcb79171",
+      "essential": [
+        "ppflatpt.1",
+        "ppflatpt.2"
+      ],
+      "module": "points",
+      "needs": [
+        "ppflatbase"
+      ],
+      "steps": 86
+    },
+    "ppflatu": {
+      "contract_sha256": "da085ff68c418592764a4ebec3f05ce726c1942a84ab09f78abbc6bc22323f9f",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatpt"
+      ],
+      "steps": 5
+    },
+    "ppflatv": {
+      "contract_sha256": "bf9fe15f1c0a03962b3fc60b3077393b4d93f18a035a38384afe84825f8e6bbf",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatpos",
+        "ppflatpt"
+      ],
+      "steps": 11
+    },
+    "ppflatx": {
+      "contract_sha256": "eadfa8f5e0f0f517fc91ca7249ea1928487f111e958842deba2961a628f52f6c",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatneg",
+        "ppflatpt"
+      ],
+      "steps": 13
+    },
+    "ppflaty": {
+      "contract_sha256": "f71982491463c8113a6ff07048c82b587c7a4635911cc9a6d55c8c5bf6d376c0",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatneg",
+        "ppflatpos",
+        "ppflatpt"
+      ],
+      "steps": 12
+    },
+    "ppflatz": {
+      "contract_sha256": "70889b1f321e4be4598b7ee1ef06cb3194085c2cb093ed61040278682943ca00",
+      "essential": [],
+      "module": "points",
+      "needs": [
+        "ppflatneg",
+        "ppflatpos",
+        "ppflatpt"
+      ],
+      "steps": 12
+    },
+    "ppfrev": {
+      "contract_sha256": "d2cf751b8ae7f7a8f341bdbcbafb0aa359e8eb4d958b23b95bbbb1c829f5954e",
+      "essential": [
+        "ppfrev.p",
+        "ppfrev.f",
+        "ppfrev.i",
+        "ppfrev.1",
+        "ppfrev.2",
+        "ppfrev.3",
+        "ppfrev.4"
+      ],
+      "module": "frev",
+      "needs": [
+        "ppeeeq",
+        "ppf1",
+        "ppfcl",
+        "ppfcoord1",
+        "ppfcoord2",
+        "ppfrevit",
+        "ppfrevpt"
+      ],
+      "steps": 3518
+    },
+    "ppfrevit": {
+      "contract_sha256": "cf4319d172d162c2f3b3f3efa1f5826685dab8dd6567398373948d19f50d1c71",
+      "essential": [
+        "ppfrevit.p",
+        "ppfrevit.i"
+      ],
+      "module": "frev",
+      "needs": [
+        "ppdiskex",
+        "ppfrevpt",
+        "ppitv"
+      ],
+      "steps": 1837
+    },
+    "ppfrevpt": {
+      "contract_sha256": "3ab4be1c8a0066f85dcd679d07a0338143abff2f66d70c61581b18ae57d9a7d8",
+      "essential": [
+        "ppfrevpt.p"
+      ],
+      "module": "frev",
+      "needs": [
+        "ppdiskcvxd"
+      ],
+      "steps": 1489
+    },
+    "ppfseg": {
+      "contract_sha256": "8c4b997d138de94602c3b4bdd60e1863f978357d1b46c659100a274618396c98",
+      "essential": [
+        "ppfseg.p",
+        "ppfseg.f",
+        "ppfseg.a",
+        "ppfseg.b",
+        "ppfseg.z"
+      ],
+      "module": "seg",
+      "needs": [
+        "ppbt2w",
+        "ppcoeq",
+        "ppfcl",
+        "ppfcoord1",
+        "ppfcoord2"
+      ],
+      "steps": 282
+    },
+    "ppfsegel": {
+      "contract_sha256": "e90f586081fb829f92a5bddf74c039cda5b228ef7da434eb10ec510abb73fd44",
+      "essential": [
+        "ppfsegel.p",
+        "ppfsegel.f",
+        "ppfsegel.i",
+        "ppfsegel.a",
+        "ppfsegel.b",
+        "ppfsegel.z"
+      ],
+      "module": "seg",
+      "needs": [
+        "ppcoeq",
+        "ppdiskex",
+        "ppfcl",
+        "ppfcoord1",
+        "ppfcoord2",
+        "ppfseg",
+        "ppitv"
+      ],
+      "steps": 382
+    },
+    "ppfv1prop": {
+      "contract_sha256": "48e96202e5aaf6607e257ca2e4adf7440d1e37211c0b3d83e3cd4263b5378ea1",
+      "essential": [],
+      "module": "compat",
+      "needs": [],
+      "steps": 30
+    },
+    "ppfv2prop": {
+      "contract_sha256": "5976fde38d25ac7aa866dcbd8ae584a76757098c2f26af2490b885e616e1ce99",
+      "essential": [],
+      "module": "compat",
+      "needs": [],
+      "steps": 30
+    },
+    "ppfval": {
+      "contract_sha256": "c2c9edcd554d4f087de7dd1bcc9fe991a9d97211041c39d61928390968a45e78",
+      "essential": [
+        "ppfval.f",
+        "ppfval.a"
+      ],
+      "module": "fbridge",
+      "needs": [],
+      "steps": 125
+    },
+    "ppgramdiag": {
+      "contract_sha256": "da0e2bd0b912afe53fa710b672eedea789044edd19d2385b5b02efc46c673abc",
+      "essential": [
+        "ppgramdiag.1",
+        "ppgramdiag.2"
+      ],
+      "module": "gram",
+      "needs": [],
+      "steps": 43
+    },
+    "ppgramge": {
+      "contract_sha256": "5f0b2f9de6fcd250a62bcc8c9ffe4b6ec0a9c24cddb10663769bbf47165e52cb",
+      "essential": [
+        "ppgramrng.1",
+        "ppgramrng.2",
+        "ppgramrng.3",
+        "ppgramrng.4",
+        "ppgramrng.5",
+        "ppgramrng.6"
+      ],
+      "module": "range",
+      "needs": [
+        "ppgramprod"
+      ],
+      "steps": 145
+    },
+    "ppgramhpos": {
+      "contract_sha256": "6f9913651952c76b28a9ad2e41171a0873e877f547f18a67db4063262579a318",
+      "essential": [
+        "ppgramrng.1",
+        "ppgramrng.2",
+        "ppgramrng.3",
+        "ppgramrng.4",
+        "ppgramrng.5",
+        "ppgramrng.6"
+      ],
+      "module": "range",
+      "needs": [],
+      "steps": 107
+    },
+    "ppgramle": {
+      "contract_sha256": "7d1f65b4543b6fa360e66fb76847e1e6df2ff3c0499d788a564a2490849c8637",
+      "essential": [
+        "ppgramle.1",
+        "ppgramle.2",
+        "ppgramle.3",
+        "ppgramle.4",
+        "ppgramle.5",
+        "ppgramle.6"
+      ],
+      "module": "gram",
+      "needs": [
+        "ppdiskpol"
+      ],
+      "steps": 246
+    },
+    "ppgramprod": {
+      "contract_sha256": "ad4084d83ce133db8a12acb6c7369fb27df4e5194b7bf47109d765399c8d4a18",
+      "essential": [
+        "ppgramrng.1",
+        "ppgramrng.2",
+        "ppgramrng.3",
+        "ppgramrng.4",
+        "ppgramrng.5",
+        "ppgramrng.6"
+      ],
+      "module": "range",
+      "needs": [
+        "ppdiskpol"
+      ],
+      "steps": 300
+    },
+    "ppgramreal": {
+      "contract_sha256": "44bf34c06acf2b450089ae2fbbe5f2071b7a3cac7b981ec22ec1750c940ea3f2",
+      "essential": [
+        "ppgramrng.1",
+        "ppgramrng.2",
+        "ppgramrng.3",
+        "ppgramrng.4",
+        "ppgramrng.5"
+      ],
+      "module": "range",
+      "needs": [],
+      "steps": 34
+    },
+    "ppid6": {
+      "contract_sha256": "bcda6e85393ee1a822fd34c427e029d281c470b9f93b7965afcce7c3df87cc12",
+      "essential": [
+        "ppid6.1",
+        "ppid6.2",
+        "ppid6.3",
+        "ppid6.4",
+        "ppid6.5"
+      ],
+      "module": "identity",
+      "needs": [
+        "ppid6d"
+      ],
+      "steps": 33
+    },
+    "ppid6all": {
+      "contract_sha256": "39803c24de7ca631fccf6d309b9018572296e4a3a60e22a708f5f81be11f47bb",
+      "essential": [
+        "ppid6all.1",
+        "ppid6all.2"
+      ],
+      "module": "identity",
+      "needs": [
+        "ppid6d"
+      ],
+      "steps": 62
+    },
+    "ppid6closed": {
+      "contract_sha256": "3befb86abfdf67d61b61af2c057b073e0b26f82c23c6b54dc87bc3881c90af57",
+      "essential": [],
+      "module": "identity",
+      "needs": [
+        "ppid6all"
+      ],
+      "steps": 384
+    },
+    "ppid6d": {
+      "contract_sha256": "e32baa0f7b1c454a2304b44c34d7b7fbf0a6fdf989a58f820549f15aa5ab89ff",
+      "essential": [
+        "ppid6d.1",
+        "ppid6d.2",
+        "ppid6d.3",
+        "ppid6d.4"
+      ],
+      "module": "identity",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskeqd",
+        "ppdiskex",
+        "ppitv",
+        "pprayconst"
+      ],
+      "steps": 2172
+    },
+    "ppindep": {
+      "contract_sha256": "bb12d81dac1040ac3d0d68b0844750e07031a948749931865d75a6ceacb01606",
+      "essential": [],
+      "module": "total",
+      "needs": [
+        "ppflatne",
+        "ppnegative"
+      ],
+      "steps": 13
+    },
+    "ppiso": {
+      "contract_sha256": "8568e38d3829113686a956c7e59e95bfbe2a529b0df184c6703f7c350aa88e26",
+      "essential": [
+        "ppiso.r1",
+        "ppiso.r2",
+        "ppiso.r3",
+        "ppiso.r4",
+        "ppiso.nz",
+        "ppiso.ab"
+      ],
+      "module": "normalize",
+      "needs": [],
+      "steps": 136
+    },
+    "ppitv": {
+      "contract_sha256": "5b8f1eb157b60fe211318ab43977359ac58e737cce15710b431cb778a19a726a",
+      "essential": [
+        "ppitv.i",
+        "ppitv.x",
+        "ppitv.y",
+        "ppitv.z",
+        "ppitv.p"
+      ],
+      "module": "itv",
+      "needs": [
+        "ppitveq"
+      ],
+      "steps": 989
+    },
+    "ppitveq": {
+      "contract_sha256": "0983440925a91ac532410a6344f2052295747ec0f00642b53264818aef016f87",
+      "essential": [
+        "ppitveq.1",
+        "ppitveq.2",
+        "ppitveq.3"
+      ],
+      "module": "itv",
+      "needs": [],
+      "steps": 535
+    },
+    "ppjadd": {
+      "contract_sha256": "17e047579fd40f3cea9fae587390a5aad20ea7c3843a7dfacf4677d074694cdc",
+      "essential": [
+        "ppjadd.1",
+        "ppjadd.2",
+        "ppjadd.3",
+        "ppjadd.4",
+        "ppjadd.5",
+        "ppjadd.6",
+        "ppjadd.7",
+        "ppjadd.8",
+        "ppjadd.9"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 531
+    },
+    "ppjbin": {
+      "contract_sha256": "487793eb58e0b42bfa8239f2b090e64b800831f6d0953669f2a0e288a2c0fa17",
+      "essential": [
+        "ppjbin.1",
+        "ppjbin.2"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 124
+    },
+    "ppjcoord": {
+      "contract_sha256": "f29add9a5ba7549929d6c0b16f2f4599ef0c245c6491af218ae17e1be904a619",
+      "essential": [
+        "ppjcoord.1",
+        "ppjcoord.2",
+        "ppjcoord.3",
+        "ppjcoord.4"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjbin"
+      ],
+      "steps": 437
+    },
+    "ppjcre": {
+      "contract_sha256": "00bff3e3162129ecd9dbf1e1094231bd046835772ddb665722d4e8d3d1bd9ce8",
+      "essential": [
+        "ppjcre.1",
+        "ppjcre.2",
+        "ppjcre.3",
+        "ppjcre.4",
+        "ppjcre.5",
+        "ppjcre.6",
+        "ppjcre.7",
+        "ppjcre.8",
+        "ppjcre.9",
+        "ppjcre.10",
+        "ppjcre.11",
+        "ppjcre.12",
+        "ppjcre.13",
+        "ppjcre.14",
+        "ppjcre.15",
+        "ppjcre.16",
+        "ppjcre.17",
+        "ppjcre.18",
+        "ppjcre.19",
+        "ppjcre.20"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 19
+    },
+    "ppjere": {
+      "contract_sha256": "0cb213d8dbdafecb1fa0cc9c4529bea48e58a99166a40cfe4990b80e91e7fcfc",
+      "essential": [
+        "ppjere.1",
+        "ppjere.2",
+        "ppjere.3",
+        "ppjere.4",
+        "ppjere.5",
+        "ppjere.6",
+        "ppjere.7",
+        "ppjere.8",
+        "ppjere.9",
+        "ppjere.10",
+        "ppjere.11",
+        "ppjere.12",
+        "ppjere.13",
+        "ppjere.14",
+        "ppjere.15",
+        "ppjere.16",
+        "ppjere.17",
+        "ppjere.18",
+        "ppjere.19",
+        "ppjere.20"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 19
+    },
+    "ppjfac": {
+      "contract_sha256": "f34f853d154d11a514b3ad9b295676b2b17a875ebdc74ecb85f79b820994fd0b",
+      "essential": [
+        "ppjfac.1",
+        "ppjfac.2",
+        "ppjfac.3",
+        "ppjfac.4",
+        "ppjfac.5",
+        "ppjfac.6",
+        "ppjfac.7",
+        "ppjfac.8",
+        "ppjfac.9"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 759
+    },
+    "ppjform": {
+      "contract_sha256": "dea8a96885e3c646d2769004149dc5f9830b891f825d576af8e0b2123a064c64",
+      "essential": [
+        "ppjform.1",
+        "ppjform.2",
+        "ppjform.3",
+        "ppjform.4",
+        "ppjform.5",
+        "ppjform.6"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjadd",
+        "ppjcoord",
+        "ppjhom",
+        "ppjsub"
+      ],
+      "steps": 957
+    },
+    "ppjhom": {
+      "contract_sha256": "e0f748026336abd1f60ad5fabce9828f2014a2c2c3e34cd56674a97f7682ec78",
+      "essential": [
+        "ppjhom.1",
+        "ppjhom.2"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjbin"
+      ],
+      "steps": 403
+    },
+    "ppjlre": {
+      "contract_sha256": "c50f256acd242b7b76caaf9b20d7cca2cd1d527e7551e3448ef5c86fe2df1be6",
+      "essential": [
+        "ppjlre.1",
+        "ppjlre.2",
+        "ppjlre.3",
+        "ppjlre.4",
+        "ppjlre.5",
+        "ppjlre.6",
+        "ppjlre.7",
+        "ppjlre.8",
+        "ppjlre.9",
+        "ppjlre.10",
+        "ppjlre.11",
+        "ppjlre.12",
+        "ppjlre.13",
+        "ppjlre.14",
+        "ppjlre.15",
+        "ppjlre.16",
+        "ppjlre.17",
+        "ppjlre.18",
+        "ppjlre.19",
+        "ppjlre.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjcre",
+        "ppjere"
+      ],
+      "steps": 107
+    },
+    "ppjmre": {
+      "contract_sha256": "d1d89f622b2a387de5574efaab29682054f0f78745bdbab16941e49b330e8227",
+      "essential": [
+        "ppjmre.1",
+        "ppjmre.2",
+        "ppjmre.3",
+        "ppjmre.4",
+        "ppjmre.5",
+        "ppjmre.6",
+        "ppjmre.7",
+        "ppjmre.8",
+        "ppjmre.9",
+        "ppjmre.10",
+        "ppjmre.11",
+        "ppjmre.12",
+        "ppjmre.13",
+        "ppjmre.14",
+        "ppjmre.15",
+        "ppjmre.16",
+        "ppjmre.17",
+        "ppjmre.18",
+        "ppjmre.19",
+        "ppjmre.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjcre",
+        "ppjere"
+      ],
+      "steps": 107
+    },
+    "ppjnz": {
+      "contract_sha256": "66147b22056037082d95b1f76f197a5ca4e357b6d6b81f74f2a731ae3b7536e7",
+      "essential": [
+        "ppjnz.1",
+        "ppjnz.2",
+        "ppjnz.3",
+        "ppjnz.4"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 276
+    },
+    "ppjproj": {
+      "contract_sha256": "bd552402506623e635a90c35d1f255190ecaba52de2e123b2ffb8cf9905cc14e",
+      "essential": [
+        "ppjproj.1",
+        "ppjproj.2",
+        "ppjproj.3",
+        "ppjproj.4",
+        "ppjproj.5",
+        "ppjproj.6",
+        "ppjproj.7",
+        "ppjproj.8",
+        "ppjproj.9",
+        "ppjproj.10",
+        "ppjproj.11",
+        "ppjproj.12",
+        "ppjproj.13",
+        "ppjproj.14",
+        "ppjproj.15",
+        "ppjproj.16",
+        "ppjproj.17",
+        "ppjproj.18",
+        "ppjproj.19",
+        "ppjproj.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjlre",
+        "ppjmre",
+        "ppjquot",
+        "ppjunit",
+        "ppjwre"
+      ],
+      "steps": 149
+    },
+    "ppjquot": {
+      "contract_sha256": "397ee3acd9166205046712609a9d6ae3784443e95feb0a76bb36e03184e11779",
+      "essential": [
+        "ppjquot.1",
+        "ppjquot.2",
+        "ppjquot.3",
+        "ppjquot.4"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjnz"
+      ],
+      "steps": 859
+    },
+    "ppjsub": {
+      "contract_sha256": "f5e2b392388c096ed643ca5774a81e3887e1645472c8915406a4e6fac76562a7",
+      "essential": [
+        "ppjsub.1",
+        "ppjsub.2",
+        "ppjsub.3",
+        "ppjsub.4",
+        "ppjsub.5",
+        "ppjsub.6",
+        "ppjsub.7",
+        "ppjsub.8",
+        "ppjsub.9"
+      ],
+      "module": "project",
+      "needs": [],
+      "steps": 461
+    },
+    "ppjunit": {
+      "contract_sha256": "83fefb7561d57b8a5d1469f27781bb32b5e5f6a735480b53802cfae273200e7e",
+      "essential": [
+        "ppjunit.1",
+        "ppjunit.2",
+        "ppjunit.3",
+        "ppjunit.4",
+        "ppjunit.5",
+        "ppjunit.6",
+        "ppjunit.7",
+        "ppjunit.8",
+        "ppjunit.9",
+        "ppjunit.10",
+        "ppjunit.11",
+        "ppjunit.12",
+        "ppjunit.13",
+        "ppjunit.14",
+        "ppjunit.15",
+        "ppjunit.16",
+        "ppjunit.17",
+        "ppjunit.18",
+        "ppjunit.19",
+        "ppjunit.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjcre",
+        "ppjere",
+        "ppjfac",
+        "ppjform"
+      ],
+      "steps": 1154
+    },
+    "ppjwnz": {
+      "contract_sha256": "8d5f07577cad0e8f3777fcce661163d21a3ff2a78dfc71b024cc0b8c898cc62e",
+      "essential": [
+        "ppjwnz.1",
+        "ppjwnz.2",
+        "ppjwnz.3",
+        "ppjwnz.4",
+        "ppjwnz.5",
+        "ppjwnz.6",
+        "ppjwnz.7",
+        "ppjwnz.8",
+        "ppjwnz.9",
+        "ppjwnz.10",
+        "ppjwnz.11",
+        "ppjwnz.12",
+        "ppjwnz.13",
+        "ppjwnz.14",
+        "ppjwnz.15",
+        "ppjwnz.16",
+        "ppjwnz.17",
+        "ppjwnz.18",
+        "ppjwnz.19",
+        "ppjwnz.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjlre",
+        "ppjmre",
+        "ppjnz",
+        "ppjunit",
+        "ppjwre"
+      ],
+      "steps": 149
+    },
+    "ppjwre": {
+      "contract_sha256": "d02095c959b58ba74c81cd387b9a6515c2a5ba9f3deaad0c866a4a06c2ec1241",
+      "essential": [
+        "ppjwre.1",
+        "ppjwre.2",
+        "ppjwre.3",
+        "ppjwre.4",
+        "ppjwre.5",
+        "ppjwre.6",
+        "ppjwre.7",
+        "ppjwre.8",
+        "ppjwre.9",
+        "ppjwre.10",
+        "ppjwre.11",
+        "ppjwre.12",
+        "ppjwre.13",
+        "ppjwre.14",
+        "ppjwre.15",
+        "ppjwre.16",
+        "ppjwre.17",
+        "ppjwre.18",
+        "ppjwre.19",
+        "ppjwre.20"
+      ],
+      "module": "project",
+      "needs": [
+        "ppjcre",
+        "ppjere"
+      ],
+      "steps": 85
+    },
+    "ppkleing": {
+      "contract_sha256": "4182e5c1633aecff3149dca518c23cf9f8f9a2a1924e0674fd0e5b0076575ccf",
+      "essential": [],
+      "module": "total",
+      "needs": [
+        "ppmodel"
+      ],
+      "steps": 664
+    },
+    "ppkleinld": {
+      "contract_sha256": "4ddb9b5dd88f33436210cfb9a53b32f8f5496dccd978d939b82af5ef7ae073a0",
+      "essential": [],
+      "module": "dim",
+      "needs": [
+        "ppkleing",
+        "ppmdimstr"
+      ],
+      "steps": 535
+    },
+    "ppkleinmem": {
+      "contract_sha256": "4991ddf17be70f98b69635404cfc1ca83adbb25c8e3757a2bba0ff30b8a65002",
+      "essential": [],
+      "module": "total",
+      "needs": [
+        "ppkleing",
+        "ppkleinnot"
+      ],
+      "steps": 4717
+    },
+    "ppkleinnot": {
+      "contract_sha256": "e00c2c88bcf61d4626c96677ef6b1737f94f0d82c51bed0435a259f86bbc51dd",
+      "essential": [],
+      "module": "klein",
+      "needs": [
+        "ppantistruct"
+      ],
+      "steps": 1113
+    },
+    "ppliftd1": {
+      "contract_sha256": "5ccb47e212dfbf73b2f47ed497ba562de751a468eac7288a4015b0420b3dfa50",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdiag",
+        "ppdiskdval"
+      ],
+      "steps": 99
+    },
+    "ppliftdge0": {
+      "contract_sha256": "ead50764dec9ab299cb676aa9eff62cba92648319de5c1f971b6593bc7bc6615",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdge",
+        "ppdiskdre"
+      ],
+      "steps": 55
+    },
+    "ppliftgram": {
+      "contract_sha256": "ad4128b3e485d0d6ee528e74274b9847b1b83ae479ebc52a6a3e821fdd67fb26",
+      "essential": [
+        "ppliftgram.1",
+        "ppliftgram.2",
+        "ppliftgram.3",
+        "ppliftgram.4",
+        "ppliftgram.5",
+        "ppliftgram.6"
+      ],
+      "module": "lift",
+      "needs": [],
+      "steps": 147
+    },
+    "pplifthmul": {
+      "contract_sha256": "f16b4eff858b1a434bbbd486391087ee3c4816bc87adac633d761c6619b6cac3",
+      "essential": [
+        "pplift.p",
+        "pplift.a"
+      ],
+      "module": "lift",
+      "needs": [
+        "pplifthre",
+        "pplifths"
+      ],
+      "steps": 163
+    },
+    "pplifthpos": {
+      "contract_sha256": "c74bd3fd7252694d0acc15b67b846440375a410c16f9b287ba798e30a7f6247e",
+      "essential": [
+        "pplift.p",
+        "pplift.a"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdisknd",
+        "ppdisknposd"
+      ],
+      "steps": 62
+    },
+    "pplifthre": {
+      "contract_sha256": "c7989688ab3bc8dfca894be03a1c7bcc602ba16b556e07fed0d2fe47f1349c2b",
+      "essential": [
+        "pplift.p",
+        "pplift.a"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdisknd",
+        "ppdisknposd"
+      ],
+      "steps": 77
+    },
+    "pplifths": {
+      "contract_sha256": "dc961b291a4dee8c15c1ba80040faa93b04f282a3ce290320d8ef91d8998e14c",
+      "essential": [
+        "pplift.p",
+        "pplift.a"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdisknd",
+        "ppdisknposd"
+      ],
+      "steps": 173
+    },
+    "ppliftm1": {
+      "contract_sha256": "9f9645b3ac51963e550d134142c5c4f847235c893326f510d1f582f133562d8a",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppliftd1"
+      ],
+      "steps": 40
+    },
+    "ppliftmcom": {
+      "contract_sha256": "ccffe708197ff2ce21f3083b2ed555ae6c95e87bb3adf126b4cb5c3f32933d64",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskss",
+        "pplifthre",
+        "ppliftquot",
+        "ppmnormcom"
+      ],
+      "steps": 469
+    },
+    "ppliftmge": {
+      "contract_sha256": "2429e01531adefb21f1db9a67a8c3277dd8c3d95471dfb682eebd75be7ded340",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdge",
+        "ppdiskdre",
+        "ppliftdge0"
+      ],
+      "steps": 103
+    },
+    "ppliftmgt": {
+      "contract_sha256": "9ac7e398e3bf3ced3d8800a758cb92d45d92dcdd60959a9f914bc4ef463cc822",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db",
+        "pplift.ne"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdgt",
+        "ppdiskdre",
+        "ppliftdge0"
+      ],
+      "steps": 104
+    },
+    "ppliftmre": {
+      "contract_sha256": "44b95672f8020145ca28754814710a459c196240046747ae8869f2bbd9248c2f",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdre",
+        "ppliftdge0"
+      ],
+      "steps": 34
+    },
+    "ppliftms": {
+      "contract_sha256": "6401da2d3fb39c9a9c2e24486d1d17dc5461ffc81d51c085524d0ef9adcb3af9",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdre",
+        "ppliftdge0"
+      ],
+      "steps": 62
+    },
+    "ppliftpair": {
+      "contract_sha256": "587b7ff00b4edf29e5341bdcfd7b8b7bb102904bb798fdc6572e891be2b519d8",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdisknred",
+        "pplifthpos",
+        "pplifthre",
+        "ppliftmre",
+        "ppliftquot"
+      ],
+      "steps": 904
+    },
+    "ppliftquot": {
+      "contract_sha256": "7f35a203e7e6f40f3506b6c17471ea3246042a387643e0f4e4cf9f9e4511894f",
+      "essential": [
+        "pplift.dp",
+        "pplift.dd",
+        "pplift.da",
+        "pplift.db"
+      ],
+      "module": "lift",
+      "needs": [
+        "ppdiskdval",
+        "ppdiskmixpos",
+        "ppdisknd",
+        "ppdisknposd",
+        "ppdisknred",
+        "ppliftgram"
+      ],
+      "steps": 359
+    },
+    "ppma1": {
+      "contract_sha256": "e19f421e663998b37359a03f710789ba3d319bf8dea39cc27d8296f9092c89a6",
+      "essential": [
+        "ppma1.p",
+        "ppma1.d"
+      ],
+      "module": "classes",
+      "needs": [
+        "ppmdval",
+        "ppmnormcl",
+        "ppmnormcom"
+      ],
+      "steps": 756
+    },
+    "ppma3": {
+      "contract_sha256": "12d0c75da82385e13b6cea35821a9e06983138794ca1c3f79d421d82f184f42b",
+      "essential": [
+        "ppma3.pw",
+        "ppma3.dw"
+      ],
+      "module": "a3",
+      "needs": [
+        "ppdiska3d"
+      ],
+      "steps": 259
+    },
+    "ppma4": {
+      "contract_sha256": "44771625bc3902112799683942969020e0925df162dd059838f1a13eaa568f81",
+      "essential": [
+        "ppma4.p",
+        "ppma4.i",
+        "ppma4.ext"
+      ],
+      "module": "segment",
+      "needs": [
+        "ppma4deg"
+      ],
+      "steps": 798
+    },
+    "ppma4coord": {
+      "contract_sha256": "92043b9a809b64e5431c460501bf859dd145b7c154783eefba17d27ea59e34b6",
+      "essential": [
+        "ppma4coord.a",
+        "ppma4coord.b"
+      ],
+      "module": "segment",
+      "needs": [],
+      "steps": 51
+    },
+    "ppma4deg": {
+      "contract_sha256": "5d0113ea8728c3401ca91cfe1c106cfdda0a522fd93b968277466f7645f3db45",
+      "essential": [
+        "ppma4deg.p",
+        "ppma4deg.i",
+        "ppma4deg.ext"
+      ],
+      "module": "segment",
+      "needs": [
+        "ppdiskpu",
+        "ppdiskpx",
+        "ppdiskxu",
+        "ppma4erase"
+      ],
+      "steps": 365
+    },
+    "ppma4endpoint": {
+      "contract_sha256": "a2057368f259a3a94be59cd0e9c62e63dab78b2a146a4ad38958b9ee641ae96f",
+      "essential": [
+        "ppma4endpoint.p",
+        "ppma4endpoint.i",
+        "ppma4endpoint.x",
+        "ppma4endpoint.y"
+      ],
+      "module": "segment",
+      "needs": [
+        "ppaschintro",
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskex",
+        "ppma4coord"
+      ],
+      "steps": 123
+    },
+    "ppma4erase": {
+      "contract_sha256": "07787420d5b466a81255df86f3b6ad576c14f89e1cf3813498621c5ebcbd01ae",
+      "essential": [
+        "ppma4erase.p",
+        "ppma4erase.i",
+        "ppma4erase.ext",
+        "ppma4erase.start"
+      ],
+      "module": "segment",
+      "needs": [
+        "ppma4endpoint",
+        "ppma4start"
+      ],
+      "steps": 562
+    },
+    "ppma4ext": {
+      "contract_sha256": "71464b86a31f8306d81b794b8b724faf59e3c6a6c343c42078eede64065f7dd0",
+      "essential": [
+        "ppma4ext.p",
+        "ppma4ext.d",
+        "ppma4ext.i"
+      ],
+      "module": "build",
+      "needs": [
+        "ppbuild"
+      ],
+      "steps": 534
+    },
+    "ppma4safe": {
+      "contract_sha256": "ab3116a03232ac5c7be00e7313b39c2b3a795b2ee65eedf6571f8358155ce284",
+      "essential": [
+        "ppma4safe.p",
+        "ppma4safe.d",
+        "ppma4safe.i"
+      ],
+      "module": "safe4",
+      "needs": [
+        "ppma4ext",
+        "ppmdiskcb",
+        "ppmitvcb",
+        "ppmquotcb"
+      ],
+      "steps": 435
+    },
+    "ppma4start": {
+      "contract_sha256": "1c86383c5a7d0a00311a1e3413ccb67b02f14c90a32cbc0f7dd2a58e3921889a",
+      "essential": [
+        "ppma4start.ext",
+        "ppma4start.start"
+      ],
+      "module": "segment",
+      "needs": [],
+      "steps": 581
+    },
+    "ppma5": {
+      "contract_sha256": "679c640a7c100591efc3c7e760cb5200e10f9d8a931c554dbc3f2099f0a082f2",
+      "essential": [
+        "ppma5.a3",
+        "ppma5.law"
+      ],
+      "module": "comparison",
+      "needs": [
+        "ppmcp5d"
+      ],
+      "steps": 3339
+    },
+    "ppma5alpha": {
+      "contract_sha256": "e2a75f74d32d0b27a511f864b87005ccd84447dc9a60548f0c9b057a3e44ab92",
+      "essential": [
+        "ppma5alpha.1",
+        "ppma5alpha.2",
+        "ppma5alpha.3",
+        "ppma5alpha.4",
+        "ppma5alpha.5",
+        "ppma5alpha.6",
+        "ppma5alpha.7",
+        "ppma5alpha.8",
+        "ppma5alpha.9",
+        "ppma5alpha.10"
+      ],
+      "module": "calculation",
+      "needs": [
+        "ppma5norm",
+        "ppxda"
+      ],
+      "steps": 59
+    },
+    "ppma5beta": {
+      "contract_sha256": "84e478df902dd43df13f4d362fa3e519958e4ac54f1767fb26c79ef82b4bc4e8",
+      "essential": [
+        "ppma5beta.1",
+        "ppma5beta.2",
+        "ppma5beta.3",
+        "ppma5beta.4",
+        "ppma5beta.5",
+        "ppma5beta.6",
+        "ppma5beta.7",
+        "ppma5beta.8",
+        "ppma5beta.9",
+        "ppma5beta.10"
+      ],
+      "module": "calculation",
+      "needs": [
+        "ppma5norm",
+        "ppxdt"
+      ],
+      "steps": 59
+    },
+    "ppma5cross": {
+      "contract_sha256": "fdee0de99e0700832673b0b095d24b540b6b457a5c0ab680e094afb0d2484b88",
+      "essential": [
+        "ppma5cross.1",
+        "ppma5cross.2",
+        "ppma5cross.3"
+      ],
+      "module": "calculation",
+      "needs": [],
+      "steps": 192
+    },
+    "ppma5eval": {
+      "contract_sha256": "4640a81909e51fb62c404372c854d829ea64814e2a21665f51b239f0107ac87d",
+      "essential": [
+        "ppma5eval.1",
+        "ppma5eval.2",
+        "ppma5eval.3",
+        "ppma5eval.4",
+        "ppma5eval.5",
+        "ppma5eval.6",
+        "ppma5eval.7",
+        "ppma5eval.8",
+        "ppma5eval.9",
+        "ppma5eval.10",
+        "ppma5eval.11",
+        "ppma5eval.12"
+      ],
+      "module": "calculation",
+      "needs": [
+        "ppma5alpha",
+        "ppma5beta"
+      ],
+      "steps": 337
+    },
+    "ppma5expand": {
+      "contract_sha256": "fd1480de0616b9a859505fac8c6543e0f507e5d48a2bf5dfb6bc49952cdcdda7",
+      "essential": [
+        "ppma5expand.1",
+        "ppma5expand.2",
+        "ppma5expand.3"
+      ],
+      "module": "calculation",
+      "needs": [
+        "ppma5cross"
+      ],
+      "steps": 383
+    },
+    "ppma5norm": {
+      "contract_sha256": "964e66e132cf794cd61f0206094ef0daaa45a49aeb753906527bb5454b7f33e4",
+      "essential": [
+        "ppma5norm.1",
+        "ppma5norm.2",
+        "ppma5norm.3",
+        "ppma5norm.4",
+        "ppma5norm.5",
+        "ppma5norm.6"
+      ],
+      "module": "calculation",
+      "needs": [
+        "ppma5expand"
+      ],
+      "steps": 148
+    },
+    "ppma5safe": {
+      "contract_sha256": "41f5d3fade37a05c8cfe21bd9d466b77f52f12e931ae752ab37110a9cd28d1b9",
+      "essential": [
+        "ppma5safe.p",
+        "ppma5safe.d",
+        "ppma5safe.i"
+      ],
+      "module": "safe5",
+      "needs": [
+        "ppcompd"
+      ],
+      "steps": 992
+    },
+    "ppmassemble": {
+      "contract_sha256": "04cc26c1f49f7915c974585ca56ecde490f8be1be9479926bfbc6411ad18ba5c",
+      "essential": [
+        "ppmassemble.p",
+        "ppmassemble.d",
+        "ppmassemble.i",
+        "ppmassemble.c",
+        "ppmassemble.b",
+        "ppmassemble.cb",
+        "ppmassemble.l"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 362
+    },
+    "ppmax1d": {
+      "contract_sha256": "f476eb89c887e3aec2264acb6e0103ed103daeb26f31b03ffa67e78f2652e8cc",
+      "essential": [
+        "ppmax1d.1",
+        "ppmax1d.2"
+      ],
+      "module": "compat",
+      "needs": [],
+      "steps": 23
+    },
+    "ppmax2d": {
+      "contract_sha256": "19e2986a39c36916c56ec08427a81e1c06dcaa9fa4f2c6b5cda52a5e359bd446",
+      "essential": [
+        "ppmax2d.1",
+        "ppmax2d.2"
+      ],
+      "module": "compat",
+      "needs": [],
+      "steps": 23
+    },
+    "ppmbase": {
+      "contract_sha256": "ca1b1def66ee809b5ee29364e0d0f770cc9ed21433dca0ceffd17e6a85dcedfa",
+      "essential": [
+        "ppmbase.p",
+        "ppmbase.w",
+        "ppmbase.g"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 121
+    },
+    "ppmbuildalg": {
+      "contract_sha256": "9d64af9b8d513dfe7118c52766e554d3a2142205720d0350eeaa46ea819f811b",
+      "essential": [
+        "ppmbuildalg.p",
+        "ppmbuildalg.d",
+        "ppmbuildalg.i",
+        "ppmbuildalg.1",
+        "ppmbuildalg.2",
+        "ppmbuildalg.3",
+        "ppmbuildalg.4",
+        "ppmbuildalg.5",
+        "ppmbuildalg.6",
+        "ppmbuildalg.7",
+        "ppmbuildalg.8",
+        "ppmbuildalg.9",
+        "ppmbuildalg.10",
+        "ppmbuildalg.11",
+        "ppmbuildalg.12",
+        "ppmbuildalg.13",
+        "ppmbuildalg.14",
+        "ppmbuildalg.15",
+        "ppmbuildalg.16"
+      ],
+      "module": "build",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppjcre",
+        "ppjere",
+        "ppjlre",
+        "ppjmre",
+        "ppjproj",
+        "ppjwnz",
+        "ppjwre",
+        "pplifthpos",
+        "pplifthre",
+        "pplifths",
+        "ppliftmre",
+        "ppliftpair",
+        "ppmbuildproj"
+      ],
+      "steps": 2072
+    },
+    "ppmbuildproj": {
+      "contract_sha256": "8cfdb47931fd4b277b4474a47696569f051a94d5bb8b08d7688a299ed3e4790a",
+      "essential": [
+        "ppmbuildproj.p",
+        "ppmbuildproj.d",
+        "ppmbuildproj.i",
+        "ppmbuildproj.1",
+        "ppmbuildproj.2",
+        "ppmbuildproj.3",
+        "ppmbuildproj.4",
+        "ppmbuildproj.5",
+        "ppmbuildproj.6",
+        "ppmbuildproj.7",
+        "ppmbuildproj.8",
+        "ppmbuildproj.9",
+        "ppmbuildproj.10",
+        "ppmbuildproj.11",
+        "ppmbuildproj.12",
+        "ppmbuildproj.13",
+        "ppmbuildproj.14",
+        "ppmbuildproj.15",
+        "ppmbuildproj.16",
+        "ppmbuildproj.17",
+        "ppmbuildproj.18",
+        "ppmbuildproj.19",
+        "ppmbuildproj.20",
+        "ppmbuildproj.21",
+        "ppmbuildproj.22",
+        "ppmbuildproj.23"
+      ],
+      "module": "build",
+      "needs": [
+        "ppbuilditv",
+        "pplifthpos",
+        "pplifthre",
+        "ppmbuildwit",
+        "ppprojdist",
+        "ppprojmem",
+        "ppprojpos"
+      ],
+      "steps": 474
+    },
+    "ppmbuildray": {
+      "contract_sha256": "335170b152759f7f6c1d8a1ab6c6d5a193020f81ebcbf604880dd315235cc367",
+      "essential": [
+        "ppmbuildray.p",
+        "ppmbuildray.d",
+        "ppmbuildray.i",
+        "ppmbuildray.1",
+        "ppmbuildray.2",
+        "ppmbuildray.3",
+        "ppmbuildray.4",
+        "ppmbuildray.5",
+        "ppmbuildray.6",
+        "ppmbuildray.7",
+        "ppmbuildray.8",
+        "ppmbuildray.9",
+        "ppmbuildray.10",
+        "ppmbuildray.11"
+      ],
+      "module": "build",
+      "needs": [
+        "ppmbuildalg"
+      ],
+      "steps": 512
+    },
+    "ppmbuildwit": {
+      "contract_sha256": "ac39d1d215cb38772d67c4c18bbc37dbdd90a1ada9f1c628951a04bc3c7daf48",
+      "essential": [
+        "ppmbuildwit.1",
+        "ppmbuildwit.2",
+        "ppmbuildwit.3"
+      ],
+      "module": "build",
+      "needs": [],
+      "steps": 182
+    },
+    "ppmcp5d": {
+      "contract_sha256": "1f409fee23c75f88f6bc5ff4f4fdf96036a745674c29152b44b69ab81cd092b6",
+      "essential": [
+        "ppmcp5d.a3",
+        "ppmcp5d.law",
+        "ppmcp5d.x",
+        "ppmcp5d.y",
+        "ppmcp5d.z",
+        "ppmcp5d.u",
+        "ppmcp5d.a",
+        "ppmcp5d.b",
+        "ppmcp5d.c",
+        "ppmcp5d.v",
+        "ppmcp5d.pre"
+      ],
+      "module": "comparison",
+      "needs": [
+        "ppmcpeq",
+        "ppmcpne",
+        "ppmcpspec"
+      ],
+      "steps": 2649
+    },
+    "ppmcpbi": {
+      "contract_sha256": "ca6377788faebbc4b44e638a2be62e3608a3e108d12ba3c0ede10ea75ae86a60",
+      "essential": [
+        "ppmcpbi.1",
+        "ppmcpbi.2",
+        "ppmcpbi.3",
+        "ppmcpbi.4"
+      ],
+      "module": "comparison",
+      "needs": [
+        "ppmcpeq"
+      ],
+      "steps": 463
+    },
+    "ppmcpeq": {
+      "contract_sha256": "df2646c32e29de50b552534c4758135410a96ef4062dec32fad02e74114399e7",
+      "essential": [
+        "ppmcpeq.1",
+        "ppmcpeq.2",
+        "ppmcpeq.3",
+        "ppmcpeq.4"
+      ],
+      "module": "comparison",
+      "needs": [],
+      "steps": 485
+    },
+    "ppmcpne": {
+      "contract_sha256": "ea751f6a5848dfec2e7a3db308c81cd2c4e034771e083e0a7304a6b35368687f",
+      "essential": [
+        "ppmcpne.a3",
+        "ppmcpne.x",
+        "ppmcpne.y",
+        "ppmcpne.a",
+        "ppmcpne.ne",
+        "ppmcpne.edge"
+      ],
+      "module": "comparison",
+      "needs": [],
+      "steps": 381
+    },
+    "ppmcpspec": {
+      "contract_sha256": "2819ec56ca47da05996b9f4bdc9a1c0dfcb4a26cc4cd95e3216e25a30fd96d51",
+      "essential": [
+        "ppmcpspec.law"
+      ],
+      "module": "comparison",
+      "needs": [
+        "ppmcpbi"
+      ],
+      "steps": 1050
+    },
+    "ppmdex": {
+      "contract_sha256": "9330e9eca3c581974d1b6316282c57accb4d7ed06f15e69e94481bac95ab85ef",
+      "essential": [
+        "ppmdex.p",
+        "ppmdex.d"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 180
+    },
+    "ppmdiff": {
+      "contract_sha256": "ad6e3e64029ef4be59d7da12739e7af6c93aff79cc40c311ee2c71db9fda2aca",
+      "essential": [
+        "ppmdiff.p",
+        "ppmdiff.d",
+        "ppmdiff.i",
+        "ppmdiff.a1",
+        "ppmdiff.a3",
+        "ppmdiff.a6",
+        "ppmdiff.a7",
+        "ppmdiff.a11",
+        "ppmdiff.a5",
+        "ppmdiff.a4",
+        "ppmdiff.x",
+        "ppmdiff.y",
+        "ppmdiff.z",
+        "ppmdiff.u",
+        "ppmdiff.v",
+        "ppmdiff.xu",
+        "ppmdiff.yu",
+        "ppmdiff.ne",
+        "ppmdiff.no"
+      ],
+      "module": "bridge",
+      "needs": [
+        "ppmbase",
+        "ppmitv",
+        "ppmraw",
+        "ppnegdiff"
+      ],
+      "steps": 664
+    },
+    "ppmdim2": {
+      "contract_sha256": "591f1d6faadff86b750989c7233e3721271b736474ebe319ef6cad3e1f71cb24",
+      "essential": [
+        "ppmdim2.p",
+        "ppmdim2.i",
+        "ppmdim2.base",
+        "ppmdim2.itv",
+        "ppmdim2.g"
+      ],
+      "module": "dim",
+      "needs": [
+        "ppdiskpv",
+        "ppdiskpx",
+        "ppdiskpy",
+        "ppmtriangle"
+      ],
+      "steps": 154
+    },
+    "ppmdimstr": {
+      "contract_sha256": "169e00f8bed3b4e63a458430c7f17c62577631e14f9ed9111d76e2401ec9599e",
+      "essential": [
+        "ppmdimstr.p",
+        "ppmdimstr.i",
+        "ppmdimstr.g"
+      ],
+      "module": "dim",
+      "needs": [
+        "ppdiskex",
+        "ppmbase",
+        "ppmdim2",
+        "ppmiex",
+        "ppmitv"
+      ],
+      "steps": 498
+    },
+    "ppmdimvyx": {
+      "contract_sha256": "7bb88db4320653422915f13d729eaa6a648157a831fd3e47d2f66f23269e7245",
+      "essential": [],
+      "module": "dim",
+      "needs": [
+        "pprayconst"
+      ],
+      "steps": 1221
+    },
+    "ppmdimxvy": {
+      "contract_sha256": "243eb9a6849e0a1e879cbec9fe7b5685def89f1a2fc3af9267b988210ea03f7d",
+      "essential": [],
+      "module": "dim",
+      "needs": [],
+      "steps": 547
+    },
+    "ppmdimxyv": {
+      "contract_sha256": "ac6c5682878225d69c1ffeee9f1933bac24123583311434c16d9f48145930754",
+      "essential": [],
+      "module": "dim",
+      "needs": [
+        "pprayconst"
+      ],
+      "steps": 1288
+    },
+    "ppmdiskcb": {
+      "contract_sha256": "47a178851b2d75d987bef23e09c886a9d5e2e06589b4939c36ce1e3bc1b027d0",
+      "essential": [],
+      "module": "safe4",
+      "needs": [],
+      "steps": 296
+    },
+    "ppmdist": {
+      "contract_sha256": "ebe06da42a3cdd0b83e9624027ff7d5de23729d44fe581b8639835fff891f6db",
+      "essential": [
+        "ppmdist.d",
+        "ppmdist.w",
+        "ppmdist.g"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 121
+    },
+    "ppmdval": {
+      "contract_sha256": "54f5be33ac2f2804ba0a0c983fa671b0731108e69f23c0c234ffeba4324aafc1",
+      "essential": [
+        "ppmdval.d"
+      ],
+      "module": "classes",
+      "needs": [
+        "ppmnormeq"
+      ],
+      "steps": 653
+    },
+    "ppmgb": {
+      "contract_sha256": "7bd9a341b9acafc965b0df2ab7f5a899070f0ffc49186da5698a6a380e2845b0",
+      "essential": [
+        "ppmgb.p",
+        "ppmgb.d",
+        "ppmgb.i",
+        "ppmgb.s",
+        "ppmgb.a6",
+        "ppmgb.a7",
+        "ppmgb.a11"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 284
+    },
+    "ppmgc": {
+      "contract_sha256": "a6f2cca66d381600e30dd29f49dacdc3dc6f9320f96d2e01fc754bb69e2defcc",
+      "essential": [
+        "ppmgc.p",
+        "ppmgc.d",
+        "ppmgc.i",
+        "ppmgc.s",
+        "ppmgc.a1",
+        "ppmgc.a3"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 117
+    },
+    "ppmgcb": {
+      "contract_sha256": "90a6aa7cfa38081fc261de716dcb4b9bda31789026efe59f63d014b0f918b989",
+      "essential": [
+        "ppmgcb.p",
+        "ppmgcb.d",
+        "ppmgcb.i",
+        "ppmgcb.s",
+        "ppmgcb.a5",
+        "ppmgcb.a4"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 340
+    },
+    "ppmgex": {
+      "contract_sha256": "0808deb3b87bf0c0316e943eea8fae8e2a1780c7dda3319e36c13b6d5bc8b23d",
+      "essential": [
+        "ppmgex.g"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 20
+    },
+    "ppmid1": {
+      "contract_sha256": "bc37de4d7a11bc199cc2cfaa71177fe8cd0ea28c214ccd1018daabe7b0b187d2",
+      "essential": [
+        "ppmid.p",
+        "ppmid.i"
+      ],
+      "module": "diagonals",
+      "needs": [
+        "ppcoeq",
+        "ppdiskex",
+        "ppdiskpu",
+        "ppdiskpv",
+        "ppdiskpx",
+        "ppdisku1",
+        "ppdisku2",
+        "ppdiskv1",
+        "ppdiskv2",
+        "ppdiskx1",
+        "ppdiskx2",
+        "ppitv",
+        "ppweights1"
+      ],
+      "steps": 487
+    },
+    "ppmid2": {
+      "contract_sha256": "3c15d918f38bae0b5779c914979beff304c749a97e864a62ccc880b257661cdf",
+      "essential": [
+        "ppmid.p",
+        "ppmid.i"
+      ],
+      "module": "diagonals",
+      "needs": [
+        "ppcoeq",
+        "ppdiskex",
+        "ppdiskpu",
+        "ppdiskpy",
+        "ppdiskpz",
+        "ppdisku1",
+        "ppdisku2",
+        "ppdisky1",
+        "ppdisky2",
+        "ppdiskz1",
+        "ppdiskz2",
+        "ppitv",
+        "ppweights2"
+      ],
+      "steps": 487
+    },
+    "ppmiex": {
+      "contract_sha256": "da74a1a4f3d46ee8ceada25fd069ebacdea5f7c444656e85104ecac53547c772",
+      "essential": [
+        "ppmiex.p",
+        "ppmiex.i"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 168
+    },
+    "ppmitv": {
+      "contract_sha256": "100cb5b78bb94e74148dd27ffd170129469eee93ac424ab6075433724b6f1830",
+      "essential": [
+        "ppmitv.i",
+        "ppmitv.w",
+        "ppmitv.g"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 75
+    },
+    "ppmitvcb": {
+      "contract_sha256": "cc21e1fa5e0ec73ff37c7c836c4eadaf11ffb48185a30e81526d4c462eccb1e2",
+      "essential": [],
+      "module": "safe4",
+      "needs": [
+        "ppcbvmpovw2",
+        "ppitveq"
+      ],
+      "steps": 423
+    },
+    "ppmline": {
+      "contract_sha256": "576aa713d0ee3b2fd849851d167a7965ad450fcb2f8380db9e391f8d8d3d2e6b",
+      "essential": [
+        "ppmline.p",
+        "ppmline.w",
+        "ppmline.g",
+        "ppmline.l"
+      ],
+      "module": "structure",
+      "needs": [],
+      "steps": 226
+    },
+    "ppmmodel": {
+      "contract_sha256": "6d5e27001e8795fa916f30070e1e39cfe7eef71a4a57cca2b5e6b507c8b7b80d",
+      "essential": [
+        "ppmmodel.p",
+        "ppmmodel.d",
+        "ppmmodel.i",
+        "ppmmodel.w",
+        "ppmmodel.g",
+        "ppmmodel.l",
+        "ppmmodel.a1",
+        "ppmmodel.a3",
+        "ppmmodel.a6",
+        "ppmmodel.a7",
+        "ppmmodel.a11",
+        "ppmmodel.a5",
+        "ppmmodel.a4"
+      ],
+      "module": "structure",
+      "needs": [
+        "ppmassemble",
+        "ppmbase",
+        "ppmdist",
+        "ppmgb",
+        "ppmgc",
+        "ppmgcb",
+        "ppmgex",
+        "ppmitv",
+        "ppmline"
+      ],
+      "steps": 199
+    },
+    "ppmnormcl": {
+      "contract_sha256": "d4bb10f7e32dba9967541aa643291646633a716a9c31705ee60a0b024283f13b",
+      "essential": [
+        "ppmnormcl.a"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 149
+    },
+    "ppmnormcom": {
+      "contract_sha256": "10f330a119a7f37ab73fb1a8a30169416023673fb68203183bc10de230d444b1",
+      "essential": [
+        "ppmnormcom.a",
+        "ppmnormcom.b"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 179
+    },
+    "ppmnormeq": {
+      "contract_sha256": "1f9aade457b30dc2ac26df8d3ab61628ba57c073b2b32c6e39bd3b8f8bc11091",
+      "essential": [
+        "ppmnormeq.x",
+        "ppmnormeq.y"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 129
+    },
+    "ppmodel": {
+      "contract_sha256": "731eddd8cfd14a3fdd083fc5f6c4329f62c2c525d4bc8fcabdfe81073ebb042e",
+      "essential": [
+        "ppmodel.p",
+        "ppmodel.d",
+        "ppmodel.i"
+      ],
+      "module": "total",
+      "needs": [
+        "ppasch7all",
+        "ppdcont",
+        "ppdiskex",
+        "ppdiskss",
+        "ppid6all",
+        "ppma1",
+        "ppma3",
+        "ppma4",
+        "ppma4safe",
+        "ppma5",
+        "ppma5safe",
+        "ppmdex",
+        "ppmiex",
+        "ppmraw"
+      ],
+      "steps": 198
+    },
+    "ppmquotcb": {
+      "contract_sha256": "1ad1810d56e09203073da2ebb3dbf362108dc0993952b47a9ecc44b7ad8a8b62",
+      "essential": [],
+      "module": "safe4",
+      "needs": [
+        "ppcbvmpovw2",
+        "ppmnormeq"
+      ],
+      "steps": 675
+    },
+    "ppmraw": {
+      "contract_sha256": "f9e2e58fd305d688af01ae4a068e5020cfa9869031687247d1f911d11a92cab2",
+      "essential": [
+        "ppmraw.p",
+        "ppmraw.d",
+        "ppmraw.i",
+        "ppmraw.a1",
+        "ppmraw.a3",
+        "ppmraw.a6",
+        "ppmraw.a7",
+        "ppmraw.a11",
+        "ppmraw.a5",
+        "ppmraw.a4"
+      ],
+      "module": "structure",
+      "needs": [
+        "ppmmodel"
+      ],
+      "steps": 263
+    },
+    "ppmtriangle": {
+      "contract_sha256": "014345565b77fc948f622b38676f1c4e126dd754dbe5fa112eb9b007b7d74cc4",
+      "essential": [
+        "ppmtriangle.p",
+        "ppmtriangle.i"
+      ],
+      "module": "dim",
+      "needs": [
+        "ppcoeq",
+        "ppdiskex",
+        "ppdiskpv",
+        "ppdiskpx",
+        "ppdiskpy",
+        "ppdiskv1",
+        "ppdiskv2",
+        "ppdiskx1",
+        "ppdiskx2",
+        "ppdisky1",
+        "ppdisky2",
+        "ppitv",
+        "ppmdimvyx",
+        "ppmdimxvy",
+        "ppmdimxyv"
+      ],
+      "steps": 1524
+    },
+    "ppmulgt0b2d": {
+      "contract_sha256": "8edec3674d82ca704ebc250e90217daac5e597d56389d9c5c5689afe2162f0d6",
+      "essential": [
+        "ppmulgt0b2d.a",
+        "ppmulgt0b2d.b",
+        "ppmulgt0b2d.1"
+      ],
+      "module": "compat",
+      "needs": [],
+      "steps": 71
+    },
+    "ppnegative": {
+      "contract_sha256": "a59cde449ec50e4347e1e6f29e241ae686712ca1edc4cd85762894b1b849f053",
+      "essential": [],
+      "module": "total",
+      "needs": [
+        "ppkleinmem"
+      ],
+      "steps": 951
+    },
+    "ppnegax": {
+      "contract_sha256": "f3f64141405d4d7e3d7e5064f3cd13628375e0863049ac89647f2fa14c98128f",
+      "essential": [
+        "ppneg.p",
+        "ppneg.i",
+        "ppneg.1",
+        "ppneg.2",
+        "ppneg.3",
+        "ppneg.4",
+        "ppneg.5",
+        "ppneg.6",
+        "ppneg.7",
+        "ppneg.8",
+        "ppneg.no"
+      ],
+      "module": "nonflat",
+      "needs": [
+        "ppnegmt"
+      ],
+      "steps": 35
+    },
+    "ppnegdiff": {
+      "contract_sha256": "92d02b49050592ae25c456766bae1071c26e52f8acfccc036e00e96b86cb42db",
+      "essential": [
+        "ppneg.p",
+        "ppneg.i",
+        "ppneg.1",
+        "ppneg.2",
+        "ppneg.3",
+        "ppneg.4",
+        "ppneg.5",
+        "ppneg.6",
+        "ppneg.7",
+        "ppneg.8",
+        "ppneg.no",
+        "ppneg.g"
+      ],
+      "module": "nonflat",
+      "needs": [
+        "ppnegmem"
+      ],
+      "steps": 30
+    },
+    "ppnegmem": {
+      "contract_sha256": "3a9808ec8dd0724b3e1a38aa9f4ab4d494ae7212f6004ca52364b9dd124043b3",
+      "essential": [
+        "ppneg.p",
+        "ppneg.i",
+        "ppneg.1",
+        "ppneg.2",
+        "ppneg.3",
+        "ppneg.4",
+        "ppneg.5",
+        "ppneg.6",
+        "ppneg.7",
+        "ppneg.8",
+        "ppneg.no",
+        "ppneg.g"
+      ],
+      "module": "nonflat",
+      "needs": [
+        "ppnegmt"
+      ],
+      "steps": 29
+    },
+    "ppnegmt": {
+      "contract_sha256": "1e756e1b06e1d149e2246c555853aaa34aacfd3b1ade04f1d8f9392f616a92f0",
+      "essential": [
+        "ppneg.p",
+        "ppneg.i",
+        "ppneg.1",
+        "ppneg.2",
+        "ppneg.3",
+        "ppneg.4",
+        "ppneg.5",
+        "ppneg.6",
+        "ppneg.7",
+        "ppneg.8",
+        "ppneg.no"
+      ],
+      "module": "nonflat",
+      "needs": [],
+      "steps": 143
+    },
+    "ppnex2": {
+      "contract_sha256": "320fbdede01268a71a6b3360344a32185f2224232257dd60fc538d06c3a86fdf",
+      "essential": [
+        "ppnex2.1"
+      ],
+      "module": "pointwise",
+      "needs": [],
+      "steps": 45
+    },
+    "ppnowit": {
+      "contract_sha256": "c7206c049351d218d82f9240ce715fdf0cb36b8b41dfe5cba2c7b3dcd199a4f5",
+      "essential": [
+        "ppnowit.1"
+      ],
+      "module": "pointwise",
+      "needs": [
+        "ppnex2"
+      ],
+      "steps": 29
+    },
+    "ppproj1": {
+      "contract_sha256": "84d4071a68865e80757e1fcfeaa0025981dbf463f0d0ed75a77d135d0fa05db5",
+      "essential": [
+        "ppprojxy.z"
+      ],
+      "module": "projmem",
+      "needs": [],
+      "steps": 40
+    },
+    "ppproj2": {
+      "contract_sha256": "c5eabfb910b7501825c8198ac3530d0296cf2df12b5684df28bf4de280ad7224",
+      "essential": [
+        "ppprojxy.z"
+      ],
+      "module": "projmem",
+      "needs": [],
+      "steps": 40
+    },
+    "ppprojcan": {
+      "contract_sha256": "d562eeef9025d5f0b232484921c04dab9580dcf32d466b992dd6ff9b158d1684",
+      "essential": [
+        "ppprojcan.1",
+        "ppprojcan.2",
+        "ppprojcan.3",
+        "ppprojcan.4",
+        "ppprojcan.5",
+        "ppprojcan.6",
+        "ppprojcan.7",
+        "ppprojcan.h",
+        "ppprojcan.k",
+        "ppprojcan.c",
+        "ppprojcan.e",
+        "ppprojcan.s"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 437
+    },
+    "ppprojdist": {
+      "contract_sha256": "b46c02e2affbd51c038f6d0552ce0e1faef7b60b718310c314266108c1f27a84",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "ppliftms",
+        "ppprojm",
+        "ppprojmem"
+      ],
+      "steps": 100
+    },
+    "ppprojfn": {
+      "contract_sha256": "7fbe89ca815a068e6d22202ba91506383c7d76e162a304180efcb70e812ff2b0",
+      "essential": [
+        "ppprojfn.1",
+        "ppprojfn.2",
+        "ppprojfn.3",
+        "ppprojfn.4",
+        "ppprojfn.5",
+        "ppprojfn.6",
+        "ppprojfn.w",
+        "ppprojfn.g"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 376
+    },
+    "ppprojlin": {
+      "contract_sha256": "0e170390db808c71143a5542d2cb454e48773dd394b8cf3e640df82aa83003e8",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppproj1",
+        "ppproj2",
+        "ppprojfn",
+        "ppprojmem",
+        "ppprojmuli",
+        "ppprojsum"
+      ],
+      "steps": 779
+    },
+    "ppprojm": {
+      "contract_sha256": "445faccdf19912d8ad3f99fb177443c9849b02c31317d72ecb8e162e68e0a822",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "pplifthpos",
+        "pplifthre",
+        "ppliftmcom",
+        "ppliftmre",
+        "ppliftpair",
+        "ppprojmem",
+        "ppprojred",
+        "ppprojsk",
+        "ppprojwh"
+      ],
+      "steps": 473
+    },
+    "ppprojmag": {
+      "contract_sha256": "327eb21eb6f45075396c907e8ea9a540d8d50b8f002b85c3cafddeb3ed2dbead",
+      "essential": [
+        "ppprojxy.z",
+        "ppprojxy.n"
+      ],
+      "module": "projmem",
+      "needs": [
+        "ppproj1",
+        "ppproj2"
+      ],
+      "steps": 201
+    },
+    "ppprojmem": {
+      "contract_sha256": "2540f5119710fa1e85708d40add211dfbc0b438fbd8d13fbbcabf2c9d2a77e3d",
+      "essential": [
+        "ppprojm.p",
+        "ppprojm.1",
+        "ppprojm.2",
+        "ppprojm.3",
+        "ppprojm.w",
+        "ppprojm.z",
+        "ppprojm.n"
+      ],
+      "module": "projmem",
+      "needs": [
+        "ppdiskel",
+        "ppproj1",
+        "ppproj2",
+        "ppprojmag",
+        "ppprojpair"
+      ],
+      "steps": 559
+    },
+    "ppprojmuli": {
+      "contract_sha256": "c515838af63cce42de4f899667822696729380af9b67d22ea70c679a3f000740",
+      "essential": [
+        "ppprojmuli.1",
+        "ppprojmuli.2",
+        "ppprojmuli.3",
+        "ppprojmuli.4",
+        "ppprojmuli.5",
+        "ppprojmuli.6",
+        "ppprojmuli.7",
+        "ppprojmuli.i"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 242
+    },
+    "ppprojpair": {
+      "contract_sha256": "99b00418765163fa468eb4750e753d878383e2f1818ce8009e34c7426a728e0b",
+      "essential": [
+        "ppprojxy.z"
+      ],
+      "module": "projmem",
+      "needs": [
+        "ppproj1",
+        "ppproj2"
+      ],
+      "steps": 50
+    },
+    "ppprojpos": {
+      "contract_sha256": "0d5bc9c9eba3a6fe921a84e053688354d53fea2b123cdca136520d140d788b52",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "ppdiskmixpos",
+        "ppdisknred",
+        "pplifthpos",
+        "pplifthre",
+        "ppmulgt0b2d",
+        "ppprojmem",
+        "ppprojsk"
+      ],
+      "steps": 247
+    },
+    "ppprojrec": {
+      "contract_sha256": "57899b788ff715eba4049bdcac4964a27411ca217fe3a9fe6084574dd2f8e1cd",
+      "essential": [
+        "ppprojrec.1",
+        "ppprojrec.w"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 162
+    },
+    "ppprojred": {
+      "contract_sha256": "e8329afb6725601fc5fb755edae9743c1e57a2ff82c48386c49faf6af2d2ea0e",
+      "essential": [
+        "ppprojred.1",
+        "ppprojred.2",
+        "ppprojred.3",
+        "ppprojred.4",
+        "ppprojred.5",
+        "ppprojred.k",
+        "ppprojred.h",
+        "ppprojred.r"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 201
+    },
+    "ppprojsk": {
+      "contract_sha256": "1a013e32d136ac23c47932ea64181fb6b87e6a6d2ff82f8cca134c56341cf9f0",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "pplifthmul",
+        "pplifthpos",
+        "pplifthre",
+        "ppliftmre",
+        "ppliftpair",
+        "ppprojcan",
+        "ppprojlin"
+      ],
+      "steps": 775
+    },
+    "ppprojsum": {
+      "contract_sha256": "2128a09126b3f6cc845c3c6cc40832e5eb4b3bdebcd14b841bfc7ea7e29df4d2",
+      "essential": [
+        "ppprojsum.1",
+        "ppprojsum.2",
+        "ppprojsum.3",
+        "ppprojsum.4",
+        "ppprojsum.5",
+        "ppprojsum.6",
+        "ppprojsum.7",
+        "ppprojsum.8",
+        "ppprojsum.9",
+        "ppprojsum.ia",
+        "ppprojsum.ib"
+      ],
+      "module": "proj",
+      "needs": [],
+      "steps": 343
+    },
+    "ppprojwh": {
+      "contract_sha256": "f9ff0cc5f382a6bc4e684e90618121f51162caa0ddc28da170ec38bd9332c30a",
+      "essential": [
+        "ppproj.p",
+        "ppproj.d",
+        "ppproj.x",
+        "ppproj.y",
+        "ppproj.1",
+        "ppproj.2",
+        "ppproj.3",
+        "ppproj.4",
+        "ppproj.5",
+        "ppproj.6",
+        "ppproj.7",
+        "ppproj.8",
+        "ppproj.s",
+        "ppproj.a",
+        "ppproj.c",
+        "ppproj.e",
+        "ppproj.w",
+        "ppproj.l",
+        "ppproj.m",
+        "ppproj.ne",
+        "ppproj.z",
+        "ppproj.n"
+      ],
+      "module": "proj",
+      "needs": [
+        "ppprojmag",
+        "ppprojpos",
+        "ppprojrec"
+      ],
+      "steps": 161
+    },
+    "ppray": {
+      "contract_sha256": "ea8ad0094d00e5234d8558995b35884b93715b46242d0d2aaba111c7c80140d4",
+      "essential": [
+        "ppray.b",
+        "ppray.d",
+        "ppray.s",
+        "ppray.t",
+        "ppray.sum",
+        "ppray.x",
+        "ppray.y"
+      ],
+      "module": "ray",
+      "needs": [
+        "pprayconst",
+        "ppraywt"
+      ],
+      "steps": 133
+    },
+    "pprayconst": {
+      "contract_sha256": "923371cdaacb690c6b3034815be9324ec858cdec2e0bda10efbce4b3fccf73db",
+      "essential": [
+        "pprayconst.a",
+        "pprayconst.s",
+        "pprayconst.t",
+        "pprayconst.sum"
+      ],
+      "module": "ray",
+      "needs": [],
+      "steps": 56
+    },
+    "pprayex": {
+      "contract_sha256": "16fe1f7eb9d60695edbdfd4cd4b1cda959d91582d74c6626a67d10a0abbe7c1b",
+      "essential": [
+        "pprayex.b",
+        "pprayex.d",
+        "pprayex.e"
+      ],
+      "module": "ray",
+      "needs": [
+        "pprayimp"
+      ],
+      "steps": 73
+    },
+    "pprayex2": {
+      "contract_sha256": "a8b26055fcdacffaf225a2ed1c110284e225f06cbe4a55459c6897bd600dcfa3",
+      "essential": [
+        "pprayex2.b",
+        "pprayex2.d",
+        "pprayex2.e"
+      ],
+      "module": "ray",
+      "needs": [
+        "pprayimp2"
+      ],
+      "steps": 73
+    },
+    "pprayimp": {
+      "contract_sha256": "2692fd987699821fcd497d15d584a12d5eb6d8e9018a866e372bcdf9a2fa2ab9",
+      "essential": [
+        "pprayimp.b",
+        "pprayimp.d"
+      ],
+      "module": "ray",
+      "needs": [
+        "ppray"
+      ],
+      "steps": 711
+    },
+    "pprayimp2": {
+      "contract_sha256": "2c72ba70654174281a9073ef556d831db6d5cdcdc7734e21e27132e5b90df9cd",
+      "essential": [
+        "pprayimp2.b",
+        "pprayimp2.d"
+      ],
+      "module": "ray",
+      "needs": [
+        "ppray"
+      ],
+      "steps": 711
+    },
+    "ppraywt": {
+      "contract_sha256": "1762c48d3c0dd5604ce3d2b80fb29ba67b05b353f6b893cd10f9c066f6d73db6",
+      "essential": [
+        "ppraywt.b",
+        "ppraywt.s",
+        "ppraywt.t",
+        "ppraywt.sum",
+        "ppraywt.x"
+      ],
+      "module": "ray",
+      "needs": [
+        "pprayconst"
+      ],
+      "steps": 270
+    },
+    "pprex2": {
+      "contract_sha256": "633d8b5ffd684c707550716b8a9053c68e22646ea69e05283763f2722b31a40d",
+      "essential": [
+        "pprex2.1"
+      ],
+      "module": "pointwise",
+      "needs": [],
+      "steps": 22
+    },
+    "ppsep": {
+      "contract_sha256": "62c403864543d8a7b7235d4038fb481e6f2e81747b0cdccd463479cdb5209517",
+      "essential": [
+        "ppsep.1",
+        "ppsep.2",
+        "ppsep.3",
+        "ppsep.4",
+        "ppsep.5",
+        "ppsep.6",
+        "ppsep.7",
+        "ppsep.8",
+        "ppsep.9"
+      ],
+      "module": "arith",
+      "needs": [
+        "ppsepsum"
+      ],
+      "steps": 404
+    },
+    "ppseple": {
+      "contract_sha256": "02c86a637457644f943b403d00a638d029eb944daa6afbd199544f21cb25a453",
+      "essential": [
+        "ppseple.1",
+        "ppseple.2",
+        "ppseple.3",
+        "ppseple.4",
+        "ppseple.5",
+        "ppseple.6"
+      ],
+      "module": "arith",
+      "needs": [],
+      "steps": 202
+    },
+    "ppsepno": {
+      "contract_sha256": "9a42acc2e31335f41a208c6091bd6316c8996da665ae679238a158f90d609217",
+      "essential": [
+        "ppsepno.1",
+        "ppsepno.2",
+        "ppsepno.3",
+        "ppsepno.4"
+      ],
+      "module": "arith",
+      "needs": [
+        "ppsep"
+      ],
+      "steps": 657
+    },
+    "ppsepsum": {
+      "contract_sha256": "7c766b0688cc882f702e39c5292ccbe99271e0b47475d863544ce417c6a8f07e",
+      "essential": [
+        "ppsepsum.1",
+        "ppsepsum.2",
+        "ppsepsum.3",
+        "ppsepsum.4",
+        "ppsepsum.5",
+        "ppsepsum.6",
+        "ppsepsum.7",
+        "ppsepsum.8",
+        "ppsepsum.9"
+      ],
+      "module": "arith",
+      "needs": [
+        "ppseple"
+      ],
+      "steps": 324
+    },
+    "ppsepx": {
+      "contract_sha256": "dfa54a9d78dfadcbec815e0a1e3800d3d78d7690098738ce1e8ae808b86519b3",
+      "essential": [
+        "ppsepx.1",
+        "ppsepx.2",
+        "ppsepx.3",
+        "ppsepx.4"
+      ],
+      "module": "ppsepx",
+      "needs": [
+        "ppsepno"
+      ],
+      "steps": 957
+    },
+    "ppweightex": {
+      "contract_sha256": "c84f725982f940fa2df2f00e1e42399976d41dcadb95e21ec616dc0f516fe1ec",
+      "essential": [
+        "ppweightex.1",
+        "ppweightex.2",
+        "ppweightex.3"
+      ],
+      "module": "weights",
+      "needs": [],
+      "steps": 1322
+    },
+    "ppweightpos": {
+      "contract_sha256": "bd7e3aa0403a98ff8ddd53faca17f1403b1782ebb8d19f106dbb2054093005e4",
+      "essential": [
+        "ppweightpos.p",
+        "ppweightpos.d",
+        "ppweightpos.m1",
+        "ppweightpos.m2",
+        "ppweightpos.m3",
+        "ppweightpos.ne",
+        "ppweightpos.r1",
+        "ppweightpos.r2",
+        "ppweightpos.aff"
+      ],
+      "module": "normalize",
+      "needs": [
+        "ppdisk1red",
+        "ppdisk2red",
+        "ppdiskeqd",
+        "ppzeroend"
+      ],
+      "steps": 617
+    },
+    "ppweights1": {
+      "contract_sha256": "973178431dd4fc2affdb9ad096bfc49acb8343339b243132ba426286f179c5ca",
+      "essential": [],
+      "module": "weights",
+      "needs": [
+        "ppflathalf",
+        "ppflatmidnp",
+        "ppweightex"
+      ],
+      "steps": 14
+    },
+    "ppweights2": {
+      "contract_sha256": "0d8f7b52377a3bf95190f530315ab03361775d8f13f565e5df8efc6c4cb48ef7",
+      "essential": [],
+      "module": "weights",
+      "needs": [
+        "ppflathalf",
+        "ppflatmidnp",
+        "ppflatmidpn",
+        "ppweightex"
+      ],
+      "steps": 14
+    },
+    "ppwtbi": {
+      "contract_sha256": "1b1d043d4ba44edb3679dcd396b0450002fe579ee74dfdff193e791dea1e4cdd",
+      "essential": [],
+      "module": "weight",
+      "needs": [
+        "ppwtbw",
+        "ppwtfw"
+      ],
+      "steps": 632
+    },
+    "ppwtbw": {
+      "contract_sha256": "3449c8cc86d0b6bfec256d5d3fac4e00ee4d6212c9b5bf1e8663ae4346cbc8e2",
+      "essential": [],
+      "module": "weight",
+      "needs": [
+        "ppaschsub",
+        "ppaschw"
+      ],
+      "steps": 3426
+    },
+    "ppwtfw": {
+      "contract_sha256": "236eac5dbf73b19a27af82405674803af15f2164129ddec664ce86aeb177c111",
+      "essential": [],
+      "module": "weight",
+      "needs": [
+        "ppaschunit"
+      ],
+      "steps": 2558
+    },
+    "ppxalpha": {
+      "contract_sha256": "8c1966b7e81e20f94749d1455441ab175994c93f763e12c954efc7e7867d815a",
+      "essential": [
+        "ppxalpha.1",
+        "ppxalpha.2",
+        "ppxalpha.3",
+        "ppxalpha.4",
+        "ppxalpha.5"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 90
+    },
+    "ppxda": {
+      "contract_sha256": "651a7312ae7e4f800973f9781232413cd76477b7678d814fad07917588847a6a",
+      "essential": [
+        "ppxda.1",
+        "ppxda.2",
+        "ppxda.3",
+        "ppxda.4",
+        "ppxda.5",
+        "ppxda.6",
+        "ppxda.7",
+        "ppxda.8",
+        "ppxda.9"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxalpha",
+        "ppxdt"
+      ],
+      "steps": 163
+    },
+    "ppxdacl": {
+      "contract_sha256": "4f5686bcdf65f5f16710493badf94dbc442b61e8ca233a80ab03348b38350ddc",
+      "essential": [
+        "ppxdacl.1",
+        "ppxdacl.2",
+        "ppxdacl.3",
+        "ppxdacl.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxdtcl"
+      ],
+      "steps": 98
+    },
+    "ppxdapos": {
+      "contract_sha256": "b7c37cc7a5edac9212b7cf0bb39ba9fc44afa189be02ef1a104723a9bf3de3fb",
+      "essential": [
+        "ppxdapos.1",
+        "ppxdapos.2",
+        "ppxdapos.3",
+        "ppxdapos.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxdtcl",
+        "ppxdtge",
+        "ppxleroot",
+        "ppxltroot"
+      ],
+      "steps": 294
+    },
+    "ppxdnorm": {
+      "contract_sha256": "cb29639a8d7d9f6654f7ee8d60627e4cb91cba302890f47ea0cf7b7b9862ec4c",
+      "essential": [
+        "ppxdnorm.1",
+        "ppxdnorm.2",
+        "ppxdnorm.3",
+        "ppxdnorm.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxdacl",
+        "ppxdpair",
+        "ppxdtcl",
+        "ppxdtge",
+        "ppxrate"
+      ],
+      "steps": 276
+    },
+    "ppxdpair": {
+      "contract_sha256": "a74b3203029154535093ec701ad8c694d381ad635a6305fdd341bf71a8b3ddfd",
+      "essential": [
+        "ppxdpair.1",
+        "ppxdpair.2",
+        "ppxdpair.3",
+        "ppxdpair.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxdtcl"
+      ],
+      "steps": 341
+    },
+    "ppxdt": {
+      "contract_sha256": "d7b23e0c4dd4ea3e85e2e3451a6886baf957c7ca927858e3a52a4e51618e353b",
+      "essential": [
+        "ppxdt.1",
+        "ppxdt.2",
+        "ppxdt.3",
+        "ppxdt.4",
+        "ppxdt.5",
+        "ppxdt.6",
+        "ppxdt.7",
+        "ppxdt.8",
+        "ppxdt.9"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxrate"
+      ],
+      "steps": 143
+    },
+    "ppxdtcl": {
+      "contract_sha256": "e62923b57150a3a3fff941a483fdd8dcbe8fa944f2ecb5d7d3c64a176edbaa51",
+      "essential": [
+        "ppxdtcl.1",
+        "ppxdtcl.2",
+        "ppxdtcl.3",
+        "ppxdtcl.4"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 135
+    },
+    "ppxdtge": {
+      "contract_sha256": "7622409e7aae4acb3c3c633900719af47514c28b8375efe38f804d040b6e5ce9",
+      "essential": [
+        "ppxdtge.1",
+        "ppxdtge.2",
+        "ppxdtge.3",
+        "ppxdtge.4"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 135
+    },
+    "ppxid": {
+      "contract_sha256": "69f38ef972cc073dd94602252ca55319256ac4110a2ac5f1bdf33a20f6d589a8",
+      "essential": [
+        "ppxid.1",
+        "ppxid.2",
+        "ppxid.3",
+        "ppxid.4",
+        "ppxid.5"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 971
+    },
+    "ppxleroot": {
+      "contract_sha256": "d157fe50bc69ee761367fb5527c89cc9c187e11c4a4f9a77d7efd566aa1e3751",
+      "essential": [
+        "ppxleroot.1",
+        "ppxleroot.2"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 58
+    },
+    "ppxlesq": {
+      "contract_sha256": "2a69d59febb98ecfbaa2fa23c17d81c94079ea2237ba15c369f1c46cfb7a2d92",
+      "essential": [
+        "ppxlesq.1",
+        "ppxlesq.2"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 62
+    },
+    "ppxltroot": {
+      "contract_sha256": "872d282838bda057fe3257a019ff76f18798183aab3999cd0c55f381bd3df75b",
+      "essential": [
+        "ppxltroot.1",
+        "ppxltroot.2"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 65
+    },
+    "ppxltsq": {
+      "contract_sha256": "9eba880d0a300499e80865d9d81a268babcd6220cca912b21a2a1756d80c79fd",
+      "essential": [
+        "ppxltsq.1",
+        "ppxltsq.2"
+      ],
+      "module": "rate",
+      "needs": [],
+      "steps": 69
+    },
+    "ppxra": {
+      "contract_sha256": "c115aa00e0ec0de19073574f71468fce2131d0b9d3703f031be53d8e1ebc2082",
+      "essential": [
+        "ppxra.1",
+        "ppxra.2",
+        "ppxra.3",
+        "ppxra.4",
+        "ppxra.5",
+        "ppxra.6",
+        "ppxra.7",
+        "ppxra.8",
+        "ppxra.9"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxalpha",
+        "ppxrt"
+      ],
+      "steps": 112
+    },
+    "ppxracl": {
+      "contract_sha256": "c5a5fddde54bc1ab8fad61159c809d38446f4358a088ad95456d4715dc4c0994",
+      "essential": [
+        "ppxracl.1",
+        "ppxracl.2",
+        "ppxracl.3",
+        "ppxracl.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxrtcl"
+      ],
+      "steps": 55
+    },
+    "ppxrapos": {
+      "contract_sha256": "ae73ce1e294b6df8effc1e614a8b948b59a7cb2234a396aba73466c3a2cfdbb9",
+      "essential": [
+        "ppxrapos.1",
+        "ppxrapos.2",
+        "ppxrapos.3",
+        "ppxrapos.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxrtcl",
+        "ppxrtge"
+      ],
+      "steps": 136
+    },
+    "ppxrate": {
+      "contract_sha256": "e7ba1426d1d6c3f3edd0bfa9f8c61da401b4eafab78ee06d46c79758c8c19d10",
+      "essential": [
+        "ppxrate.1",
+        "ppxrate.2",
+        "ppxrate.3",
+        "ppxrate.4",
+        "ppxrate.5",
+        "ppxrate.6",
+        "ppxrate.7",
+        "ppxrate.8",
+        "ppxrate.9",
+        "ppxrate.10",
+        "ppxrate.11",
+        "ppxrate.12"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxid"
+      ],
+      "steps": 691
+    },
+    "ppxrnorm": {
+      "contract_sha256": "6af5c73a77276c504e788947c5196e19acfef322dae87a08b4f0c3c559eb77ea",
+      "essential": [
+        "ppxrnorm.1",
+        "ppxrnorm.2",
+        "ppxrnorm.3",
+        "ppxrnorm.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxlesq",
+        "ppxltsq",
+        "ppxracl",
+        "ppxrate",
+        "ppxrpair",
+        "ppxrtcl",
+        "ppxrtge"
+      ],
+      "steps": 281
+    },
+    "ppxrpair": {
+      "contract_sha256": "0f95a660b705dde718d4ceab86a9a935fb490cbc249ca4ea12c87d9ee0f87ee7",
+      "essential": [
+        "ppxrpair.1",
+        "ppxrpair.2",
+        "ppxrpair.3",
+        "ppxrpair.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxrtcl"
+      ],
+      "steps": 300
+    },
+    "ppxrt": {
+      "contract_sha256": "c5415fc7b95f4375533b098e48efd704fff45b5ae76e2982a9eb66e2162bf62e",
+      "essential": [
+        "ppxrt.1",
+        "ppxrt.2",
+        "ppxrt.3",
+        "ppxrt.4",
+        "ppxrt.5",
+        "ppxrt.6",
+        "ppxrt.7",
+        "ppxrt.8",
+        "ppxrt.9"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxlesq",
+        "ppxltsq",
+        "ppxrate"
+      ],
+      "steps": 118
+    },
+    "ppxrtcl": {
+      "contract_sha256": "ea4e939ebdd5dbebbdc4957b6a16483cf0d5bfbdb7c6663ed8276280268e75ba",
+      "essential": [
+        "ppxrtcl.1",
+        "ppxrtcl.2",
+        "ppxrtcl.3",
+        "ppxrtcl.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxlesq",
+        "ppxltsq"
+      ],
+      "steps": 231
+    },
+    "ppxrtge": {
+      "contract_sha256": "908804afda7326c37ecf4ae84ef4654fb5ebc0875e75aaa1773fa7c1c79d5025",
+      "essential": [
+        "ppxrtge.1",
+        "ppxrtge.2",
+        "ppxrtge.3",
+        "ppxrtge.4"
+      ],
+      "module": "rate",
+      "needs": [
+        "ppxlesq",
+        "ppxltsq"
+      ],
+      "steps": 231
+    },
+    "ppzeroend": {
+      "contract_sha256": "2905458ed757081e25a67559d593f76a7a7573dee1c3cc003cc7ce6848b06ffd",
+      "essential": [
+        "ppzeroend.r1",
+        "ppzeroend.r2",
+        "ppzeroend.r3",
+        "ppzeroend.r4",
+        "ppzeroend.st"
+      ],
+      "module": "normalize",
+      "needs": [
+        "pprayconst"
+      ],
+      "steps": 192
+    }
+  },
+  "unchanged_axiom_frames": 3090,
+  "without_upstream_mathboxes": {
+    "axioms": 1865,
+    "metamath_exe": "pass",
+    "proofs": 31707,
+    "sha256": "b9fff48838bbd98978c6e77e856a07aaef7e1d59e31fdced0ddbf67e7dfad26c"
+  }
+}

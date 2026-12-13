@@ -1,0 +1,34 @@
+{
+  "set.mm": {
+    "repo": "metamath/set.mm",
+    "commit": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+    "blob": "542af2fc3b93e3d0b54be42cf1ee4a41a1fc7b85",
+    "sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+    "proofs": 48618,
+    "axioms": 3090,
+    "before_mathboxes": {
+      "sha256": "2ed909b34bee229fca4b7c7e69ebdc306078f46bad59bd5695f98812c8239349",
+      "proofs": 31344,
+      "axioms": 1865
+    }
+  },
+  "proof-scaffold": {
+    "repo": "epistemic-frontier/proof-scaffold",
+    "commit": "3a3f6ea3140a18e843bebc8a07a226de4e70fa49",
+    "files": {
+      "slice.py": "ebad84b3d41475b5631f9931a56bc9f566105b78cdea4a7dfdec9158411da9d7",
+      "session.py": "edb30986ced156b4ef7b4d1a58ccdcbdced7407f3f890b5286b84dc3e3726d2b",
+      "mmverify.py": "f9b88eb8198d31df48e93039ffdf4b3d8e01ce69c47f36e1096116fc96a8933a",
+      "axiom_audit.py": "c9954daa50dc9857902bf764db8da48195ba79f518b29d418e21ffabebd96047"
+    }
+  },
+  "host": {
+    "repo": "epistemic-frontier/proof-scaffold",
+    "commit": "c107bef31f371da78866008bbfc2db3f52bf8ce7",
+    "agent_team.py": "be563772aa400accc3dc851cf989c40bc09b8bb9ad53b4023941055c1affa27c"
+  },
+  "metamath-exe": {
+    "repo": "metamath/metamath-exe",
+    "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+  }
+}
