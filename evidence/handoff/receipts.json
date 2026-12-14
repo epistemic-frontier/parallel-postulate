@@ -1,0 +1,38 @@
+[
+  {
+    "worker": "/root/euclidean",
+    "target": "ppflatne",
+    "request": "2797768c1703c7aca6b5065abcbd237bfbcfce8dd7430294e72928c3c03a6ce3",
+    "response": "3eb873dcea8ab367b5bcfdf8b10ba2d53bc071d3e36fa6656ab334d9c3ef348c"
+  },
+  {
+    "worker": "/root/tarski",
+    "target": "ppnegax",
+    "request": "f656979ae4163e90663b92dff123122f38b8f224a7d6b299738d456dbc49a3d1",
+    "response": "ce8fd6f11414b0641beb4e15220cb83b9549e82f81a51f0441302a839d4089a4"
+  },
+  {
+    "worker": "/root/disk",
+    "target": "ppdiskxy",
+    "request": "6f97a9e7956162fe995987f380cd836a5b9bf98448100660d7ccd1c274e45b58",
+    "response": "3d5c476fa5dc7611b27d8f320ea3e04619fc49cac59b2b58e7dccc4022cf031c"
+  },
+  {
+    "worker": "/root/separator",
+    "target": "ppsepno",
+    "request": "61d1ee1099ea4f327154e7541c7b699fe4ca1512f04c58e59d7bab1600f979d2",
+    "response": "bce9eab10173af3d330338049292b5587259db000783fc7ab7c5e704699cdc00"
+  },
+  {
+    "worker": "/root/ray",
+    "target": "pprayex",
+    "request": "30903c9b3b5362c019a894b1cef18b74bbecf65d7ea44527a0b7877bf3bc7a46",
+    "response": "4f47f6b8dac0207316348eccb35ba2c265eb5a5a58834da1f85eeec125f53f98"
+  },
+  {
+    "worker": "/root/structure",
+    "target": "ppmraw",
+    "request": "38ea964c81ecf14e44e69131be72f66d1478787fc0978fb0284f523f585115f7",
+    "response": "01d9cdbf431a5422b7669c801a52416e624e38dfad8fec62acf2dff67fd6167c"
+  }
+]
