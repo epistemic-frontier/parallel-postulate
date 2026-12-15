@@ -2,23 +2,45 @@
 
 [English](README.md) · **简体中文**
 
-本项目给出了 [set.mm #787 所要求的模型分离](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392) 的 Metamath 证明。同一个具体结构属于 `TarskiG` 且不属于 `TarskiGE`。另一方面，现有欧氏模型取二维时同时属于这两个类。
+[**`ppnegative`**](proofs/total.mm#L401) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
 
-| 定理 | 在 set.mm 中的结论 |
-|---|---|
-| [ppflatne](proofs/flat.mm) | `⊢ (TarskiG ∩ TarskiGE) ≠ ∅` |
-| [ppnegative](proofs/total.mm) | `⊢ (TarskiG ∖ TarskiGE) ≠ ∅` |
-| [ppindep](proofs/total.mm) | 上述两项的合取 |
+[`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L453) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
 
-三个结论都没有强制假设、变量或互异条件。[核验记录](evidence/report.json) 列出精确的 ASCII 语句、依赖的公理标签和证明计数。项目没有引入公理、定义、常量或变量，所有新增定理都附有完整的普通逆波兰式证明。所有项目 `.mm` 文件均使用英文注释。
+**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L374) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`），维数上界 A9 尚未纳入形式化。
 
-## 模型证明了什么
+## 数学要点
 
-取半径三的开圆盘，以仿射线段定义介于关系，以归一化 Lorentz 配对的平方相等定义全等关系。四个角点 `(±2,±2)` 和中心满足 A10 的前件。若结论中的两个端点存在，会推出 `4 ≤ 3`。同一结构还逐项满足 `TarskiG` 的定义，包括直线分量、任意线段复制、五段公理和完整的集合连续性。
+**连续性强于一阶公理模式。** [`df-trkgb`](https://us.metamath.org/mpeuni/df-trkgb.html) 中，A11 的两个集合变元都遍历点集的幂集 `~P p`。这在集合论中表达了完整的二阶戴德金连续性。[塔斯基的一阶连续性公理模式](https://www.corelab.ntua.gr/studygroup/Tarski_ElGeom.pdf)只涉及可定义的点集，因此 A11 蕴含该模式的全部实例。反过来则不成立。实代数数域上的平面满足该模式，但直线上由 $\pi$ 确定的分割没有分隔点。这里的圆盘[满足完整的 A11](proofs/dcont.mm#L26-L27)，A10 仍然失效。
 
-这一模型分离结论在[固定版本的 set.mm](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中成立。`df-trkg` 将维数公理 A8、A9 单列。[ppkleinld](proofs/dim.mm) 另证圆盘满足 A8。当前证明范围不含 A9、独立对象演算的可推导性谓词，也未覆盖论文中的全部有序域与参数。
+**单凭介于关系即可否定 A10。** [`ppantistruct`](proofs/klein.mm#L38-L47) 对 `dist` 和 `LineG` 都不加限制。在半径为三的开圆盘内，取四个顶点为 $(\pm2,\pm2)$ 的正方形。两条对角线交于原点，满足 A10 的前件。若结论成立，从 $(-2,-2)$ 沿两条邻边延长，可得盘内两点 $A=(a,-2)$ 和 $B=(-2,b)$。连接这两点的线段须经过对角顶点，即 $(2,2)=sA+tB$，其中 $s,t\ge0$ 且 $s+t=1$。由 $a,b<3$ 分别估计两个坐标，再相加便得到矛盾。
 
-[证明导读](docs/proof.zh-CN.md) 说明几何构造与关键定理的对应关系。[协作与重放](docs/collaboration.zh-CN.md) 记录六位证明智能体的分工、主智能体的整合工作和验收范围。
+$$
+2=sa-2t\le 3s,\qquad 2=-2s+tb\le 3t\qquad\Longrightarrow\qquad 4\le 3(s+t)=3.
+$$
+
+## 为什么选择这条证明路径？
+
+1. **为什么取实圆盘？** 在单点模型中，A10 的前件不可能成立。在直线上，由点的次序就能得到结论。一旦有两个不同的点，线段构造公理 A4 就允许在端点之外反复复制一条非退化线段。从固定起点得到的区间[逐层嵌套](https://us.metamath.org/mpeuni/tgbtwnexch.html)，且[每次都严格扩大](https://us.metamath.org/mpeuni/tgbtwnswapid.html)，因此有限模型无法给出反例。若非标准坐标域中存在没有分隔点的分割，A11 也无法成立。
+2. **为什么选克莱因坐标？** 庞加莱圆盘中的测地线通常是圆弧。克莱因圆盘直接保留[完整的欧氏线段](proofs/seg.mm#L268-L269)。圆盘的凸性保证[帕施公理 A7 所需的交点](proofs/paschfinal.mm#L130)仍在盘内。验证 A11 时，若两个集合都非空，从中各取一点，欧氏平面给出的分隔点必在这两点之间，因而也在盘内。
+3. **为什么用五点构型？** [`df-trkge`](https://us.metamath.org/mpeuni/df-trkge.html) 的结论要求存在两个端点。直接排除所有候选端点对，便无需引入平行关系，也省去了从 A10 推导普莱费尔公理的步骤。
+
+## 审阅路线与核验范围
+
+**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 363 条新增定理，共 136,958 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
+
+**数学审阅。** 大部分篇幅用于证明圆盘满足中性公理。其中，[A4](docs/proof.zh-CN.md#a4-的构造) 在有界圆盘内构造延长点，[A5](docs/proof.zh-CN.md#a5-反过来识别同一对系数) 从全等关系反推出同一对系数。下表每行统计该定理及其直接或间接引用的全部项目内证明，同一证明只计一次。两行有 3,411 步重叠。
+
+| 审阅入口 | RPN 步数 | 核对要点 |
+|---|---:|---|
+| [`ppmodel`](proofs/total.mm#L6-L21) | 107,654 | 圆盘满足 `TarskiG` 要求的 A1–A7、A11 和直线条件。验证 A1–A5 时，通过比较归一化洛伦兹配对的平方是否相等，判定两条双曲线段是否全等。`dist` 在两点重合时取值为 1。 |
+| [`ppantistruct`](proofs/klein.mm#L38-L47) | 14,210 | 仅凭点集和仿射区间即可断定该结构不属于 `TarskiGE`。关键在于[坐标估计](proofs/arith.mm#L112-L120)和[排除所有候选端点对](proofs/obstruction.mm#L125-L133)。 |
+
+若已接受 `ppmodel` 的结论，只需精读 `ppantistruct` 及其依赖（共 14,210 步），就能掌握[否定 A10 的完整论证](docs/proof.zh-CN.md#五点与缺失的弦)。最后，核对 [`ppkleinmem`](proofs/total.mm#L115) 合并的两项结论，确认 [`ppkleing`](proofs/total.mm#L40) 与 [`ppkleinnot`](proofs/klein.mm#L67) 指向同一个结构。
+
+| 文档 | English | 简体中文 |
+|---|---|---|
+| 几何构造与定理索引 | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
+| ProofScaffold 与核验 | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
 
 ## 重放
 
