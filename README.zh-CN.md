@@ -42,6 +42,25 @@ $$
 | 几何构造与定理索引 | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
 | ProofScaffold 与核验 | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
 
+## ProofScaffold 证明包
+
+本包直接引用固定的 `setmm`，导出 363 条定理，包括 `ppindep` 和从单射推出映射的 [`ppf1fd`](proofs/compat.mm)。[黎曼映射定理包](https://github.com/epistemic-frontier/riemann-mapping-theorem)在四处复用后者。依赖保持单向。
+
+使用 ProofScaffold 0.1.0，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。
+
+```sh
+export SKFD_PATH="$PWD/.skfd-packages"
+skfd install ../set.mm --name setmm --foundation
+python3 tools/package.py
+skfd install .
+skfd lint parallel-postulate
+skfd format --check .
+skfd verify parallel-postulate --level 1 --compressed
+skfd index build parallel-postulate
+```
+
+[pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。入口按 `proofs/order` 依次引入 61 个模块。与上游 48,618 条证明合卷后，共验证 48,981 条。 修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
+
 ## 重放
 
 准备 Python 3.11 或更高版本、Git、Bash 和 C 编译器。在项目根目录执行下列命令，会下载 [sources.json](sources.json) 固定的上游版本。另附的离线验证包内已备好相应源码和根目录下的 `verify.sh`。
