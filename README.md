@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+[Two compact proofs](variants/README.md) · Use the seven-theorem consumer of the shared Cayley package or the standalone proof over set.mm.
+
 [**`ppnegative`**](proofs/total.mm#L401) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
 
 [`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L453) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).

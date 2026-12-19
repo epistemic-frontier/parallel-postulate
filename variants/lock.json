@@ -1,0 +1,21 @@
+{
+  "cayley": {
+    "repo": "epistemic-frontier/hyperbolic-cayley-model",
+    "commit": "1deb9b5b2ef8ecbfe5283bc8f139fad33b54f873",
+    "sha256": "47f8ab13961263ec998c3ebc577a9dcef8764cc07e2f7e35580199aae8941559"
+  },
+  "Cayley-Parallel-Light.mm": {
+    "proofs": 561,
+    "main_proofs": 345,
+    "main_ops": 42716,
+    "height": 17310,
+    "sha256": "b08a68459c9bf0a7a649d6fbdd63382ac0db4a168f59446d48ec4d3dd8787d88"
+  },
+  "Parallel-Postulate-42370.mm": {
+    "proofs": 351,
+    "main_proofs": 351,
+    "main_ops": 42370,
+    "height": 17298,
+    "sha256": "7dfe901ed60d496aa57df40d4e78337373dc21729554685771c1de109c85c057"
+  }
+}
