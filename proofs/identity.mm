@@ -1,3 +1,17 @@
+${
+  $d A y $.
+  $d ch x $.
+  $d ch y $.
+  $d ph x $.
+  $d ph y $.
+  $d x y $.
+  ppexpair.1 $e |- ( ( ( ph /\ ( x e. A /\ y e. A ) ) /\ ps ) -> ch ) $.
+  $( Discharge two witnesses of the same domain under one antecedent. $)
+  ppexpair $p |- ( ph -> ( E. x e. A E. y e. A ps -> ch ) ) $=
+    wph wps wch vx vy cA cA wph vx cv cA wcel vy cv cA wcel wa wa wps wch
+      ppexpair.1 ex rexlimdvva $.
+$}
+
   ${
     $d x y $.
     $d x X $.
@@ -21,7 +35,7 @@
        to the corresponding coordinate of X because the weights sum to one.
        The two coordinate equalities then recover the point. $)
     ppid6d $p |- ( ph -> ( Z e. ( X I X ) -> X = Z ) ) $=
-      wph cZ cX cX cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
+    wph cZ cX cX cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
       caddc co c1 wceq w3a vs cv cX c1st cfv cmul co vt cv cX c1st cfv cmul co
       caddc co cZ c1st cfv wceq vs cv cX c2nd cfv cmul co vt cv cX c2nd cfv
       cmul co caddc co cZ c2nd cfv wceq wa wa vt cr wrex vs cr wrex cX cZ wceq
@@ -30,11 +44,7 @@
       cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv cX c1st cfv
       cmul co vt cv cX c1st cfv cmul co caddc co cZ c1st cfv wceq vs cv cX
       c2nd cfv cmul co vt cv cX c2nd cfv cmul co caddc co cZ c2nd cfv wceq wa
-      wa cX cZ wceq vs vt cr cr wph vs cv cr wcel vt cv cr wcel wa wa cc0 vs
-      cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv cX
-      c1st cfv cmul co vt cv cX c1st cfv cmul co caddc co cZ c1st cfv wceq vs
-      cv cX c2nd cfv cmul co vt cv cX c2nd cfv cmul co caddc co cZ c2nd cfv
-      wceq wa wa cX cZ wceq wph vs cv cr wcel vt cv cr wcel wa wa cc0 vs cv
+      wa cX cZ wceq vs vt cr wph vs cv cr wcel vt cv cr wcel wa wa cc0 vs cv
       cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv cX c1st
       cfv cmul co vt cv cX c1st cfv cmul co caddc co cZ c1st cfv wceq vs cv cX
       c2nd cfv cmul co vt cv cX c2nd cfv cmul co caddc co cZ c2nd cfv wceq wa
@@ -136,8 +146,7 @@
       cr wcel wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co
       c1 wceq w3a vs cv cX c1st cfv cmul co vt cv cX c1st cfv cmul co caddc co
       cZ c1st cfv wceq vs cv cX c2nd cfv cmul co vt cv cX c2nd cfv cmul co
-      caddc co cZ c2nd cfv wceq simprrr eqtr3d ppdiskeqd ex rexlimdvva sylbid
-      $.
+      caddc co cZ c2nd cfv wceq simprrr eqtr3d ppdiskeqd ppexpair sylbid $.
   $}
 
   ${

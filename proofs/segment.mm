@@ -3,10 +3,9 @@
     ppma4coord.b $e |- ( ph -> B e. RR ) $.
     $( The weights one and zero reproduce the first coordinate. $)
     ppma4coord $p |- ( ph -> ( ( 1 x. A ) + ( 0 x. B ) ) = A ) $=
-      wph c1 cA cmul co cc0 cB cmul co caddc co cA cc0 caddc co cA wph c1 cA
-        cmul co cA cc0 cB cmul co cc0 caddc wph cA wph cA ppma4coord.a recnd
-        mullidd wph cB wph cB ppma4coord.b recnd mul02d oveq12d wph cA wph cA
-        ppma4coord.a recnd addridd eqtrd $.
+    wph c1 cA cmul co cc0 cB cmul caddc cA cc0 cA wph cA wph cA ppma4coord.a
+      recnd mullidd wph cB wph cB ppma4coord.b recnd mul02d wph cA wph cA
+      ppma4coord.a recnd addridd ppnested $.
   $}
 
   ${
@@ -109,34 +108,33 @@
       and use interval endpoint membership. $)
     ppma4erase $p |- ( ( ( y e. P /\ a e. P ) /\ b e. P ) -> ( A =/= y -> E. z
       e. P ( y e. ( y I z ) /\ ( y D z ) = ( a D b ) ) ) ) $=
-      vy cv cP wcel va cv cP wcel wa vb cv cP wcel wa cA vy cv wne vy cv cA vz
-        cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex vy
-        cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa
-        vz cP wrex vy cv cP wcel va cv cP wcel wa cA vy cv wne vy cv cA vz cv
-        cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb
-        cP vy cv cP wcel cA vy cv wne vy cv cA vz cv cI co wcel vy cv vz cv cD
-        co va cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP cA vy cv
-        wne vy cv cA vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq
-        wa vz cP wrex wi vb cP wral va cP wral vy cP vx vy vz cA cD cP cI va vb
-        ppma4erase.ext ppma4erase.start ppma4start rspec r19.21bi r19.21bi vy
-        cv cP wcel va cv cP wcel wa vb cv cP wcel wa vy cv cA vz cv cI co wcel
-        vy cv vz cv cD co va cv vb cv cD co wceq wa vy cv vy cv vz cv cI co
-        wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP vy cv cP wcel va
-        cv cP wcel wa vb cv cP wcel wa vz cv cP wcel wa vy cv cA vz cv cI co
-        wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vy cv vy cv vz cv cI
-        co wcel vy cv vz cv cD co va cv vb cv cD co wceq vy cv cP wcel va cv cP
-        wcel wa vb cv cP wcel wa vz cv cP wcel wa vy cv vy cv vz cv cI co wcel
-        vy cv cA vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa
-        vy cv cP wcel va cv cP wcel wa vb cv cP wcel wa vz cv cP wcel wa vt cP
-        vi vj vk cI vy cv vz cv vs vr vq ppma4erase.p ppma4erase.i vy cv cP
-        wcel va cv cP wcel wa vb cv cP wcel wa vy cv cP wcel vz cv cP wcel vy
-        cv cP wcel va cv cP wcel wa vy cv cP wcel vb cv cP wcel vy cv cP wcel
-        va cv cP wcel simpl adantr adantr vy cv cP wcel va cv cP wcel wa vb cv
-        cP wcel wa vz cv cP wcel simpr ppma4endpoint a1d vy cv cA vz cv cI co
-        wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vy cv vz cv cD co va
-        cv vb cv cD co wceq wi vy cv cP wcel va cv cP wcel wa vb cv cP wcel wa
-        vz cv cP wcel wa vy cv cA vz cv cI co wcel vy cv vz cv cD co va cv vb
-        cv cD co wceq simpr a1i jcad reximdva syld $.
+    vy cv cP wcel va cv cP wcel wa vb cv cP wcel wa cA vy cv wne vy cv cA vz
+      cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex vy
+      cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz
+      cP wrex vy cv cP wcel va cv cP wcel wa cA vy cv wne vy cv cA vz cv cI co
+      wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb cP vy
+      cv cP wcel cA vy cv wne vy cv cA vz cv cI co wcel vy cv vz cv cD co va
+      cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP cA vy cv wne vy cv
+      cA vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP
+      wrex wi vb cP wral va cP wral vy cP vx vy vz cA cD cP cI va vb
+      ppma4erase.ext ppma4erase.start ppma4start rspec r19.21bi r19.21bi vy cv
+      cP wcel va cv cP wcel wa vb cv cP wcel wa vy cv cA vz cv cI co wcel vy
+      cv vz cv cD co va cv vb cv cD co wceq wa vy cv vy cv vz cv cI co wcel vy
+      cv vz cv cD co va cv vb cv cD co wceq wa vz cP vy cv cP wcel va cv cP
+      wcel wa vb cv cP wcel wa vz cv cP wcel wa vy cv cA vz cv cI co wcel vy
+      cv vz cv cD co va cv vb cv cD co wceq wa vy cv vy cv vz cv cI co wcel vy
+      cv vz cv cD co va cv vb cv cD co wceq vy cv cP wcel va cv cP wcel wa vb
+      cv cP wcel wa vz cv cP wcel wa vy cv vy cv vz cv cI co wcel vy cv cA vz
+      cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vy cv cP wcel
+      va cv cP wcel wa vb cv cP wcel wa vz cv cP wcel wa vt cP vi vj vk cI vy
+      cv vz cv vs vr vq ppma4erase.p ppma4erase.i vy cv cP wcel va cv cP wcel
+      wa vy cv cP wcel vz cv cP wcel vb cP vy cv cP wcel va cv cP wcel simpl
+      ppaddmem vy cv cP wcel va cv cP wcel wa vb cv cP wcel wa vz cv cP wcel
+      simpr ppma4endpoint a1d vy cv cA vz cv cI co wcel vy cv vz cv cD co va
+      cv vb cv cD co wceq wa vy cv vz cv cD co va cv vb cv cD co wceq wi vy cv
+      cP wcel va cv cP wcel wa vb cv cP wcel wa vz cv cP wcel wa vy cv cA vz
+      cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq simpr a1i jcad
+      reximdva syld $.
   $}
 
   ${
@@ -204,43 +202,39 @@
       along nondegenerate rays. The nondegenerate law is proved in ppma4safe. $)
     ppma4 $p |- A. x e. P A. y e. P A. a e. P A. b e. P E. z e. P ( y e. ( x I
       z ) /\ ( y D z ) = ( a D b ) ) $=
-      vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa
-        vz cP wrex vb cP wral va cP wral vx vy cP vx cv cP wcel vy cv cP wcel
-        wa vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co
-        wceq wa vz cP wrex vb cP wral va cP vx cv cP wcel vy cv cP wcel wa va
-        cv cP wcel wa vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb
-        cv cD co wceq wa vz cP wrex vb cP vx cv cP wcel vy cv cP wcel wa va cv
-        cP wcel wa vb cv cP wcel wa vy cv vx cv vz cv cI co wcel vy cv vz cv cD
-        co va cv vb cv cD co wceq wa vz cP wrex vy cv vy cv vz cv cI co wcel vy
-        cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex vx cv vy cv vx cv
-        vy cv wceq vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv
-        cD co wceq wa vy cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb
-        cv cD co wceq wa vz cP vx cv vy cv wceq vy cv vx cv vz cv cI co wcel vy
-        cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq vx
-        cv vy cv wceq vx cv vz cv cI co vy cv vz cv cI co vy cv vx cv vy cv vz
-        cv cI oveq1 eleq2d anbi1d rexbidv vx cv cP wcel vy cv cP wcel wa va cv
-        cP wcel wa vb cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co
-        wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex vx cv cP
-        wcel vy cv cP wcel wa va cv cP wcel wa vx cv vy cv wne vy cv vx cv vz
-        cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi
-        vb cP vx cv cP wcel vy cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv
-        cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb
-        cP wral va cP vx cv cP wcel vx cv vy cv wne vy cv vx cv vz cv cI co
-        wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb cP
-        wral va cP wral vy cP vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy
-        cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP
-        wral vy cP wral vx cP ppma4.ext rspec r19.21bi r19.21bi r19.21bi imp vx
-        cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vy cv cP
-        wcel va cv cP wcel wa vb cv cP wcel wa vy cv vy cv vz cv cI co wcel vy
-        cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex vx cv cP wcel vy cv
-        cP wcel wa va cv cP wcel wa vb cv cP wcel wa vy cv cP wcel va cv cP
-        wcel wa vb cv cP wcel vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa
-        vb cv cP wcel wa vy cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP
-        wcel wa va cv cP wcel wa vy cv cP wcel vb cv cP wcel vx cv cP wcel vy
-        cv cP wcel wa vy cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel
-        simpr adantr adantr vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa va
-        cv cP wcel vb cv cP wcel vx cv cP wcel vy cv cP wcel wa va cv cP wcel
-        simpr adantr jca vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel simpr jca vx vy vz vt cD cP vi vj vk cI vs vr vq va vb ppma4.p
-        ppma4.i ppma4.ext ppma4deg syl pm2.61ne ralrimiva ralrimiva rgen2a $.
+    vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa
+      vz cP wrex vb cP wral va cP wral vx vy cP cP vx cv cP wcel vy cv cP wcel
+      wa vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq
+      wa vz cP wrex vb va cP vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa
+      vb cv cP wcel wa vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb
+      cv cD co wceq wa vz cP wrex vy cv vy cv vz cv cI co wcel vy cv vz cv cD
+      co va cv vb cv cD co wceq wa vz cP wrex vx cv vy cv vx cv vy cv wceq vy
+      cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vy
+      cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz
+      cP vx cv vy cv wceq vy cv vx cv vz cv cI co wcel vy cv vy cv vz cv cI co
+      wcel vy cv vz cv cD co va cv vb cv cD co wceq vx cv vy cv wceq vx cv vz
+      cv cI co vy cv vz cv cI co vy cv vx cv vy cv vz cv cI oveq1 eleq2d
+      anbi1d rexbidv vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP
+      wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD co
+      va cv vb cv cD co wceq wa vz cP wrex vx cv cP wcel vy cv cP wcel wa va
+      cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv
+      cD co va cv vb cv cD co wceq wa vz cP wrex wi vb cP vx cv cP wcel vy cv
+      cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD
+      co va cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP vx cv cP
+      wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va
+      cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP wral vy cP vx cv
+      vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD
+      co wceq wa vz cP wrex wi vb cP wral va cP wral vy cP wral vx cP
+      ppma4.ext rspec r19.21bi r19.21bi r19.21bi imp vx cv cP wcel vy cv cP
+      wcel wa va cv cP wcel wa vb cv cP wcel wa vy cv cP wcel va cv cP wcel wa
+      vb cv cP wcel wa vy cv vy cv vz cv cI co wcel vy cv vz cv cD co va cv vb
+      cv cD co wceq wa vz cP wrex vx cv cP wcel vy cv cP wcel wa va cv cP wcel
+      wa vb cv cP wcel wa vy cv cP wcel va cv cP wcel wa vb cv cP wcel vx cv
+      cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vy cv cP wcel
+      va cv cP wcel vx cv cP wcel vb cv cP wcel vy va cP ppkeepmem vx cv cP
+      wcel vy cv cP wcel wa va cv cP wcel wa va cv cP wcel vb cv cP wcel vx cv
+      cP wcel vy cv cP wcel wa va cv cP wcel simpr adantr jca vx cv cP wcel vy
+      cv cP wcel wa va cv cP wcel wa vb cv cP wcel simpr jca vx vy vz vt cD cP
+      vi vj vk cI vs vr vq va vb ppma4.p ppma4.i ppma4.ext ppma4deg syl
+      pm2.61ne ppgenpair rgen2 $.
   $}

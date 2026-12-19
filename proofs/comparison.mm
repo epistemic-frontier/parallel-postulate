@@ -10,35 +10,33 @@
       ( X - 1 ) ) ) x. ( sqrt ` Z ) ) ) ^ 2 ) = ( ( ( ( ( sqrt ` B ) + ( ( sqrt
       ` A ) x. ( sqrt ` ( ( B - 1 ) / ( A - 1 ) ) ) ) ) x. ( sqrt ` V ) ) - ( (
       sqrt ` ( ( B - 1 ) / ( A - 1 ) ) ) x. ( sqrt ` C ) ) ) ^ 2 ) ) $=
-      wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt
-        cfv cmul co caddc co cU csqrt cfv cmul co cY c1 cmin co cX c1 cmin co
-        cdiv co csqrt cfv cZ csqrt cfv cmul co cmin co cB csqrt cfv cA csqrt
-        cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cmul co caddc co cV
-        csqrt cfv cmul co cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cC
-        csqrt cfv cmul co cmin co c2 cexp wph cY csqrt cfv cX csqrt cfv cY c1
-        cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv
-        cmul co cB csqrt cfv cA csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co
-        csqrt cfv cmul co caddc co cV csqrt cfv cmul co cY c1 cmin co cX c1
-        cmin co cdiv co csqrt cfv cZ csqrt cfv cmul co cB c1 cmin co cA c1 cmin
-        co cdiv co csqrt cfv cC csqrt cfv cmul co cmin wph cY csqrt cfv cX
-        csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc
-        co cB csqrt cfv cA csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt
-        cfv cmul co caddc co cU csqrt cfv cV csqrt cfv cmul wph cY csqrt cfv cB
-        csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv
-        cmul co cA csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cmul
-        co caddc wph cY cB csqrt ppmcpeq.2 fveq2d wph cX csqrt cfv cA csqrt cfv
-        cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cB c1 cmin co cA c1 cmin
-        co cdiv co csqrt cfv cmul wph cX cA csqrt ppmcpeq.1 fveq2d wph cY c1
-        cmin co cX c1 cmin co cdiv co cB c1 cmin co cA c1 cmin co cdiv co csqrt
-        wph cY c1 cmin co cB c1 cmin co cX c1 cmin co cA c1 cmin co cdiv wph cY
-        cB c1 cmin ppmcpeq.2 oveq1d wph cX cA c1 cmin ppmcpeq.1 oveq1d oveq12d
-        fveq2d oveq12d oveq12d wph cU cV csqrt ppmcpeq.4 fveq2d oveq12d wph cY
-        c1 cmin co cX c1 cmin co cdiv co csqrt cfv cB c1 cmin co cA c1 cmin co
-        cdiv co csqrt cfv cZ csqrt cfv cC csqrt cfv cmul wph cY c1 cmin co cX
-        c1 cmin co cdiv co cB c1 cmin co cA c1 cmin co cdiv co csqrt wph cY c1
-        cmin co cB c1 cmin co cX c1 cmin co cA c1 cmin co cdiv wph cY cB c1
-        cmin ppmcpeq.2 oveq1d wph cX cA c1 cmin ppmcpeq.1 oveq1d oveq12d fveq2d
-        wph cZ cC csqrt ppmcpeq.3 fveq2d oveq12d oveq12d oveq1d $.
+    wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt
+      cfv cmul co caddc co cU csqrt cfv cmul co cY c1 cmin co cX c1 cmin co
+      cdiv co csqrt cfv cZ csqrt cfv cmul co cmin co cB csqrt cfv cA csqrt cfv
+      cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cmul co caddc co cV csqrt
+      cfv cmul co cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cC csqrt cfv
+      cmul co cmin co c2 cexp wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX
+      c1 cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul co cB
+      csqrt cfv cA csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv
+      cmul co caddc co cV csqrt cfv cmul co cY c1 cmin co cX c1 cmin co cdiv
+      co csqrt cfv cZ csqrt cfv cmul co cB c1 cmin co cA c1 cmin co cdiv co
+      csqrt cfv cC csqrt cfv cmul co cmin wph cY csqrt cfv cX csqrt cfv cY c1
+      cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cB csqrt cfv cA
+      csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cmul co caddc co
+      cU csqrt cfv cV csqrt cfv cmul wph cY csqrt cfv cB csqrt cfv cX csqrt
+      cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co cA csqrt cfv
+      cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cmul co caddc wph cY cB
+      csqrt ppmcpeq.2 fveq2d wph cX csqrt cfv cA csqrt cfv cY c1 cmin co cX c1
+      cmin co cdiv co csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv
+      cmul wph cX cA csqrt ppmcpeq.1 fveq2d wph cY c1 cmin co cX c1 cmin co
+      cdiv co cB c1 cmin co cA c1 cmin co cdiv co csqrt wph cY c1 cmin cB cX
+      c1 cA cdiv ppmcpeq.2 ppmcpeq.1 ppleftpair fveq2d oveq12d oveq12d wph cU
+      cV csqrt ppmcpeq.4 fveq2d oveq12d wph cY c1 cmin co cX c1 cmin co cdiv
+      co csqrt cfv cB c1 cmin co cA c1 cmin co cdiv co csqrt cfv cZ csqrt cfv
+      cC csqrt cfv cmul wph cY c1 cmin co cX c1 cmin co cdiv co cB c1 cmin co
+      cA c1 cmin co cdiv co csqrt wph cY c1 cmin cB cX c1 cA cdiv ppmcpeq.2
+      ppmcpeq.1 ppleftpair fveq2d wph cZ cC csqrt ppmcpeq.3 fveq2d oveq12d
+      oveq12d oveq1d $.
   $}
 
   ${
@@ -224,136 +222,122 @@
     $( The four given congruences determine the fifth via a common comparison
       expression. $)
     ppmcp5d $p |- ( ph -> ( z D u ) = ( c D v ) ) $=
-      wph vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv
-        cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co
-        caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin
-        co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co
-        csqrt cfv cmul co cmin co c2 cexp co vb cv vc cv cD co csqrt cfv va cv
-        vb cv cD co csqrt cfv vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1
-        cmin co cdiv co csqrt cfv cmul co caddc co vb cv vv cv cD co csqrt cfv
-        cmul co vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1 cmin co cdiv
-        co csqrt cfv va cv vv cv cD co csqrt cfv cmul co cmin co c2 cexp co vz
-        cv vu cv cD co vc cv vv cv cD co wph va cv vb cv cD co vb cv vc cv cD
-        co va cv vv cv cD co vy cv vu cv cD co vb cv vv cv cD co vx cv vy cv cD
-        co vy cv vz cv cD co vx cv vu cv cD co wph vx cv vy cv cD co va cv vb
-        cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wph vx cv vy cv
-        cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq
-        wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv
-        cv cD co wceq wa wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv
-        va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy
-        cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv
-        cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre
-        simprd simpld simpld wph vx cv vy cv cD co va cv vb cv cD co wceq vy cv
-        vz cv cD co vb cv vc cv cD co wceq wph vx cv vy cv cD co va cv vb cv cD
-        co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co
-        va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wph
-        vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co
-        wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb
-        cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv
-        vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre simprd simpld
-        simprd wph vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co
-        vb cv vv cv cD co wceq wph vx cv vy cv cD co va cv vb cv cD co wceq vy
-        cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv
-        cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wph vx cv vy cv
-        wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv
-        vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co
-        wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb
-        cv vv cv cD co wceq wa wa ppmcp5d.pre simprd simprd simpld wph vx cv vu
-        cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co
-        wceq wph vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb
-        cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv
-        vu cv cD co vb cv vv cv cD co wceq wa wph vx cv vy cv wne vy cv vx cv
-        vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va
-        cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv
-        vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co
-        wceq wa wa ppmcp5d.pre simprd simprd simprd ppmcpeq wph vx cv vy cv wne
-        vy cv vx cv vz cv cI co wcel wa vz cv vu cv cD co vy cv vz cv cD co
-        csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv cD co c1 cmin co vx
-        cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc co vy cv vu
-        cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin co vx cv vy cv cD
-        co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co csqrt cfv cmul co
-        cmin co c2 cexp co wceq wph vx cv vy cv wne vy cv vx cv vz cv cI co
-        wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv
-        cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv
-        vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz
-        cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co
-        wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre simpld
-        simp1d wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc
-        cv cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va
-        cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv
-        vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD
-        co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre
-        simpld simp2d jca wph vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa
-        vu cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv
-        vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy
-        cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt
-        cfv cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD
-        co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu
-        cv cD co csqrt cfv cmul co cmin co c2 cexp co wceq wi wph vx cv cP wcel
-        vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wph vx cv cP wcel vy cv
-        cP wcel wa vz cv cP wcel wph vx cv cP wcel vy cv cP wcel ppmcp5d.x
-        ppmcp5d.y jca ppmcp5d.z jca ppmcp5d.u jca vx cv cP wcel vy cv cP wcel
-        wa vz cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz
-        cv vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv
-        vy cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt
-        cfv cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD
-        co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu
-        cv cD co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP vx cv cP
-        wcel vy cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa
-        vz cv vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt
-        cfv vy cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co
-        csqrt cfv cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz
-        cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx
-        cv vu cv cD co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP wral
-        vz cP vx cv cP wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz
-        cv vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv
-        vy cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt
-        cfv cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD
-        co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu
-        cv cD co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP wral vz cP
-        wral vy cP vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu cv
-        cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz
-        cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul
-        co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1
-        cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD
-        co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP wral vz cP wral
-        vy cP wral vx cP ppmcp5d.law rspec r19.21bi r19.21bi r19.21bi syl mpd
-        wph va cv vb cv wne vb cv va cv vc cv cI co wcel wa vc cv vv cv cD co
-        vb cv vc cv cD co csqrt cfv va cv vb cv cD co csqrt cfv vb cv vc cv cD
-        co c1 cmin co va cv vb cv cD co c1 cmin co cdiv co csqrt cfv cmul co
-        caddc co vb cv vv cv cD co csqrt cfv cmul co vb cv vc cv cD co c1 cmin
-        co va cv vb cv cD co c1 cmin co cdiv co csqrt cfv va cv vv cv cD co
-        csqrt cfv cmul co cmin co c2 cexp co wceq wph va cv vb cv wne vb cv va
-        cv vc cv cI co wcel wph vx vy vz cD cP va vb ppmcp5d.a3 ppmcp5d.x
-        ppmcp5d.y ppmcp5d.a wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb
-        cv va cv vc cv cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co
-        wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD
-        co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co
-        va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa
-        ppmcp5d.pre simpld simp1d wph vx cv vy cv cD co va cv vb cv cD co wceq
-        vy cv vz cv cD co vb cv vc cv cD co wceq wph vx cv vy cv cD co va cv vb
-        cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv
-        cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq
-        wa wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv
-        cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD
-        co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq
-        vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre simprd
-        simpld simpld ppmcpne wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel
-        vb cv va cv vc cv cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI
-        co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv
-        cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD
-        co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa
-        wa ppmcp5d.pre simpld simp3d jca wph va cv cP wcel vb cv cP wcel wa vc
-        cv cP wcel vv cv cP wcel wa wa va cv vb cv wne vb cv va cv vc cv cI co
-        wcel wa vc cv vv cv cD co vb cv vc cv cD co csqrt cfv va cv vb cv cD co
-        csqrt cfv vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1 cmin co
-        cdiv co csqrt cfv cmul co caddc co vb cv vv cv cD co csqrt cfv cmul co
-        vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1 cmin co cdiv co csqrt
-        cfv va cv vv cv cD co csqrt cfv cmul co cmin co c2 cexp co wceq wi wph
-        va cv cP wcel vb cv cP wcel wa vc cv cP wcel vv cv cP wcel wa wph va cv
-        cP wcel vb cv cP wcel ppmcp5d.a ppmcp5d.b jca wph vc cv cP wcel vv cv
-        cP wcel ppmcp5d.c ppmcp5d.v jca jca vx vy vz vv vu cD cP cI va vb vc
-        ppmcp5d.law ppmcpspec syl mpd 3eqtr4d $.
+    wph vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv cD
+      co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co
+      caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin
+      co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co
+      csqrt cfv cmul co cmin co c2 cexp co vb cv vc cv cD co csqrt cfv va cv
+      vb cv cD co csqrt cfv vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1
+      cmin co cdiv co csqrt cfv cmul co caddc co vb cv vv cv cD co csqrt cfv
+      cmul co vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1 cmin co cdiv
+      co csqrt cfv va cv vv cv cD co csqrt cfv cmul co cmin co c2 cexp co vz
+      cv vu cv cD co vc cv vv cv cD co wph va cv vb cv cD co vb cv vc cv cD co
+      va cv vv cv cD co vy cv vu cv cD co vb cv vv cv cD co vx cv vy cv cD co
+      vy cv vz cv cD co vx cv vu cv cD co wph vx cv vy cv cD co va cv vb cv cD
+      co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wph vx cv vy cv wne vy
+      cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv
+      cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa
+      vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv
+      cD co wceq wa ppmcp5d.pre simprld simpld wph vx cv vy cv cD co va cv vb
+      cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wph vx cv vy cv
+      wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv
+      vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co
+      wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv
+      vv cv cD co wceq wa ppmcp5d.pre simprld simprd wph vx cv vu cv cD co va
+      cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wph vx cv
+      vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a
+      vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv
+      cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co
+      vb cv vv cv cD co wceq wa ppmcp5d.pre simprrd simpld wph vx cv vu cv cD
+      co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wph
+      vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co
+      wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb
+      cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu
+      cv cD co vb cv vv cv cD co wceq wa ppmcp5d.pre simprrd simprd ppmcpeq
+      wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu cv cD co vy
+      cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv cD co
+      c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc
+      co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin co vx
+      cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co csqrt cfv
+      cmul co cmin co c2 cexp co wceq wph vx cv vy cv wne vy cv vx cv vz cv cI
+      co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc
+      cv cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va
+      cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv
+      vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD
+      co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre
+      simpld simp1d wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va
+      cv vc cv cI co wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb
+      cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq
+      vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv
+      cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre
+      simpld simp2d jca wph vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu
+      cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu
+      cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv
+      vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv
+      cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co
+      c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD
+      co csqrt cfv cmul co cmin co c2 cexp co wceq wi wph vx cv cP wcel vy cv
+      cP wcel wa vz cv cP wcel wa vu cv cP wcel wph vx cv cP wcel vy cv cP
+      wcel wa vz cv cP wcel wph vx cv cP wcel vy cv cP wcel ppmcp5d.x
+      ppmcp5d.y jca ppmcp5d.z jca ppmcp5d.u jca vx cv cP wcel vy cv cP wcel wa
+      vz cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv
+      vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy
+      cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv
+      cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co
+      c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD
+      co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP vx cv cP wcel vy
+      cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu
+      cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv
+      vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv
+      cmul co caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co
+      c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD
+      co csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP wral vz cP vx cv
+      cP wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu cv cD
+      co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv
+      cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co
+      caddc co vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin
+      co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co
+      csqrt cfv cmul co cmin co c2 cexp co wceq wi vu cP wral vz cP wral vy cP
+      vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv vu cv cD co vy cv
+      vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy cv vz cv cD co c1
+      cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc co
+      vy cv vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin co vx cv
+      vy cv cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co csqrt cfv
+      cmul co cmin co c2 cexp co wceq wi vu cP wral vz cP wral vy cP wral vx
+      cP ppmcp5d.law rspec r19.21bi r19.21bi r19.21bi syl mpd wph va cv vb cv
+      wne vb cv va cv vc cv cI co wcel wa vc cv vv cv cD co vb cv vc cv cD co
+      csqrt cfv va cv vb cv cD co csqrt cfv vb cv vc cv cD co c1 cmin co va cv
+      vb cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc co vb cv vv cv cD
+      co csqrt cfv cmul co vb cv vc cv cD co c1 cmin co va cv vb cv cD co c1
+      cmin co cdiv co csqrt cfv va cv vv cv cD co csqrt cfv cmul co cmin co c2
+      cexp co wceq wph va cv vb cv wne vb cv va cv vc cv cI co wcel wph vx vy
+      vz cD cP va vb ppmcp5d.a3 ppmcp5d.x ppmcp5d.y ppmcp5d.a wph vx cv vy cv
+      wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel wph vx cv
+      vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a
+      vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv
+      cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co
+      vb cv vv cv cD co wceq wa wa ppmcp5d.pre simpld simp1d wph vx cv vy cv
+      cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq
+      wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co
+      wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb
+      cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu
+      cv cD co vb cv vv cv cD co wceq wa ppmcp5d.pre simprld simpld ppmcpne
+      wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co
+      wcel wph vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv
+      cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD
+      co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy
+      cv vu cv cD co vb cv vv cv cD co wceq wa wa ppmcp5d.pre simpld simp3d
+      jca wph va cv cP wcel vb cv cP wcel wa vc cv cP wcel vv cv cP wcel wa wa
+      va cv vb cv wne vb cv va cv vc cv cI co wcel wa vc cv vv cv cD co vb cv
+      vc cv cD co csqrt cfv va cv vb cv cD co csqrt cfv vb cv vc cv cD co c1
+      cmin co va cv vb cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc co
+      vb cv vv cv cD co csqrt cfv cmul co vb cv vc cv cD co c1 cmin co va cv
+      vb cv cD co c1 cmin co cdiv co csqrt cfv va cv vv cv cD co csqrt cfv
+      cmul co cmin co c2 cexp co wceq wi wph va cv cP wcel vb cv cP wcel wa vc
+      cv cP wcel vv cv cP wcel wa wph va cv cP wcel vb cv cP wcel ppmcp5d.a
+      ppmcp5d.b jca wph vc cv cP wcel vv cv cP wcel ppmcp5d.c ppmcp5d.v jca
+      jca vx vy vz vv vu cD cP cI va vb vc ppmcp5d.law ppmcpspec syl mpd
+      3eqtr4d $.
   $}
 
   ${
@@ -374,164 +358,107 @@
       c e. P A. v e. P ( ( ( x =/= y /\ y e. ( x I z ) /\ b e. ( a I c ) ) /\ (
       ( ( x D y ) = ( a D b ) /\ ( y D z ) = ( b D c ) ) /\ ( ( x D u ) = ( a D
       v ) /\ ( y D u ) = ( b D v ) ) ) ) -> ( z D u ) = ( c D v ) ) $=
-      vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel
-        w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc
-        cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv
-        cD co vb cv vv cv cD co wceq wa wa wa vz cv vu cv cD co vc cv vv cv cD
-        co wceq wi vv cP wral vc cP wral vb cP wral va cP wral vu cP wral vz cP
-        wral vx vy cP vx cv cP wcel vy cv cP wcel wa vx cv vy cv wne vy cv vx
-        cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co
-        va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx
-        cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD
-        co wceq wa wa wa vz cv vu cv cD co vc cv vv cv cD co wceq wi vv cP wral
-        vc cP wral vb cP wral va cP wral vu cP wral vz cP vx cv cP wcel vy cv
-        cP wcel wa vz cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co
-        wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD
-        co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co
-        va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa
-        wa vz cv vu cv cD co vc cv vv cv cD co wceq wi vv cP wral vc cP wral vb
-        cP wral va cP wral vu cP vx cv cP wcel vy cv cP wcel wa vz cv cP wcel
-        wa vu cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv
-        va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy
-        cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv
-        cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vz cv vu
-        cv cD co vc cv vv cv cD co wceq wi vv cP wral vc cP wral vb cP wral va
-        cP vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va
-        cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv
-        vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz
-        cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co
-        wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vz cv vu cv cD
-        co vc cv vv cv cD co wceq wi vv cP wral vc cP wral vb cP vx cv cP wcel
-        vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb
-        cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv
-        vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz
-        cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co
-        wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vz cv vu cv cD
-        co vc cv vv cv cD co wceq wi vv cP wral vc cP vx cv cP wcel vy cv cP
-        wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP
-        wcel wa vc cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel
-        vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co
-        wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va
-        cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa
-        vz cv vu cv cD co vc cv vv cv cD co wceq wi vv cP vx cv cP wcel vy cv
-        cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP
-        wcel wa vc cv cP wcel wa vv cv cP wcel wa vx cv vy cv wne vy cv vx cv
-        vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va
-        cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv
-        vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co
-        wceq wa wa wa vz cv vu cv cD co vc cv vv cv cD co wceq vx cv cP wcel vy
-        cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vx cv vy cv wne vy cv vx
-        cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co
-        va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx
-        cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD
-        co wceq wa wa wa wa vx vy vz vv vu cD cP cI va vb vc ppma5.a3 ppma5.law
-        vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv
-        cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vx cv cP
-        wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI
-        co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co
-        vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy
-        cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy cv cP
-        wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP
-        wcel wa vc cv cP wcel wa vx cv cP wcel vv cv cP wcel vx cv cP wcel vy
-        cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel wa vx cv cP wcel vc cv cP wcel vx cv cP wcel vy cv cP wcel wa
-        vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vx cv cP wcel vb cv
-        cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel
-        wa vx cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP
-        wcel wa vx cv cP wcel vu cv cP wcel vx cv cP wcel vy cv cP wcel wa vx
-        cv cP wcel vz cv cP wcel vx cv cP wcel vy cv cP wcel simpl adantr
-        adantr adantr adantr adantr adantr adantr vx cv cP wcel vy cv cP wcel
-        wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa
-        vc cv cP wcel wa vv cv cP wcel wa vy cv cP wcel vx cv vy cv wne vy cv
-        vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD
-        co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa
-        vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv
-        cD co wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu
-        cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vy cv
-        cP wcel vv cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa
-        vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vy cv cP wcel vc cv
-        cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel
-        wa va cv cP wcel wa vy cv cP wcel vb cv cP wcel vx cv cP wcel vy cv cP
-        wcel wa vz cv cP wcel wa vu cv cP wcel wa vy cv cP wcel va cv cP wcel
-        vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vy cv cP wcel vu cv cP
-        wcel vx cv cP wcel vy cv cP wcel wa vy cv cP wcel vz cv cP wcel vx cv
-        cP wcel vy cv cP wcel simpr adantr adantr adantr adantr adantr adantr
-        adantr vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa
-        va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vz
-        cv cP wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc
-        cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv
-        cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co
-        wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy
-        cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel wa vc cv cP wcel wa vz cv cP wcel vv cv cP wcel vx cv cP wcel
-        vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb
-        cv cP wcel wa vz cv cP wcel vc cv cP wcel vx cv cP wcel vy cv cP wcel
-        wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vz cv cP wcel vb
-        cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP
-        wcel wa vz cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel wa vz
-        cv cP wcel wa vz cv cP wcel vu cv cP wcel vx cv cP wcel vy cv cP wcel
-        wa vz cv cP wcel simpr adantr adantr adantr adantr adantr adantr vx cv
-        cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP
-        wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vu cv cP
-        wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI
-        co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co
-        vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy
-        cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy cv cP
-        wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP
-        wcel wa vc cv cP wcel wa vu cv cP wcel vv cv cP wcel vx cv cP wcel vy
-        cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel wa vu cv cP wcel vc cv cP wcel vx cv cP wcel vy cv cP wcel wa
-        vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vu cv cP wcel vb cv
-        cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel
-        wa vu cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP
-        wcel wa vu cv cP wcel simpr adantr adantr adantr adantr adantr vx cv cP
-        wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel
-        wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa va cv cP wcel vx
-        cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel
-        w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc
-        cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv
-        cD co vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz
-        cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv
-        cP wcel wa va cv cP wcel vv cv cP wcel vx cv cP wcel vy cv cP wcel wa
-        vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa va
-        cv cP wcel vc cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel
-        wa vu cv cP wcel wa va cv cP wcel wa va cv cP wcel vb cv cP wcel vx cv
-        cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP
-        wcel simpr adantr adantr adantr adantr vx cv cP wcel vy cv cP wcel wa
-        vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc
-        cv cP wcel wa vv cv cP wcel wa vb cv cP wcel vx cv vy cv wne vy cv vx
-        cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co
-        va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx
-        cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD
-        co wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv
-        cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vb cv cP
-        wcel vv cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu
-        cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vb cv cP wcel vc cv cP
-        wcel vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa
-        va cv cP wcel wa vb cv cP wcel simpr adantr adantr adantr vx cv cP wcel
-        vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb
-        cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vc cv cP wcel vx cv vy
-        cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx
-        cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD
-        co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co
-        vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz cv cP
-        wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP
-        wcel wa vc cv cP wcel vv cv cP wcel vx cv cP wcel vy cv cP wcel wa vz
-        cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv
-        cP wcel simpr adantr adantr vx cv cP wcel vy cv cP wcel wa vz cv cP
-        wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP
-        wcel wa vv cv cP wcel wa vv cv cP wcel vx cv vy cv wne vy cv vx cv vz
-        cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv
-        vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu
-        cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co
-        wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP
-        wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP
-        wcel simpr adantr vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv
-        cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP
-        wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv
-        cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD
-        co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq
-        vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa simpr ppmcp5d ex
-        ralrimiva ralrimiva ralrimiva ralrimiva ralrimiva ralrimiva rgen2a $.
+    vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel
+      w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc
+      cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD
+      co vb cv vv cv cD co wceq wa wa wa vz cv vu cv cD co vc cv vv cv cD co
+      wceq wi vv cP wral vc cP wral vb cP wral va cP wral vu cP wral vz cP
+      wral vx vy cP vx cv cP wcel vy cv cP wcel wa vx cv vy cv wne vy cv vx cv
+      vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va
+      cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu
+      cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq
+      wa wa wa vz cv vu cv cD co vc cv vv cv cD co wceq wi vv cP wral vc cP
+      wral vb cP wral va cP wral vu vz cP vx cv cP wcel vy cv cP wcel wa vz cv
+      cP wcel wa vu cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel
+      vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co
+      wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv
+      vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vz cv
+      vu cv cD co vc cv vv cv cD co wceq wi vv cP wral vc cP wral vb va cP vx
+      cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP
+      wcel wa vb cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb
+      cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq
+      vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv
+      cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vz cv vu
+      cv cD co vc cv vv cv cD co wceq wi vv vc cP vx cv cP wcel vy cv cP wcel
+      wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa
+      vc cv cP wcel wa vv cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI
+      co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv
+      cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co
+      va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa
+      vz cv vu cv cD co vc cv vv cv cD co wceq vx cv cP wcel vy cv cP wcel wa
+      vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc
+      cv cP wcel wa vv cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co
+      wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD
+      co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va
+      cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa wa
+      vx vy vz vv vu cD cP cI va vb vc ppma5.a3 ppma5.law vx cv cP wcel vy cv
+      cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP
+      wcel wa vc cv cP wcel wa vx cv cP wcel vx cv vy cv wne vy cv vx cv vz cv
+      cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb
+      cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD
+      co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa
+      wa vv cP vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel
+      wa va cv cP wcel wa vx cv cP wcel vc cv cP wcel vb cP vx cv cP wcel vy
+      cv cP wcel wa vz cv cP wcel wa vx cv cP wcel va cv cP wcel vu cP vx cv
+      cP wcel vy cv cP wcel wa vx cv cP wcel vz cv cP wcel vx cv cP wcel vy cv
+      cP wcel simpl adantr ppaddmem ppaddmem ppaddmem vx cv cP wcel vy cv cP
+      wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel
+      wa vc cv cP wcel wa vy cv cP wcel vx cv vy cv wne vy cv vx cv vz cv cI
+      co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv
+      cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co
+      va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa
+      vv cP vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa
+      va cv cP wcel wa vy cv cP wcel vc cv cP wcel vb cP vx cv cP wcel vy cv
+      cP wcel wa vz cv cP wcel wa vu cv cP wcel wa vy cv cP wcel va cv cP wcel
+      vx cv cP wcel vu cv cP wcel vy vz cP ppkeepmem adantr ppaddmem ppaddmem
+      vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv
+      cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vz cv cP wcel vx cv vy cv
+      wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv
+      vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co
+      wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv
+      vv cv cD co wceq wa wa wa vv cP vx cv cP wcel vy cv cP wcel wa vz cv cP
+      wcel wa vu cv cP wcel wa va cv cP wcel wa vz cv cP wcel vc cv cP wcel vb
+      cP vx cv cP wcel vy cv cP wcel wa va cv cP wcel vz vu cP ppkeepmem
+      ppaddmem ppaddmem vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv
+      cP wcel wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vu cv cP
+      wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv vc cv cI
+      co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz cv cD co
+      vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co wceq vy cv
+      vu cv cD co vb cv vv cv cD co wceq wa wa wa vv cP vx cv cP wcel vy cv cP
+      wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel
+      wa vu cv cP wcel vc cv cP wcel vx cv cP wcel vy cv cP wcel wa vz cv cP
+      wcel wa vb cv cP wcel vu va cP ppkeepmem adantr ppaddmem vx cv cP wcel
+      vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb
+      cv cP wcel wa vc cv cP wcel wa va cv cP wcel vx cv vy cv wne vy cv vx cv
+      vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va
+      cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu
+      cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq
+      wa wa wa vv cP vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP
+      wcel wa vc cv cP wcel va vb cP ppkeepmem ppaddmem vx cv cP wcel vy cv cP
+      wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv cP wcel
+      wa vc cv cP wcel wa vv cv cP wcel wa vb cv cP wcel vx cv vy cv wne vy cv
+      vx cv vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD
+      co va cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx
+      cv vu cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD
+      co wceq wa wa wa vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv
+      cP wcel wa va cv cP wcel wa vv cv cP wcel vb vc cP ppkeepmem adantr vx
+      cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP
+      wcel wa vb cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb
+      cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq
+      vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv
+      cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vc vv cP
+      ppkeepmem vx cv cP wcel vy cv cP wcel wa vz cv cP wcel wa vu cv cP wcel
+      wa va cv cP wcel wa vb cv cP wcel wa vc cv cP wcel wa vv cv cP wcel wa
+      vv cv cP wcel vx cv vy cv wne vy cv vx cv vz cv cI co wcel vb cv va cv
+      vc cv cI co wcel w3a vx cv vy cv cD co va cv vb cv cD co wceq vy cv vz
+      cv cD co vb cv vc cv cD co wceq wa vx cv vu cv cD co va cv vv cv cD co
+      wceq vy cv vu cv cD co vb cv vv cv cD co wceq wa wa wa vx cv cP wcel vy
+      cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
+      cP wcel wa vc cv cP wcel wa vv cv cP wcel simpr adantr vx cv cP wcel vy
+      cv cP wcel wa vz cv cP wcel wa vu cv cP wcel wa va cv cP wcel wa vb cv
+      cP wcel wa vc cv cP wcel wa vv cv cP wcel wa vx cv vy cv wne vy cv vx cv
+      vz cv cI co wcel vb cv va cv vc cv cI co wcel w3a vx cv vy cv cD co va
+      cv vb cv cD co wceq vy cv vz cv cD co vb cv vc cv cD co wceq wa vx cv vu
+      cv cD co va cv vv cv cD co wceq vy cv vu cv cD co vb cv vv cv cD co wceq
+      wa wa wa simpr ppmcp5d ex ppgenpair ppgenpair ppgenpair rgen2a $.
   $}

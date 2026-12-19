@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-[**`ppnegative`**](proofs/total.mm#L401) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
+[**`ppnegative`**](proofs/total.mm#L214) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
 
-[`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L453) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
+[`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L266) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
 
-**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L374) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`），维数上界 A9 尚未纳入形式化。
+**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L329) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`），维数上界 A9 尚未纳入形式化。
 
 ## 数学要点
 
@@ -21,21 +21,23 @@ $$
 ## 为什么选择这条证明路径？
 
 1. **为什么取实圆盘？** 在单点模型中，A10 的前件不可能成立。在直线上，由点的次序就能得到结论。一旦有两个不同的点，线段构造公理 A4 就允许在端点之外反复复制一条非退化线段。从固定起点得到的区间[逐层嵌套](https://us.metamath.org/mpeuni/tgbtwnexch.html)，且[每次都严格扩大](https://us.metamath.org/mpeuni/tgbtwnswapid.html)，因此有限模型无法给出反例。若非标准坐标域中存在没有分隔点的分割，A11 也无法成立。
-2. **为什么选克莱因坐标？** 庞加莱圆盘中的测地线通常是圆弧。克莱因圆盘直接保留[完整的欧氏线段](proofs/seg.mm#L268-L269)。圆盘的凸性保证[帕施公理 A7 所需的交点](proofs/paschfinal.mm#L130)仍在盘内。验证 A11 时，若两个集合都非空，从中各取一点，欧氏平面给出的分隔点必在这两点之间，因而也在盘内。
+2. **为什么选克莱因坐标？** 庞加莱圆盘中的测地线通常是圆弧。克莱因圆盘直接保留[完整的欧氏线段](proofs/seg.mm#L268-L269)。圆盘的凸性保证[帕施公理 A7 所需的交点](proofs/paschfinal.mm#L147)仍在盘内。验证 A11 时，若两个集合都非空，从中各取一点，欧氏平面给出的分隔点必在这两点之间，因而也在盘内。
 3. **为什么用五点构型？** [`df-trkge`](https://us.metamath.org/mpeuni/df-trkge.html) 的结论要求存在两个端点。直接排除所有候选端点对，便无需引入平行关系，也省去了从 A10 推导普莱费尔公理的步骤。
 
 ## 审阅路线与核验范围
 
-**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 363 条新增定理，共 136,958 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
+**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 381 条新增定理，共 117,844 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
 
-**数学审阅。** 大部分篇幅用于证明圆盘满足中性公理。其中，[A4](docs/proof.zh-CN.md#a4-的构造) 在有界圆盘内构造延长点，[A5](docs/proof.zh-CN.md#a5-反过来识别同一对系数) 从全等关系反推出同一对系数。下表每行统计该定理及其直接或间接引用的全部项目内证明，同一证明只计一次。两行有 3,411 步重叠。
+**证明共享。** 原有 363 条定理的陈述和强制条件均保持不变。六份交接证明保留原来的 RPN 步骤。新增的 18 条引理中，`ppwall` 封装分离不等式，`ppmeet` 保留帕施交点的共同见证。`ppdifmem` 展开后只用一次中性模型的成员证明。`ppmassemble` 的三次交集推理共用 `ppinmem`。`ppma4` 已声明的互异条件允许使用 `rgen2`，这条定理不再需要 `ax-13`，但最终定理仍依赖它。交接定理 `ppsepno` 和 `ppmraw` 的下层依赖有变化。
+
+**数学审阅。** 大部分篇幅用于证明圆盘满足中性公理。其中，[A4](docs/proof.zh-CN.md#a4-的构造) 在有界圆盘内构造延长点，[A5](docs/proof.zh-CN.md#a5-反过来识别同一对系数) 从全等关系反推出同一对系数。下表每行统计该定理及其直接或间接引用的全部项目内证明，同一证明只计一次。两行有 3,485 步重叠。
 
 | 审阅入口 | RPN 步数 | 核对要点 |
 |---|---:|---|
-| [`ppmodel`](proofs/total.mm#L6-L21) | 107,654 | 圆盘满足 `TarskiG` 要求的 A1–A7、A11 和直线条件。验证 A1–A5 时，通过比较归一化洛伦兹配对的平方是否相等，判定两条双曲线段是否全等。`dist` 在两点重合时取值为 1。 |
-| [`ppantistruct`](proofs/klein.mm#L38-L47) | 14,210 | 仅凭点集和仿射区间即可断定该结构不属于 `TarskiGE`。关键在于[坐标估计](proofs/arith.mm#L112-L120)和[排除所有候选端点对](proofs/obstruction.mm#L125-L133)。 |
+| [`ppmodel`](proofs/total.mm#L6-L21) | 94,745 | 圆盘满足 `TarskiG` 要求的 A1–A7、A11 和直线条件。验证 A1–A5 时，通过比较归一化洛伦兹配对的平方是否相等，判定两条双曲线段是否全等。`dist` 在两点重合时取值为 1。 |
+| [`ppantistruct`](proofs/klein.mm#L38-L47) | 12,722 | 仅凭点集和仿射区间即可断定该结构不属于 `TarskiGE`。关键在于[坐标估计](proofs/arith.mm#L104-L112)和[排除所有候选端点对](proofs/obstruction.mm#L89-L97)。 |
 
-若已接受 `ppmodel` 的结论，只需精读 `ppantistruct` 及其依赖（共 14,210 步），就能掌握[否定 A10 的完整论证](docs/proof.zh-CN.md#五点与缺失的弦)。最后，核对 [`ppkleinmem`](proofs/total.mm#L115) 合并的两项结论，确认 [`ppkleing`](proofs/total.mm#L40) 与 [`ppkleinnot`](proofs/klein.mm#L67) 指向同一个结构。
+若已接受 `ppmodel` 的结论，只需精读 `ppantistruct` 及其依赖（共 12,722 步），就能掌握[否定 A10 的完整论证](docs/proof.zh-CN.md#五点与缺失的弦)。最后，核对 [`ppkleinmem`](proofs/total.mm#L125) 合并的两项结论，确认 [`ppkleing`](proofs/total.mm#L50) 与 [`ppkleinnot`](proofs/klein.mm#L67) 指向同一个结构。
 
 | 文档 | English | 简体中文 |
 |---|---|---|

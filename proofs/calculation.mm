@@ -29,31 +29,28 @@
     ppma5expand $p |- ( ph -> ( ( ( A ^ 2 ) + ( B ^ 2 ) ) - ( ( 2 x. ( A x. B )
       ) x. R ) ) = ( ( A x. ( A - ( B x. R ) ) ) - ( B x. ( ( A x. R ) - B ) )
       ) ) $=
-      wph cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul
-        co cmin co cA cA cmul co cB cB cmul co caddc co cA cB cR cmul co cmul
-        co cB cA cR cmul co cmul co caddc co cmin co cA cA cB cR cmul co cmin
-        co cmul co cB cA cR cmul co cB cmin co cmul co cmin co wph cA c2 cexp
-        co cB c2 cexp co caddc co cA cA cmul co cB cB cmul co caddc co c2 cA cB
-        cmul co cmul co cR cmul co cA cB cR cmul co cmul co cB cA cR cmul co
-        cmul co caddc co cmin wph cA c2 cexp co cA cA cmul co cB c2 cexp co cB
-        cB cmul co caddc wph cA ppma5expand.1 sqvald wph cB ppma5expand.2
-        sqvald oveq12d wph cA cB cR ppma5expand.1 ppma5expand.2 ppma5expand.3
-        ppma5cross oveq12d wph cA cA cB cR cmul co cmin co cmul co cB cA cR
-        cmul co cB cmin co cmul co cmin co cA cA cmul co cA cB cR cmul co cmul
-        co cmin co cB cA cR cmul co cmul co cB cB cmul co cmin co cmin co cA cA
-        cmul co cB cB cmul co caddc co cA cB cR cmul co cmul co cB cA cR cmul
-        co cmul co caddc co cmin co wph cA cA cB cR cmul co cmin co cmul co cA
-        cA cmul co cA cB cR cmul co cmul co cmin co cB cA cR cmul co cB cmin co
-        cmul co cB cA cR cmul co cmul co cB cB cmul co cmin co cmin wph cA cA
-        cB cR cmul co ppma5expand.1 ppma5expand.1 wph cB cR ppma5expand.2
-        ppma5expand.3 mulcld subdid wph cB cA cR cmul co cB ppma5expand.2 wph
-        cA cR ppma5expand.1 ppma5expand.3 mulcld ppma5expand.2 subdid oveq12d
-        wph cA cA cmul co cA cB cR cmul co cmul co cB cA cR cmul co cmul co cB
-        cB cmul co wph cA cA ppma5expand.1 ppma5expand.1 mulcld wph cA cB cR
-        cmul co ppma5expand.1 wph cB cR ppma5expand.2 ppma5expand.3 mulcld
-        mulcld wph cB cA cR cmul co ppma5expand.2 wph cA cR ppma5expand.1
-        ppma5expand.3 mulcld mulcld wph cB cB ppma5expand.2 ppma5expand.2
-        mulcld subadd4d eqtrd eqtr4d $.
+    wph cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul
+      co cmin co cA cA cmul co cB cB cmul co caddc co cA cB cR cmul co cmul co
+      cB cA cR cmul co cmul co caddc co cmin co cA cA cB cR cmul co cmin co
+      cmul co cB cA cR cmul co cB cmin co cmul co cmin co wph cA c2 cexp co cB
+      c2 cexp co caddc co cA cA cmul co cB cB cmul co caddc co c2 cA cB cmul
+      co cmul co cR cmul co cA cB cR cmul co cmul co cB cA cR cmul co cmul co
+      caddc co cmin wph cA c2 cexp co cA cA cmul co cB c2 cexp co cB cB cmul
+      co caddc wph cA ppma5expand.1 sqvald wph cB ppma5expand.2 sqvald oveq12d
+      wph cA cB cR ppma5expand.1 ppma5expand.2 ppma5expand.3 ppma5cross
+      oveq12d wph cA cA cB cR cmul co cmin co cmul co cB cA cR cmul co cB cmin
+      co cmul cmin cA cA cmul co cA cB cR cmul co cmul co cmin co cB cA cR
+      cmul co cmul co cB cB cmul co cmin co cA cA cmul co cB cB cmul co caddc
+      co cA cB cR cmul co cmul co cB cA cR cmul co cmul co caddc co cmin co
+      wph cA cA cB cR cmul co ppma5expand.1 ppma5expand.1 wph cB cR
+      ppma5expand.2 ppma5expand.3 mulcld subdid wph cB cA cR cmul co cB
+      ppma5expand.2 wph cA cR ppma5expand.1 ppma5expand.3 mulcld ppma5expand.2
+      subdid wph cA cA cmul co cA cB cR cmul co cmul co cB cA cR cmul co cmul
+      co cB cB cmul co wph cA cA ppma5expand.1 ppma5expand.1 mulcld wph cA cB
+      cR cmul co ppma5expand.1 wph cB cR ppma5expand.2 ppma5expand.3 mulcld
+      mulcld wph cB cA cR cmul co ppma5expand.2 wph cA cR ppma5expand.1
+      ppma5expand.3 mulcld mulcld wph cB cB ppma5expand.2 ppma5expand.2 mulcld
+      subadd4d ppnested eqtr4d $.
   $}
 
   ${
@@ -67,15 +64,13 @@
       for the two coefficients. $)
     ppma5norm $p |- ( ph -> ( ( ( A ^ 2 ) + ( B ^ 2 ) ) - ( ( 2 x. ( A x. B ) )
       x. R ) ) = 1 ) $=
-      wph cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul
-        co cmin co cA cA cB cR cmul co cmin co cmul co cB cA cR cmul co cB cmin
-        co cmul co cmin co c1 wph cA cB cR ppma5norm.1 ppma5norm.2 ppma5norm.3
-        ppma5expand wph c1 cA cS cmul co cB cT cmul co cmin co cA cA cB cR cmul
-        co cmin co cmul co cB cA cR cmul co cB cmin co cmul co cmin co
-        ppma5norm.6 wph cA cS cmul co cA cA cB cR cmul co cmin co cmul co cB cT
-        cmul co cB cA cR cmul co cB cmin co cmul co cmin wph cS cA cB cR cmul
-        co cmin co cA cmul ppma5norm.4 oveq2d wph cT cA cR cmul co cB cmin co
-        cB cmul ppma5norm.5 oveq2d oveq12d eqtrd eqtr4d $.
+    wph cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul
+      co cmin co cA cA cB cR cmul co cmin co cmul co cB cA cR cmul co cB cmin
+      co cmul co cmin co c1 wph cA cB cR ppma5norm.1 ppma5norm.2 ppma5norm.3
+      ppma5expand wph c1 cA cS cmul co cB cT cmul co cmin co cA cA cB cR cmul
+      co cmin co cmul co cB cA cR cmul co cB cmin co cmul co cmin co
+      ppma5norm.6 wph cA cS cA cB cR cmul co cmin co cB cT cA cR cmul co cB
+      cmin co cmin ppma5norm.4 ppma5norm.5 pprightpair eqtrd eqtr4d $.
   $}
 
   ${
@@ -149,27 +144,23 @@
     ppma5eval $p |- ( ph -> W = ( ( ( ( ( sqrt ` Y ) + ( ( sqrt ` X ) x. ( sqrt
       ` ( ( Y - 1 ) / ( X - 1 ) ) ) ) ) x. ( sqrt ` U ) ) - ( ( sqrt ` ( ( Y -
       1 ) / ( X - 1 ) ) ) x. ( sqrt ` V ) ) ) ^ 2 ) ) $=
-      wph cW csqrt cfv c2 cexp co cW cY csqrt cfv cX csqrt cfv cY c1 cmin co cX
-        c1 cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul co cY
-        c1 cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt cfv cmul co cmin co
-        c2 cexp co wph cW cc wcel cW csqrt cfv c2 cexp co cW wceq wph cW
-        ppma5eval.11 recnd cW sqrtth syl wph cW csqrt cfv cY csqrt cfv cX csqrt
-        cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cU
-        csqrt cfv cmul co cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cV
-        csqrt cfv cmul co cmin co c2 cexp wph cW csqrt cfv cA cU csqrt cfv cmul
-        co cB cV csqrt cfv cmul co cmin co cY csqrt cfv cX csqrt cfv cY c1 cmin
-        co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul
-        co cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt cfv cmul co
-        cmin co ppma5eval.12 wph cA cU csqrt cfv cmul co cY csqrt cfv cX csqrt
-        cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cU
-        csqrt cfv cmul co cB cV csqrt cfv cmul co cY c1 cmin co cX c1 cmin co
-        cdiv co csqrt cfv cV csqrt cfv cmul co cmin wph cA cY csqrt cfv cX
-        csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc
-        co cU csqrt cfv cmul wph cA cB cX cY cZ ppma5eval.1 ppma5eval.2
-        ppma5eval.3 ppma5eval.4 ppma5eval.5 ppma5eval.6 ppma5eval.7 ppma5eval.8
-        ppma5eval.9 ppma5eval.10 ppma5alpha oveq1d wph cB cY c1 cmin co cX c1
-        cmin co cdiv co csqrt cfv cV csqrt cfv cmul wph cA cB cX cY cZ
-        ppma5eval.1 ppma5eval.2 ppma5eval.3 ppma5eval.4 ppma5eval.5 ppma5eval.6
-        ppma5eval.7 ppma5eval.8 ppma5eval.9 ppma5eval.10 ppma5beta oveq1d
-        oveq12d eqtrd oveq1d eqtr3d $.
+    wph cW csqrt cfv c2 cexp co cW cY csqrt cfv cX csqrt cfv cY c1 cmin co cX
+      c1 cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul co cY c1
+      cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt cfv cmul co cmin co c2
+      cexp co wph cW cc wcel cW csqrt cfv c2 cexp co cW wceq wph cW
+      ppma5eval.11 recnd cW sqrtth syl wph cW csqrt cfv cY csqrt cfv cX csqrt
+      cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cU
+      csqrt cfv cmul co cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt
+      cfv cmul co cmin co c2 cexp wph cW csqrt cfv cA cU csqrt cfv cmul co cB
+      cV csqrt cfv cmul co cmin cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1
+      cmin co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul co cY c1
+      cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt cfv cmul co
+      ppma5eval.12 wph cA cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin
+      co cdiv co csqrt cfv cmul co caddc co cU csqrt cfv cmul wph cA cB cX cY
+      cZ ppma5eval.1 ppma5eval.2 ppma5eval.3 ppma5eval.4 ppma5eval.5
+      ppma5eval.6 ppma5eval.7 ppma5eval.8 ppma5eval.9 ppma5eval.10 ppma5alpha
+      oveq1d wph cB cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cV csqrt cfv
+      cmul wph cA cB cX cY cZ ppma5eval.1 ppma5eval.2 ppma5eval.3 ppma5eval.4
+      ppma5eval.5 ppma5eval.6 ppma5eval.7 ppma5eval.8 ppma5eval.9 ppma5eval.10
+      ppma5beta oveq1d ppoveqtr oveq1d eqtr3d $.
   $}

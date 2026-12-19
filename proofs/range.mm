@@ -23,27 +23,24 @@ $( A positive pair of radial factors bounds the mixed factor away from zero. $)
 $( Multiply by F, bound twice F H by F F + H H, then cancel F F. $)
   ppgramprod $p |- ( ph -> ( F x. G ) <_ ( H ^ 2 ) ) $=
     wph cF cG cmul co cH cH cmul co cH c2 cexp co cle wph cF cG cmul co cH cH
-      cmul co cle wbr cF cF cmul co cF cG cmul co caddc co cF cF cmul co cH
-      cH cmul co caddc co cle wbr wph cF cF cmul co cF cG cmul co caddc co cF
-      cH cmul co cF cH cmul co caddc co cF cF cmul co cH cH cmul co caddc co
-      wph cF cF cmul co cF cG cmul co wph cF cF ppgramrng.1 ppgramrng.1
-      remulcld wph cF cG ppgramrng.1 ppgramrng.2 remulcld readdcld wph cF cH
-      cmul co cF cH cmul co wph cF cH ppgramrng.1 ppgramrng.3 remulcld wph cF
-      cH ppgramrng.1 ppgramrng.3 remulcld readdcld wph cF cF cmul co cH cH
-      cmul co wph cF cF ppgramrng.1 ppgramrng.1 remulcld wph cH cH
-      ppgramrng.3 ppgramrng.3 remulcld readdcld wph cF cF cG caddc co cmul co
-      cF cH cH caddc co cmul co cF cF cmul co cF cG cmul co caddc co cF cH
-      cmul co cF cH cmul co caddc co cle wph cF cG caddc co cH cH caddc co cF
-      wph cF cG ppgramrng.1 ppgramrng.2 readdcld wph cH cH ppgramrng.3
-      ppgramrng.3 readdcld ppgramrng.1 wph cc0 cF cc0 cr wcel wph 0re a1i
-      ppgramrng.1 ppgramrng.4 ltled ppgramrng.6 lemul2ad wph cF cF cG wph cF
-      ppgramrng.1 recnd wph cF ppgramrng.1 recnd wph cG ppgramrng.2 recnd
-      adddid wph cF cH cH wph cF ppgramrng.1 recnd wph cH ppgramrng.3 recnd
-      wph cH ppgramrng.3 recnd adddid 3brtr3d wph cF cH ppgramrng.1
-      ppgramrng.3 ppdiskpol letrd wph cF cG cmul co cH cH cmul co cF cF cmul
-      co wph cF cG ppgramrng.1 ppgramrng.2 remulcld wph cH cH ppgramrng.3
-      ppgramrng.3 remulcld wph cF cF ppgramrng.1 ppgramrng.1 remulcld leadd2d
-      mpbird wph cH wph cH ppgramrng.3 recnd sqvald breqtrrd $.
+      cmul co cle wbr cF cF cmul co cF cG cmul co caddc co cF cF cmul co cH cH
+      cmul co caddc co cle wbr wph cF cF cmul co cF cG cmul co caddc co cF cH
+      cmul co cF cH cmul co caddc co cF cF cmul co cH cH cmul co caddc co wph
+      cF cF cF cG ppgramrng.1 ppgramrng.1 ppgramrng.1 ppgramrng.2 ppdotcl wph
+      cF cH cF cH ppgramrng.1 ppgramrng.3 ppgramrng.1 ppgramrng.3 ppdotcl wph
+      cF cF cH cH ppgramrng.1 ppgramrng.1 ppgramrng.3 ppgramrng.3 ppdotcl wph
+      cF cF cG caddc co cmul co cF cH cH caddc co cmul co cF cF cmul co cF cG
+      cmul co caddc co cF cH cmul co cF cH cmul co caddc co cle wph cF cG
+      caddc co cH cH caddc co cF wph cF cG ppgramrng.1 ppgramrng.2 readdcld
+      wph cH cH ppgramrng.3 ppgramrng.3 readdcld ppgramrng.1 wph cc0 cF cc0 cr
+      wcel wph 0re a1i ppgramrng.1 ppgramrng.4 ltled ppgramrng.6 lemul2ad wph
+      cF cF cG wph cF ppgramrng.1 recnd wph cF ppgramrng.1 recnd wph cG
+      ppgramrng.2 recnd adddid wph cF cH cH wph cF ppgramrng.1 recnd wph cH
+      ppgramrng.3 recnd wph cH ppgramrng.3 recnd adddid 3brtr3d wph cF cH
+      ppgramrng.1 ppgramrng.3 ppdiskpol letrd wph cF cG cmul co cH cH cmul co
+      cF cF cmul co wph cF cG ppgramrng.1 ppgramrng.2 remulcld wph cH cH
+      ppgramrng.3 ppgramrng.3 remulcld wph cF cF ppgramrng.1 ppgramrng.1
+      remulcld leadd2d mpbird wph cH wph cH ppgramrng.3 recnd sqvald breqtrrd $.
 $( The squared quotient is at least one. $)
   ppgramge $p |- ( ph -> 1 <_ ( ( H ^ 2 ) / ( F x. G ) ) ) $=
     wph cF cG cmul co cF cG cmul co cdiv co c1 cH c2 cexp co cF cG cmul co
@@ -98,27 +95,22 @@ $( Twice the mixed factor dominates the sum of the radial factors. $)
     ) ) + ( ( 2nd ` A ) x. ( 2nd ` B ) ) ) ) + ( 9 - ( ( ( 1st ` A ) x. ( 1st
     ` B ) ) + ( ( 2nd ` A ) x. ( 2nd ` B ) ) ) ) ) ) $=
     wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv cmul co caddc
-      co cB c1st cfv cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co
-      caddc co cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul
-      co caddc co wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv
-      cmul co wph cA c1st cfv cA c1st cfv wph vu vv cA cP ppma3.rP ppma3.ra
-      ppdisk1red wph vu vv cA cP ppma3.rP ppma3.ra ppdisk1red remulcld wph cA
-      c2nd cfv cA c2nd cfv wph vu vv cA cP ppma3.rP ppma3.ra ppdisk2red wph
-      vu vv cA cP ppma3.rP ppma3.ra ppdisk2red remulcld readdcld wph cB c1st
-      cfv cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co wph cB c1st cfv
-      cB c1st cfv wph vu vv cB cP ppma3.rP ppma3.rb ppdisk1red wph vu vv cB
-      cP ppma3.rP ppma3.rb ppdisk1red remulcld wph cB c2nd cfv cB c2nd cfv
-      wph vu vv cB cP ppma3.rP ppma3.rb ppdisk2red wph vu vv cB cP ppma3.rP
-      ppma3.rb ppdisk2red remulcld readdcld wph cA c1st cfv cB c1st cfv cmul
-      co cA c2nd cfv cB c2nd cfv cmul co wph cA c1st cfv cB c1st cfv wph vu
-      vv cA cP ppma3.rP ppma3.ra ppdisk1red wph vu vv cB cP ppma3.rP ppma3.rb
-      ppdisk1red remulcld wph cA c2nd cfv cB c2nd cfv wph vu vv cA cP
-      ppma3.rP ppma3.ra ppdisk2red wph vu vv cB cP ppma3.rP ppma3.rb
-      ppdisk2red remulcld readdcld wph cA c1st cfv cA c2nd cfv cB c1st cfv cB
-      c2nd cfv wph vu vv cA cP ppma3.rP ppma3.ra ppdisk1red wph vu vv cA cP
-      ppma3.rP ppma3.ra ppdisk2red wph vu vv cB cP ppma3.rP ppma3.rb
-      ppdisk1red wph vu vv cB cP ppma3.rP ppma3.rb ppdisk2red ppdiskdot
-      ppdiskdual2 $.
+      co cB c1st cfv cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co caddc
+      co cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul co caddc
+      co wph cA c1st cfv cA c1st cfv cA c2nd cfv cA c2nd cfv wph vu vv cA cP
+      ppma3.rP ppma3.ra ppdisk1red wph vu vv cA cP ppma3.rP ppma3.ra
+      ppdisk1red wph vu vv cA cP ppma3.rP ppma3.ra ppdisk2red wph vu vv cA cP
+      ppma3.rP ppma3.ra ppdisk2red ppdotcl wph cB c1st cfv cB c1st cfv cB c2nd
+      cfv cB c2nd cfv wph vu vv cB cP ppma3.rP ppma3.rb ppdisk1red wph vu vv
+      cB cP ppma3.rP ppma3.rb ppdisk1red wph vu vv cB cP ppma3.rP ppma3.rb
+      ppdisk2red wph vu vv cB cP ppma3.rP ppma3.rb ppdisk2red ppdotcl wph cA
+      c1st cfv cB c1st cfv cA c2nd cfv cB c2nd cfv wph vu vv cA cP ppma3.rP
+      ppma3.ra ppdisk1red wph vu vv cB cP ppma3.rP ppma3.rb ppdisk1red wph vu
+      vv cA cP ppma3.rP ppma3.ra ppdisk2red wph vu vv cB cP ppma3.rP ppma3.rb
+      ppdisk2red ppdotcl wph cA c1st cfv cA c2nd cfv cB c1st cfv cB c2nd cfv
+      wph vu vv cA cP ppma3.rP ppma3.ra ppdisk1red wph vu vv cA cP ppma3.rP
+      ppma3.ra ppdisk2red wph vu vv cB cP ppma3.rP ppma3.rb ppdisk1red wph vu
+      vv cB cP ppma3.rP ppma3.rb ppdisk2red ppdiskdot ppdiskdual2 $.
   ppdiskmixpos $p |- ( ph -> 0 < ( 9 - ( ( ( 1st ` A ) x. ( 1st ` B ) ) + ( (
     2nd ` A ) x. ( 2nd ` B ) ) ) ) ) $=
     wph c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv cmul co

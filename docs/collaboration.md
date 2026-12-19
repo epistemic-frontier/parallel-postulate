@@ -37,7 +37,7 @@ To review a changed statement or add a new proof, run the checks with `--record`
 
 ## Reading the evidence
 
-Of 363 added proof labels, 320 are reachable from `ppindep` including that label. The remainder include independent concrete checks, generic transfer lemmas, the lower-dimension proof and alternative formulations. Two of the six named handoffs, `ppdiskxy` and `pprayex`, are separately checked helpers. The main argument uses their individual coordinate bounds and implication forms. A receipt establishes which tokens were returned and verified. It does not imply that the returned label is a necessary step of the final theorem.
+Of 381 added proof labels, 338 are reachable from `ppindep` including that label. The remainder include independent concrete checks, generic transfer lemmas, the lower-dimension proof and alternative formulations. Two of the six named handoffs, `ppdiskxy` and `pprayex`, are separately checked helpers. The main argument uses their individual coordinate bounds and implication forms. A receipt establishes which tokens were returned and verified. It does not imply that the returned label is a necessary step of the final theorem.
 
 The original complete proof used seven labels from user mathboxes. [compat.mm](../proofs/compat.mm) records the original labels and credits. Five argument sequences are reproduced locally, one positivity fact is derived from ordered multiplication, and one bound-variable change uses stronger disjointness conditions available at both call sites. The second C check excludes **every** upstream mathbox.
 

@@ -103,6 +103,16 @@ $( Both coordinate bounds hold throughout the open disk. $)
       cexp co caddc co c4 c4 caddc co c8 c2 c2 cexp co c4 c2 c2 cexp co c4
       caddc sq2 sq2 oveq12i 4p4e8 eqtri 8lt9 eqbrtri 3pm3.2i $.
 
+${
+  ppleftpair.1 $e |- ( ph -> A = D ) $.
+  ppleftpair.2 $e |- ( ph -> P = R ) $.
+  $( Transport the first argument in each of two inner operations. $)
+  ppleftpair $p |- ( ph -> ( ( A C B ) S ( P C Q ) ) = ( ( D C B ) S ( R C Q )
+    ) ) $=
+    wph cA cB cC co cD cB cC co cP cQ cC co cR cQ cC co cS wph cA cD cB cC
+      ppleftpair.1 oveq1d wph cP cR cQ cC ppleftpair.2 oveq1d oveq12d $.
+$}
+
 $( The carrier is a set of ordered pairs. No new definition or axiom. $)
 
 ${
@@ -138,22 +148,20 @@ $( Membership of an ordered pair is exactly the coordinate test. $)
     cA cB cop cP wcel cA cB cop vx cv cr wcel vy cv cr wcel vx cv c2 cexp co
       vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab wcel cA cr wcel cB
       cr wcel cA c2 cexp co cB c2 cexp co caddc co c9 clt wbr w3a cP vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cA cB cop ppdiskp.1 eleq2i vx cv cr wcel vy cv cr
-      wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a cA cr
-      wcel cB cr wcel cA c2 cexp co cB c2 cexp co caddc co c9 clt wbr w3a vx
-      vy cA cB ppdiskel.a ppdiskel.b vx cv cA wceq vy cv cB wceq wa vx cv cr
-      wcel cA cr wcel vy cv cr wcel cB cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr cA c2 cexp co cB c2 cexp co caddc co c9 clt wbr
-      vx cv cA wceq vy cv cB wceq wa vx cv cA cr vx cv cA wceq vy cv cB wceq
-      simpl eleq1d vx cv cA wceq vy cv cB wceq wa vy cv cB cr vx cv cA wceq
-      vy cv cB wceq simpr eleq1d vx cv cA wceq vy cv cB wceq wa vx cv c2 cexp
-      co vy cv c2 cexp co caddc co cA c2 cexp co cB c2 cexp co caddc co c9
-      clt vx cv cA wceq vy cv cB wceq wa vx cv c2 cexp co cA c2 cexp co vy cv
-      c2 cexp co cB c2 cexp co caddc vx cv cA wceq vy cv cB wceq wa vx cv cA
-      c2 cexp vx cv cA wceq vy cv cB wceq simpl oveq1d vx cv cA wceq vy cv cB
-      wceq wa vy cv cB c2 cexp vx cv cA wceq vy cv cB wceq simpr oveq1d
-      oveq12d breq1d 3anbi123d opelopaba bitri $.
+      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr
+      w3a vx vy copab cA cB cop ppdiskp.1 eleq2i vx cv cr wcel vy cv cr wcel
+      vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a cA cr wcel cB
+      cr wcel cA c2 cexp co cB c2 cexp co caddc co c9 clt wbr w3a vx vy cA cB
+      ppdiskel.a ppdiskel.b vx cv cA wceq vy cv cB wceq wa vx cv cr wcel cA cr
+      wcel vy cv cr wcel cB cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co
+      c9 clt wbr cA c2 cexp co cB c2 cexp co caddc co c9 clt wbr vx cv cA wceq
+      vy cv cB wceq wa vx cv cA cr vx cv cA wceq vy cv cB wceq simpl eleq1d vx
+      cv cA wceq vy cv cB wceq wa vy cv cB cr vx cv cA wceq vy cv cB wceq
+      simpr eleq1d vx cv cA wceq vy cv cB wceq wa vx cv c2 cexp co vy cv c2
+      cexp co caddc co cA c2 cexp co cB c2 cexp co caddc co c9 clt vx cv cA
+      wceq vy cv cB wceq wa vx cv c2 cexp cA vy cv c2 cB caddc vx cv cA wceq
+      vy cv cB wceq simpl vx cv cA wceq vy cv cB wceq simpr ppleftpair breq1d
+      3anbi123d opelopaba bitri $.
 $}
 
   ppdiskpx $p |- <. -u 2 , -u 2 >. e. P $=

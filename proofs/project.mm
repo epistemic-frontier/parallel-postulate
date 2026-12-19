@@ -23,32 +23,27 @@
     ppjcoord $p |- ( ph -> ( ( ( C x. Y ) - ( E x. X ) ) x. ( ( C x. Y ) - ( E
       x. X ) ) ) = ( ( ( ( C x. C ) x. ( Y x. Y ) ) + ( ( E x. E ) x. ( X x. X
       ) ) ) - ( ( 2 x. ( C x. E ) ) x. ( X x. Y ) ) ) ) $=
-      wph cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin
+    wph cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin
       co cmul co cC cY cmul co cC cY cmul co cmul co cE cX cmul co cE cX cmul
       co cmul co caddc co c2 cC cY cmul co cE cX cmul co cmul co cmul co cmin
-      co cC cC cmul co cY cY cmul co cmul co cE cE cmul co cX cX cmul co cmul
-      co caddc co c2 cC cE cmul co cmul co cX cY cmul co cmul co cmin co wph
-      cC cY cmul co cE cX cmul co wph cC cY ppjcoord.1 ppjcoord.4 mulcld wph
-      cE cX ppjcoord.2 ppjcoord.3 mulcld ppjbin wph cC cY cmul co cC cY cmul
-      co cmul co cE cX cmul co cE cX cmul co cmul co caddc co cC cC cmul co cY
-      cY cmul co cmul co cE cE cmul co cX cX cmul co cmul co caddc co c2 cC cY
-      cmul co cE cX cmul co cmul co cmul co c2 cC cE cmul co cmul co cX cY
-      cmul co cmul co cmin wph cC cY cmul co cC cY cmul co cmul co cC cC cmul
-      co cY cY cmul co cmul co cE cX cmul co cE cX cmul co cmul co cE cE cmul
-      co cX cX cmul co cmul co caddc wph cC cY cC cY ppjcoord.1 ppjcoord.4
-      ppjcoord.1 ppjcoord.4 mul4d wph cE cX cE cX ppjcoord.2 ppjcoord.3
-      ppjcoord.2 ppjcoord.3 mul4d oveq12d wph c2 cC cY cmul co cE cX cmul co
-      cmul co cmul co c2 cC cE cmul co cX cY cmul co cmul co cmul co c2 cC cE
+      cC cC cmul co cY cY cmul co cmul co cE cE cmul co cX cX cmul co cmul co
+      caddc co c2 cC cE cmul co cmul co cX cY cmul co cmul co wph cC cY cmul
+      co cE cX cmul co wph cC cY ppjcoord.1 ppjcoord.4 mulcld wph cE cX
+      ppjcoord.2 ppjcoord.3 mulcld ppjbin wph cC cY cmul co cC cY cmul co cmul
+      co cC cC cmul co cY cY cmul co cmul co cE cX cmul co cE cX cmul co cmul
+      co cE cE cmul co cX cX cmul co cmul co caddc wph cC cY cC cY ppjcoord.1
+      ppjcoord.4 ppjcoord.1 ppjcoord.4 mul4d wph cE cX cE cX ppjcoord.2
+      ppjcoord.3 ppjcoord.2 ppjcoord.3 mul4d oveq12d wph c2 cC cY cmul co cE
+      cX cmul co cmul co cmul cC cE cmul co cX cY cmul co cmul co c2 cC cE
       cmul co cmul co cX cY cmul co cmul co wph cC cY cmul co cE cX cmul co
-      cmul co cC cE cmul co cX cY cmul co cmul co c2 cmul wph cC cY cmul co cE
-      cX cmul co cmul co cC cE cmul co cY cX cmul co cmul co cC cE cmul co cX
-      cY cmul co cmul co wph cC cY cE cX ppjcoord.1 ppjcoord.4 ppjcoord.2
-      ppjcoord.3 mul4d wph cY cX cmul co cX cY cmul co cC cE cmul co cmul wph
-      cY cX ppjcoord.4 ppjcoord.3 mulcomd oveq2d eqtrd oveq2d wph c2 cC cE
-      cmul co cmul co cX cY cmul co cmul co c2 cC cE cmul co cX cY cmul co
-      cmul co cmul co wph c2 cC cE cmul co cX cY cmul co wph 2cnd wph cC cE
-      ppjcoord.1 ppjcoord.2 mulcld wph cX cY ppjcoord.3 ppjcoord.4 mulcld
-      mulassd eqcomd eqtrd oveq12d eqtrd $.
+      cmul co cC cE cmul co cY cX cmul co cmul co cC cE cmul co cX cY cmul co
+      cmul co wph cC cY cE cX ppjcoord.1 ppjcoord.4 ppjcoord.2 ppjcoord.3
+      mul4d wph cY cX cmul co cX cY cmul co cC cE cmul co cmul wph cY cX
+      ppjcoord.4 ppjcoord.3 mulcomd oveq2d eqtrd wph c2 cC cE cmul co cmul co
+      cX cY cmul co cmul co c2 cC cE cmul co cX cY cmul co cmul co cmul co wph
+      c2 cC cE cmul co cX cY cmul co wph 2cnd wph cC cE ppjcoord.1 ppjcoord.2
+      mulcld wph cX cY ppjcoord.3 ppjcoord.4 mulcld mulassd eqcomd ppovright
+      ppoveqtr $.
   $}
 
   ${
@@ -97,37 +92,32 @@
     ppjadd $p |- ( ph -> ( ( ( ( A x. P ) + ( B x. Q ) ) - ( C x. R ) ) + ( (
       ( A x. S ) + ( B x. T ) ) - ( C x. U ) ) ) = ( ( ( A x. ( P + S ) ) + (
       B x. ( Q + T ) ) ) - ( C x. ( R + U ) ) ) ) $=
-      wph cA cP cmul co cB cQ cmul co caddc co cC cR cmul co cmin co cA cS
-      cmul co cB cT cmul co caddc co cC cU cmul co cmin co caddc co cA cP cmul
-      co cB cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc co caddc co
-      cC cR cmul co cC cU cmul co caddc co cmin co cA cP cS caddc co cmul co
-      cB cQ cT caddc co cmul co caddc co cC cR cU caddc co cmul co cmin co wph
-      cA cP cmul co cB cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc
-      co caddc co cC cR cmul co cC cU cmul co caddc co cmin co cA cP cmul co
-      cB cQ cmul co caddc co cC cR cmul co cmin co cA cS cmul co cB cT cmul co
-      caddc co cC cU cmul co cmin co caddc co wph cA cP cmul co cB cQ cmul co
-      caddc co cA cS cmul co cB cT cmul co caddc co cC cR cmul co cC cU cmul
-      co wph cA cP cmul co cB cQ cmul co wph cA cP ppjadd.1 ppjadd.4 mulcld
-      wph cB cQ ppjadd.2 ppjadd.5 mulcld addcld wph cA cS cmul co cB cT cmul
-      co wph cA cS ppjadd.1 ppjadd.7 mulcld wph cB cT ppjadd.2 ppjadd.8 mulcld
-      addcld wph cC cR ppjadd.3 ppjadd.6 mulcld wph cC cU ppjadd.3 ppjadd.9
-      mulcld addsub4d eqcomd wph cA cP cmul co cB cQ cmul co caddc co cA cS
-      cmul co cB cT cmul co caddc co caddc co cA cP cS caddc co cmul co cB cQ
-      cT caddc co cmul co caddc co cC cR cmul co cC cU cmul co caddc co cC cR
-      cU caddc co cmul co cmin wph cA cP cmul co cB cQ cmul co caddc co cA cS
-      cmul co cB cT cmul co caddc co caddc co cA cP cmul co cA cS cmul co
-      caddc co cB cQ cmul co cB cT cmul co caddc co caddc co cA cP cS caddc co
-      cmul co cB cQ cT caddc co cmul co caddc co wph cA cP cmul co cB cQ cmul
-      co cA cS cmul co cB cT cmul co wph cA cP ppjadd.1 ppjadd.4 mulcld wph cB
-      cQ ppjadd.2 ppjadd.5 mulcld wph cA cS ppjadd.1 ppjadd.7 mulcld wph cB cT
-      ppjadd.2 ppjadd.8 mulcld add4d wph cA cP cmul co cA cS cmul co caddc co
-      cA cP cS caddc co cmul co cB cQ cmul co cB cT cmul co caddc co cB cQ cT
-      caddc co cmul co caddc wph cA cP cS caddc co cmul co cA cP cmul co cA cS
-      cmul co caddc co wph cA cP cS ppjadd.1 ppjadd.4 ppjadd.7 adddid eqcomd
-      wph cB cQ cT caddc co cmul co cB cQ cmul co cB cT cmul co caddc co wph
-      cB cQ cT ppjadd.2 ppjadd.5 ppjadd.8 adddid eqcomd oveq12d eqtrd wph cC
-      cR cU caddc co cmul co cC cR cmul co cC cU cmul co caddc co wph cC cR cU
-      ppjadd.3 ppjadd.6 ppjadd.9 adddid eqcomd oveq12d eqtrd $.
+    wph cA cP cmul co cB cQ cmul co caddc co cC cR cmul co cmin co cA cS cmul
+      co cB cT cmul co caddc co cC cU cmul co cmin co caddc co cA cP cmul co
+      cB cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc co caddc co cC
+      cR cmul co cC cU cmul co caddc co cmin cA cP cS caddc co cmul co cB cQ
+      cT caddc co cmul co caddc co cC cR cU caddc co cmul co wph cA cP cmul co
+      cB cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc co caddc co cC
+      cR cmul co cC cU cmul co caddc co cmin co cA cP cmul co cB cQ cmul co
+      caddc co cC cR cmul co cmin co cA cS cmul co cB cT cmul co caddc co cC
+      cU cmul co cmin co caddc co wph cA cP cmul co cB cQ cmul co caddc co cA
+      cS cmul co cB cT cmul co caddc co cC cR cmul co cC cU cmul co wph cA cP
+      cmul co cB cQ cmul co wph cA cP ppjadd.1 ppjadd.4 mulcld wph cB cQ
+      ppjadd.2 ppjadd.5 mulcld addcld wph cA cS cmul co cB cT cmul co wph cA
+      cS ppjadd.1 ppjadd.7 mulcld wph cB cT ppjadd.2 ppjadd.8 mulcld addcld
+      wph cC cR ppjadd.3 ppjadd.6 mulcld wph cC cU ppjadd.3 ppjadd.9 mulcld
+      addsub4d eqcomd wph cA cP cmul co cB cQ cmul co caddc co cA cS cmul co
+      cB cT cmul co caddc co caddc co cA cP cmul co cA cS cmul co caddc co cB
+      cQ cmul co cB cT cmul co caddc co caddc cA cP cS caddc co cmul co cB cQ
+      cT caddc co cmul co wph cA cP cmul co cB cQ cmul co cA cS cmul co cB cT
+      cmul co wph cA cP ppjadd.1 ppjadd.4 mulcld wph cB cQ ppjadd.2 ppjadd.5
+      mulcld wph cA cS ppjadd.1 ppjadd.7 mulcld wph cB cT ppjadd.2 ppjadd.8
+      mulcld add4d wph cA cP cS caddc co cmul co cA cP cmul co cA cS cmul co
+      caddc co wph cA cP cS ppjadd.1 ppjadd.4 ppjadd.7 adddid eqcomd wph cB cQ
+      cT caddc co cmul co cB cQ cmul co cB cT cmul co caddc co wph cB cQ cT
+      ppjadd.2 ppjadd.5 ppjadd.8 adddid eqcomd ppoveqtr wph cC cR cU caddc co
+      cmul co cC cR cmul co cC cU cmul co caddc co wph cC cR cU ppjadd.3
+      ppjadd.6 ppjadd.9 adddid eqcomd ppoveqtr $.
   $}
 
   ${
@@ -145,34 +135,39 @@
     ppjsub $p |- ( ph -> ( ( ( ( A x. P ) + ( B x. Q ) ) - ( C x. R ) ) - ( (
       ( A x. S ) + ( B x. T ) ) - ( C x. U ) ) ) = ( ( ( A x. ( P - S ) ) + (
       B x. ( Q - T ) ) ) - ( C x. ( R - U ) ) ) ) $=
-      wph cA cP cmul co cB cQ cmul co caddc co cC cR cmul co cmin co cA cS
-      cmul co cB cT cmul co caddc co cC cU cmul co cmin co cmin co cA cP cmul
-      co cB cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc co cmin co
-      cC cR cmul co cC cU cmul co cmin co cmin co cA cP cS cmin co cmul co cB
-      cQ cT cmin co cmul co caddc co cC cR cU cmin co cmul co cmin co wph cA
-      cP cmul co cB cQ cmul co caddc co cC cR cmul co cA cS cmul co cB cT cmul
-      co caddc co cC cU cmul co wph cA cP cmul co cB cQ cmul co wph cA cP
-      ppjsub.1 ppjsub.4 mulcld wph cB cQ ppjsub.2 ppjsub.5 mulcld addcld wph
-      cC cR ppjsub.3 ppjsub.6 mulcld wph cA cS cmul co cB cT cmul co wph cA cS
+    wph cA cP cmul co cB cQ cmul co caddc co cC cR cmul co cmin co cA cS cmul
+      co cB cT cmul co caddc co cC cU cmul co cmin co cmin co cA cP cmul co cB
+      cQ cmul co caddc co cA cS cmul co cB cT cmul co caddc co cmin co cC cR
+      cmul co cC cU cmul co cmin co cmin cA cP cS cmin co cmul co cB cQ cT
+      cmin co cmul co caddc co cC cR cU cmin co cmul co wph cA cP cmul co cB
+      cQ cmul co caddc co cC cR cmul co cA cS cmul co cB cT cmul co caddc co
+      cC cU cmul co wph cA cP cmul co cB cQ cmul co wph cA cP ppjsub.1
+      ppjsub.4 mulcld wph cB cQ ppjsub.2 ppjsub.5 mulcld addcld wph cC cR
+      ppjsub.3 ppjsub.6 mulcld wph cA cS cmul co cB cT cmul co wph cA cS
       ppjsub.1 ppjsub.7 mulcld wph cB cT ppjsub.2 ppjsub.8 mulcld addcld wph
       cC cU ppjsub.3 ppjsub.9 mulcld sub4d wph cA cP cmul co cB cQ cmul co
-      caddc co cA cS cmul co cB cT cmul co caddc co cmin co cA cP cS cmin co
-      cmul co cB cQ cT cmin co cmul co caddc co cC cR cmul co cC cU cmul co
-      cmin co cC cR cU cmin co cmul co cmin wph cA cP cmul co cB cQ cmul co
       caddc co cA cS cmul co cB cT cmul co caddc co cmin co cA cP cmul co cA
-      cS cmul co cmin co cB cQ cmul co cB cT cmul co cmin co caddc co cA cP cS
-      cmin co cmul co cB cQ cT cmin co cmul co caddc co wph cA cP cmul co cB
-      cQ cmul co cA cS cmul co cB cT cmul co wph cA cP ppjsub.1 ppjsub.4
-      mulcld wph cB cQ ppjsub.2 ppjsub.5 mulcld wph cA cS ppjsub.1 ppjsub.7
-      mulcld wph cB cT ppjsub.2 ppjsub.8 mulcld addsub4d wph cA cP cmul co cA
-      cS cmul co cmin co cA cP cS cmin co cmul co cB cQ cmul co cB cT cmul co
-      cmin co cB cQ cT cmin co cmul co caddc wph cA cP cS cmin co cmul co cA
-      cP cmul co cA cS cmul co cmin co wph cA cP cS ppjsub.1 ppjsub.4 ppjsub.7
+      cS cmul co cmin co cB cQ cmul co cB cT cmul co cmin co caddc cA cP cS
+      cmin co cmul co cB cQ cT cmin co cmul co wph cA cP cmul co cB cQ cmul co
+      cA cS cmul co cB cT cmul co wph cA cP ppjsub.1 ppjsub.4 mulcld wph cB cQ
+      ppjsub.2 ppjsub.5 mulcld wph cA cS ppjsub.1 ppjsub.7 mulcld wph cB cT
+      ppjsub.2 ppjsub.8 mulcld addsub4d wph cA cP cS cmin co cmul co cA cP
+      cmul co cA cS cmul co cmin co wph cA cP cS ppjsub.1 ppjsub.4 ppjsub.7
       subdid eqcomd wph cB cQ cT cmin co cmul co cB cQ cmul co cB cT cmul co
-      cmin co wph cB cQ cT ppjsub.2 ppjsub.5 ppjsub.8 subdid eqcomd oveq12d
-      eqtrd wph cC cR cU cmin co cmul co cC cR cmul co cC cU cmul co cmin co
-      wph cC cR cU ppjsub.3 ppjsub.6 ppjsub.9 subdid eqcomd oveq12d eqtrd $.
+      cmin co wph cB cQ cT ppjsub.2 ppjsub.5 ppjsub.8 subdid eqcomd ppoveqtr
+      wph cC cR cU cmin co cmul co cC cR cmul co cC cU cmul co cmin co wph cC
+      cR cU ppjsub.3 ppjsub.6 ppjsub.9 subdid eqcomd ppoveqtr $.
   $}
+
+${
+  ppnested.1 $e |- ( ph -> A = Q ) $.
+  ppnested.2 $e |- ( ph -> ( B D C ) = R ) $.
+  ppnested.3 $e |- ( ph -> ( Q P R ) = S ) $.
+  $( Apply two substitutions, then evaluate the result. $)
+  ppnested $p |- ( ph -> ( A P ( B D C ) ) = S ) $=
+    wph cA cB cC cD co cP co cQ cR cP co cS wph cA cQ cB cC cD co cR cP
+      ppnested.1 ppnested.2 oveq12d ppnested.3 eqtrd $.
+$}
 
   ${
     ppjform.1 $e |- ( ph -> C e. CC ) $.
@@ -189,62 +184,47 @@
       9 - ( ( Y x. Y ) + ( V x. V ) ) ) ) + ( ( E x. E ) x. ( 9 - ( ( X x. X )
       + ( U x. U ) ) ) ) ) - ( ( 2 x. ( C x. E ) ) x. ( 9 - ( ( X x. Y ) + ( U
       x. V ) ) ) ) ) ) $=
-      wph c9 cC cE cmin co cC cE cmin co cmul co cmul co cC cY cmul co cE cX
+    wph c9 cC cE cmin co cC cE cmin co cmul co cmul co cC cY cmul co cE cX
       cmul co cmin co cC cY cmul co cE cX cmul co cmin co cmul co cC cV cmul
       co cE cU cmul co cmin co cC cV cmul co cE cU cmul co cmin co cmul co
-      caddc co cmin co cC cC cmul co c9 cmul co cE cE cmul co c9 cmul co caddc
-      co c2 cC cE cmul co cmul co c9 cmul co cmin co cC cC cmul co cY cY cmul
-      co cV cV cmul co caddc co cmul co cE cE cmul co cX cX cmul co cU cU cmul
-      co caddc co cmul co caddc co c2 cC cE cmul co cmul co cX cY cmul co cU
-      cV cmul co caddc co cmul co cmin co cmin co cC cC cmul co c9 cY cY cmul
-      co cV cV cmul co caddc co cmin co cmul co cE cE cmul co c9 cX cX cmul co
-      cU cU cmul co caddc co cmin co cmul co caddc co c2 cC cE cmul co cmul co
-      c9 cX cY cmul co cU cV cmul co caddc co cmin co cmul co cmin co wph c9
-      cC cE cmin co cC cE cmin co cmul co cmul co cC cC cmul co c9 cmul co cE
-      cE cmul co c9 cmul co caddc co c2 cC cE cmul co cmul co c9 cmul co cmin
-      co cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin
-      co cmul co cC cV cmul co cE cU cmul co cmin co cC cV cmul co cE cU cmul
-      co cmin co cmul co caddc co cC cC cmul co cY cY cmul co cV cV cmul co
-      caddc co cmul co cE cE cmul co cX cX cmul co cU cU cmul co caddc co cmul
-      co caddc co c2 cC cE cmul co cmul co cX cY cmul co cU cV cmul co caddc
-      co cmul co cmin co cmin wph cC cE ppjform.1 ppjform.2 ppjhom wph cC cY
-      cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin co cmul
-      co cC cV cmul co cE cU cmul co cmin co cC cV cmul co cE cU cmul co cmin
-      co cmul co caddc co cC cC cmul co cY cY cmul co cmul co cE cE cmul co cX
-      cX cmul co cmul co caddc co c2 cC cE cmul co cmul co cX cY cmul co cmul
-      co cmin co cC cC cmul co cV cV cmul co cmul co cE cE cmul co cU cU cmul
-      co cmul co caddc co c2 cC cE cmul co cmul co cU cV cmul co cmul co cmin
-      co caddc co cC cC cmul co cY cY cmul co cV cV cmul co caddc co cmul co
-      cE cE cmul co cX cX cmul co cU cU cmul co caddc co cmul co caddc co c2
-      cC cE cmul co cmul co cX cY cmul co cU cV cmul co caddc co cmul co cmin
-      co wph cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co
-      cmin co cmul co cC cC cmul co cY cY cmul co cmul co cE cE cmul co cX cX
-      cmul co cmul co caddc co c2 cC cE cmul co cmul co cX cY cmul co cmul co
-      cmin co cC cV cmul co cE cU cmul co cmin co cC cV cmul co cE cU cmul co
-      cmin co cmul co cC cC cmul co cV cV cmul co cmul co cE cE cmul co cU cU
-      cmul co cmul co caddc co c2 cC cE cmul co cmul co cU cV cmul co cmul co
-      cmin co caddc wph cC cE cX cY ppjform.1 ppjform.2 ppjform.3 ppjform.5
-      ppjcoord wph cC cE cU cV ppjform.1 ppjform.2 ppjform.4 ppjform.6
-      ppjcoord oveq12d wph cC cC cmul co cE cE cmul co c2 cC cE cmul co cmul
+      caddc cmin cC cC cmul co c9 cmul co cE cE cmul co c9 cmul co caddc co c2
+      cC cE cmul co cmul co c9 cmul co cmin co cC cC cmul co cY cY cmul co cV
+      cV cmul co caddc co cmul co cE cE cmul co cX cX cmul co cU cU cmul co
+      caddc co cmul co caddc co c2 cC cE cmul co cmul co cX cY cmul co cU cV
+      cmul co caddc co cmul co cmin co cC cC cmul co c9 cY cY cmul co cV cV
+      cmul co caddc co cmin co cmul co cE cE cmul co c9 cX cX cmul co cU cU
+      cmul co caddc co cmin co cmul co caddc co c2 cC cE cmul co cmul co c9 cX
+      cY cmul co cU cV cmul co caddc co cmin co cmul co cmin co wph cC cE
+      ppjform.1 ppjform.2 ppjhom wph cC cY cmul co cE cX cmul co cmin co cC cY
+      cmul co cE cX cmul co cmin co cmul co cC cV cmul co cE cU cmul co cmin
+      co cC cV cmul co cE cU cmul co cmin co cmul caddc cC cC cmul co cY cY
+      cmul co cmul co cE cE cmul co cX cX cmul co cmul co caddc co c2 cC cE
+      cmul co cmul co cX cY cmul co cmul co cmin co cC cC cmul co cV cV cmul
+      co cmul co cE cE cmul co cU cU cmul co cmul co caddc co c2 cC cE cmul co
+      cmul co cU cV cmul co cmul co cmin co cC cC cmul co cY cY cmul co cV cV
+      cmul co caddc co cmul co cE cE cmul co cX cX cmul co cU cU cmul co caddc
+      co cmul co caddc co c2 cC cE cmul co cmul co cX cY cmul co cU cV cmul co
+      caddc co cmul co cmin co wph cC cE cX cY ppjform.1 ppjform.2 ppjform.3
+      ppjform.5 ppjcoord wph cC cE cU cV ppjform.1 ppjform.2 ppjform.4
+      ppjform.6 ppjcoord wph cC cC cmul co cE cE cmul co c2 cC cE cmul co cmul
       co cY cY cmul co cX cX cmul co cX cY cmul co cV cV cmul co cU cU cmul co
       cU cV cmul co wph cC cC ppjform.1 ppjform.1 mulcld wph cE cE ppjform.2
       ppjform.2 mulcld wph c2 cC cE cmul co wph 2cnd wph cC cE ppjform.1
       ppjform.2 mulcld mulcld wph cY cY ppjform.5 ppjform.5 mulcld wph cX cX
       ppjform.3 ppjform.3 mulcld wph cX cY ppjform.3 ppjform.5 mulcld wph cV
       cV ppjform.6 ppjform.6 mulcld wph cU cU ppjform.4 ppjform.4 mulcld wph
-      cU cV ppjform.4 ppjform.6 mulcld ppjadd eqtrd oveq12d wph cC cC cmul co
-      cE cE cmul co c2 cC cE cmul co cmul co c9 c9 c9 cY cY cmul co cV cV cmul
-      co caddc co cX cX cmul co cU cU cmul co caddc co cX cY cmul co cU cV
-      cmul co caddc co wph cC cC ppjform.1 ppjform.1 mulcld wph cE cE
-      ppjform.2 ppjform.2 mulcld wph c2 cC cE cmul co wph 2cnd wph cC cE
-      ppjform.1 ppjform.2 mulcld mulcld wph c9 c9 cr wcel wph 9re a1i recnd
-      wph c9 c9 cr wcel wph 9re a1i recnd wph c9 c9 cr wcel wph 9re a1i recnd
-      wph cY cY cmul co cV cV cmul co wph cY cY ppjform.5 ppjform.5 mulcld wph
-      cV cV ppjform.6 ppjform.6 mulcld addcld wph cX cX cmul co cU cU cmul co
-      wph cX cX ppjform.3 ppjform.3 mulcld wph cU cU ppjform.4 ppjform.4
-      mulcld addcld wph cX cY cmul co cU cV cmul co wph cX cY ppjform.3
-      ppjform.5 mulcld wph cU cV ppjform.4 ppjform.6 mulcld addcld ppjsub
-      eqtrd $.
+      cU cV ppjform.4 ppjform.6 mulcld ppjadd ppnested wph cC cC cmul co cE cE
+      cmul co c2 cC cE cmul co cmul co c9 c9 c9 cY cY cmul co cV cV cmul co
+      caddc co cX cX cmul co cU cU cmul co caddc co cX cY cmul co cU cV cmul
+      co caddc co wph cC cC ppjform.1 ppjform.1 mulcld wph cE cE ppjform.2
+      ppjform.2 mulcld wph c2 cC cE cmul co wph 2cnd wph cC cE ppjform.1
+      ppjform.2 mulcld mulcld wph c9 c9 cr wcel wph 9re a1i recnd wph c9 c9 cr
+      wcel wph 9re a1i recnd wph c9 c9 cr wcel wph 9re a1i recnd wph cY cY
+      cmul co cV cV cmul co wph cY cY ppjform.5 ppjform.5 mulcld wph cV cV
+      ppjform.6 ppjform.6 mulcld addcld wph cX cX cmul co cU cU cmul co wph cX
+      cX ppjform.3 ppjform.3 mulcld wph cU cU ppjform.4 ppjform.4 mulcld
+      addcld wph cX cY cmul co cU cV cmul co wph cX cY ppjform.3 ppjform.5
+      mulcld wph cU cV ppjform.4 ppjform.6 mulcld addcld ppjsub ppnested $.
   $}
 
   ${
@@ -261,7 +241,7 @@
     ppjfac $p |- ( ph -> ( ( ( ( C x. C ) x. ( K ^ 2 ) ) + ( ( E x. E ) x. ( H
       ^ 2 ) ) ) - ( ( 2 x. ( C x. E ) ) x. ( ( H x. R ) x. K ) ) ) = ( ( ( A ^
       2 ) + ( B ^ 2 ) ) - ( ( 2 x. ( A x. B ) ) x. R ) ) ) $=
-      wph cC cC cmul co cK c2 cexp co cmul co cE cE cmul co cH c2 cexp co cmul
+    wph cC cC cmul co cK c2 cexp co cmul co cE cE cmul co cH c2 cexp co cmul
       co caddc co cA c2 cexp co cB c2 cexp co caddc co c2 cC cE cmul co cmul
       co cH cR cmul co cK cmul co cmul co c2 cA cB cmul co cmul co cR cmul co
       cmin wph cC cC cmul co cK c2 cexp co cmul co cA c2 cexp co cE cE cmul co
@@ -281,16 +261,14 @@
       wph cE cH cmul co cB c2 cexp ppjfac.9 oveq1d eqtrd oveq12d wph c2 cC cE
       cmul co cmul co cH cR cmul co cK cmul co cmul co c2 cC cE cmul co cK cH
       cmul co cmul co cmul co cR cmul co c2 cA cB cmul co cmul co cR cmul co
-      wph c2 cC cE cmul co cmul co cH cR cmul co cK cmul co cmul co c2 cC cE
-      cmul co cmul co cK cH cmul co cR cmul co cmul co c2 cC cE cmul co cK cH
-      cmul co cmul co cmul co cR cmul co wph cH cR cmul co cK cmul co cK cH
-      cmul co cR cmul co c2 cC cE cmul co cmul co cmul wph cH cR cmul co cK
-      cmul co cH cK cmul co cR cmul co cK cH cmul co cR cmul co wph cH cR cK
-      ppjfac.5 ppjfac.7 ppjfac.6 mul32d wph cH cK cmul co cK cH cmul co cR
-      cmul wph cH cK ppjfac.5 ppjfac.6 mulcomd oveq1d eqtrd oveq2d wph c2 cC
-      cE cmul co cmul co cK cH cmul co cR cmul co cmul co c2 cC cE cmul co
-      cmul co cK cH cmul co cmul co cR cmul co c2 cC cE cmul co cK cH cmul co
-      cmul co cmul co cR cmul co wph c2 cC cE cmul co cmul co cK cH cmul co
+      wph c2 cC cE cmul co cmul co cH cR cmul co cK cmul co cmul cK cH cmul co
+      cR cmul co c2 cC cE cmul co cK cH cmul co cmul co cmul co cR cmul co wph
+      cH cR cmul co cK cmul co cH cK cmul co cR cmul co cK cH cmul co cR cmul
+      co wph cH cR cK ppjfac.5 ppjfac.7 ppjfac.6 mul32d wph cH cK cmul co cK
+      cH cmul co cR cmul wph cH cK ppjfac.5 ppjfac.6 mulcomd oveq1d eqtrd wph
+      c2 cC cE cmul co cmul co cK cH cmul co cR cmul co cmul co c2 cC cE cmul
+      co cmul co cK cH cmul co cmul co cR cmul co c2 cC cE cmul co cK cH cmul
+      co cmul co cmul co cR cmul co wph c2 cC cE cmul co cmul co cK cH cmul co
       cmul co cR cmul co c2 cC cE cmul co cmul co cK cH cmul co cR cmul co
       cmul co wph c2 cC cE cmul co cmul co cK cH cmul co cR wph c2 cC cE cmul
       co wph 2cnd wph cC cE ppjfac.3 ppjfac.4 mulcld mulcld wph cK cH ppjfac.6
@@ -298,12 +276,11 @@
       cH cmul co cmul co c2 cC cE cmul co cK cH cmul co cmul co cmul co cR
       cmul wph c2 cC cE cmul co cK cH cmul co wph 2cnd wph cC cE ppjfac.3
       ppjfac.4 mulcld wph cK cH ppjfac.6 ppjfac.5 mulcld mulassd oveq1d eqtrd
-      eqtrd wph c2 cC cE cmul co cK cH cmul co cmul co cmul co c2 cA cB cmul
-      co cmul co cR cmul wph cC cE cmul co cK cH cmul co cmul co cA cB cmul co
-      c2 cmul wph cC cE cmul co cK cH cmul co cmul co cC cK cmul co cE cH cmul
-      co cmul co cA cB cmul co wph cC cE cK cH ppjfac.3 ppjfac.4 ppjfac.6
-      ppjfac.5 mul4d wph cC cK cmul co cA cE cH cmul co cB cmul ppjfac.8
-      ppjfac.9 oveq12d eqtrd oveq2d oveq1d eqtrd oveq12d $.
+      ppovright wph c2 cC cE cmul co cK cH cmul co cmul co cmul co c2 cA cB
+      cmul co cmul co cR cmul wph cC cE cmul co cK cH cmul co cmul co cA cB
+      cmul co c2 cmul wph cC cE cmul co cK cH cmul co cmul co cC cK cmul co cE
+      cH cmul co cmul cA cB wph cC cE cK cH ppjfac.3 ppjfac.4 ppjfac.6
+      ppjfac.5 mul4d ppjfac.8 ppjfac.9 ppoveqtr oveq2d oveq1d eqtrd oveq12d $.
   $}
 
   ${
@@ -314,24 +291,23 @@
       ) = 1 ) $.
     $( A real vector of unit norm has nonzero time coordinate. $)
     ppjnz $p |- ( ph -> W =/= 0 ) $=
-      wph cW cW wph cW ppjnz.1 recnd wph cW ppjnz.1 recnd wph c9 cW cW cmul co
+    wph cW cW wph cW ppjnz.1 recnd wph cW ppjnz.1 recnd wph c9 cW cW cmul co
       wph c9 c9 cr wcel wph 9re a1i recnd wph cW cW wph cW ppjnz.1 recnd wph
       cW ppjnz.1 recnd mulcld wph c9 cW cW cmul co cmul co wph cc0 c1 cL cL
       cmul co cM cM cmul co caddc co caddc co c9 cW cW cmul co cmul co clt wph
-      c1 cL cL cmul co cM cM cmul co caddc co wph 1red wph cL cL cmul co cM cM
-      cmul co wph cL cL ppjnz.2 ppjnz.2 remulcld wph cM cM ppjnz.3 ppjnz.3
-      remulcld readdcld cc0 c1 clt wbr wph 0lt1 a1i wph cL cL cmul co cM cM
-      cmul co wph cL cL ppjnz.2 ppjnz.2 remulcld wph cM cM ppjnz.3 ppjnz.3
-      remulcld wph cL ppjnz.2 msqge0d wph cM ppjnz.3 msqge0d addge0d addgtge0d
-      wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc co cmin
-      co c1 wceq c1 cL cL cmul co cM cM cmul co caddc co caddc co c9 cW cW
-      cmul co cmul co wceq ppjnz.4 wph c9 cW cW cmul co cmul co cL cL cmul co
-      cM cM cmul co caddc co c1 wph c9 cW cW cmul co wph c9 c9 cr wcel wph 9re
-      a1i recnd wph cW cW wph cW ppjnz.1 recnd wph cW ppjnz.1 recnd mulcld
-      mulcld wph cL cL cmul co cM cM cmul co wph cL cL wph cL ppjnz.2 recnd
-      wph cL ppjnz.2 recnd mulcld wph cM cM wph cM ppjnz.3 recnd wph cM
-      ppjnz.3 recnd mulcld addcld wph 1cnd subadd2d mpbid breqtrd gt0ne0d
-      mulne0bbd mulne0bad $.
+      c1 cL cL cmul co cM cM cmul co caddc co wph 1red wph cL cL cM cM ppjnz.2
+      ppjnz.2 ppjnz.3 ppjnz.3 ppdotcl cc0 c1 clt wbr wph 0lt1 a1i wph cL cL
+      cmul co cM cM cmul co wph cL cL ppjnz.2 ppjnz.2 remulcld wph cM cM
+      ppjnz.3 ppjnz.3 remulcld wph cL ppjnz.2 msqge0d wph cM ppjnz.3 msqge0d
+      addge0d addgtge0d wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul
+      co caddc co cmin co c1 wceq c1 cL cL cmul co cM cM cmul co caddc co
+      caddc co c9 cW cW cmul co cmul co wceq ppjnz.4 wph c9 cW cW cmul co cmul
+      co cL cL cmul co cM cM cmul co caddc co c1 wph c9 cW cW cmul co wph c9
+      c9 cr wcel wph 9re a1i recnd wph cW cW wph cW ppjnz.1 recnd wph cW
+      ppjnz.1 recnd mulcld mulcld wph cL cL cmul co cM cM cmul co wph cL cL
+      wph cL ppjnz.2 recnd wph cL ppjnz.2 recnd mulcld wph cM cM wph cM
+      ppjnz.3 recnd wph cM ppjnz.3 recnd mulcld addcld wph 1cnd subadd2d mpbid
+      breqtrd gt0ne0d mulne0bbd mulne0bad $.
   $}
 
   ${
@@ -344,60 +320,54 @@
        squared time coordinate. $)
     ppjquot $p |- ( ph -> ( 9 - ( ( ( L / W ) x. ( L / W ) ) + ( ( M / W ) x.
       ( M / W ) ) ) ) = ( 1 / ( W ^ 2 ) ) ) $=
-      wph c9 cL cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM cW cdiv co
+    wph c9 cL cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM cW cdiv co
       cmul co caddc co cmin co c1 cW cW cmul co cdiv co c1 cW c2 cexp co cdiv
       co wph c9 cL cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM cW cdiv
       co cmul co caddc co cmin co c9 cW cW cmul co cmul co cL cL cmul co cM cM
       cmul co caddc co cmin co cW cW cmul co cdiv co c1 cW cW cmul co cdiv co
       wph c9 cL cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM cW cdiv co
-      cmul co caddc co cmin co c9 cW cW cmul co cmul co cW cW cmul co cdiv co
-      cL cL cmul co cM cM cmul co caddc co cW cW cmul co cdiv co cmin co c9 cW
-      cW cmul co cmul co cL cL cmul co cM cM cmul co caddc co cmin co cW cW
-      cmul co cdiv co wph c9 c9 cW cW cmul co cmul co cW cW cmul co cdiv co cL
-      cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM cW cdiv co cmul co
-      caddc co cL cL cmul co cM cM cmul co caddc co cW cW cmul co cdiv co cmin
-      wph c9 cW cW cmul co cmul co cW cW cmul co cdiv co c9 wph c9 cW cW cmul
-      co wph c9 c9 cr wcel wph 9re a1i recnd wph cW cW wph cW ppjquot.1 recnd
-      wph cW ppjquot.1 recnd mulcld wph cW cW wph cW ppjquot.1 recnd wph cW
-      ppjquot.1 recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4
+      cmul co caddc cmin c9 cW cW cmul co cmul co cW cW cmul co cdiv co cL cL
+      cmul co cM cM cmul co caddc co cW cW cmul co cdiv co c9 cW cW cmul co
+      cmul co cL cL cmul co cM cM cmul co caddc co cmin co cW cW cmul co cdiv
+      co wph c9 cW cW cmul co cmul co cW cW cmul co cdiv co c9 wph c9 cW cW
+      cmul co wph c9 c9 cr wcel wph 9re a1i recnd wph cW cW wph cW ppjquot.1
+      recnd wph cW ppjquot.1 recnd mulcld wph cW cW wph cW ppjquot.1 recnd wph
+      cW ppjquot.1 recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4
       ppjnz wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz mulne0d
       divcan4d eqcomd wph cL cW cdiv co cL cW cdiv co cmul co cM cW cdiv co cM
-      cW cdiv co cmul co caddc co cL cL cmul co cW cW cmul co cdiv co cM cM
-      cmul co cW cW cmul co cdiv co caddc co cL cL cmul co cM cM cmul co caddc
-      co cW cW cmul co cdiv co wph cL cW cdiv co cL cW cdiv co cmul co cL cL
-      cmul co cW cW cmul co cdiv co cM cW cdiv co cM cW cdiv co cmul co cM cM
-      cmul co cW cW cmul co cdiv co caddc wph cL cW cL cW wph cL ppjquot.2
-      recnd wph cW ppjquot.1 recnd wph cL ppjquot.2 recnd wph cW ppjquot.1
+      cW cdiv co cmul caddc cL cL cmul co cW cW cmul co cdiv co cM cM cmul co
+      cW cW cmul co cdiv co cL cL cmul co cM cM cmul co caddc co cW cW cmul co
+      cdiv co wph cL cW cL cW wph cL ppjquot.2 recnd wph cW ppjquot.1 recnd
+      wph cL ppjquot.2 recnd wph cW ppjquot.1 recnd wph cL cM cW ppjquot.1
+      ppjquot.2 ppjquot.3 ppjquot.4 ppjnz wph cL cM cW ppjquot.1 ppjquot.2
+      ppjquot.3 ppjquot.4 ppjnz divmuldivd wph cM cW cM cW wph cM ppjquot.3
+      recnd wph cW ppjquot.1 recnd wph cM ppjquot.3 recnd wph cW ppjquot.1
       recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz wph cL
-      cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz divmuldivd wph cM cW
-      cM cW wph cM ppjquot.3 recnd wph cW ppjquot.1 recnd wph cM ppjquot.3
-      recnd wph cW ppjquot.1 recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3
-      ppjquot.4 ppjnz wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4
-      ppjnz divmuldivd oveq12d wph cL cL cmul co cM cM cmul co caddc co cW cW
-      cmul co cdiv co cL cL cmul co cW cW cmul co cdiv co cM cM cmul co cW cW
-      cmul co cdiv co caddc co wph cL cL cmul co cM cM cmul co cW cW cmul co
-      wph cL cL wph cL ppjquot.2 recnd wph cL ppjquot.2 recnd mulcld wph cM cM
-      wph cM ppjquot.3 recnd wph cM ppjquot.3 recnd mulcld wph cW cW wph cW
-      ppjquot.1 recnd wph cW ppjquot.1 recnd mulcld wph cW cW wph cW ppjquot.1
-      recnd wph cW ppjquot.1 recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3
-      ppjquot.4 ppjnz wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4
-      ppjnz mulne0d divdird eqcomd eqtrd oveq12d wph c9 cW cW cmul co cmul co
-      cL cL cmul co cM cM cmul co caddc co cmin co cW cW cmul co cdiv co c9 cW
-      cW cmul co cmul co cW cW cmul co cdiv co cL cL cmul co cM cM cmul co
-      caddc co cW cW cmul co cdiv co cmin co wph c9 cW cW cmul co cmul co cL
-      cL cmul co cM cM cmul co caddc co cW cW cmul co wph c9 cW cW cmul co wph
-      c9 c9 cr wcel wph 9re a1i recnd wph cW cW wph cW ppjquot.1 recnd wph cW
-      ppjquot.1 recnd mulcld mulcld wph cL cL cmul co cM cM cmul co wph cL cL
-      wph cL ppjquot.2 recnd wph cL ppjquot.2 recnd mulcld wph cM cM wph cM
-      ppjquot.3 recnd wph cM ppjquot.3 recnd mulcld addcld wph cW cW wph cW
-      ppjquot.1 recnd wph cW ppjquot.1 recnd mulcld wph cW cW wph cW ppjquot.1
-      recnd wph cW ppjquot.1 recnd wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3
-      ppjquot.4 ppjnz wph cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4
-      ppjnz mulne0d divsubdird eqcomd eqtrd wph c9 cW cW cmul co cmul co cL cL
-      cmul co cM cM cmul co caddc co cmin co c1 cW cW cmul co cdiv ppjquot.4
-      oveq1d eqtrd wph cW cW cmul co cW c2 cexp co c1 cdiv wph cW c2 cexp co
-      cW cW cmul co wph cW wph cW ppjquot.1 recnd sqvald eqcomd oveq2d eqtrd
-      $.
+      cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz divmuldivd wph cL cL
+      cmul co cM cM cmul co caddc co cW cW cmul co cdiv co cL cL cmul co cW cW
+      cmul co cdiv co cM cM cmul co cW cW cmul co cdiv co caddc co wph cL cL
+      cmul co cM cM cmul co cW cW cmul co wph cL cL wph cL ppjquot.2 recnd wph
+      cL ppjquot.2 recnd mulcld wph cM cM wph cM ppjquot.3 recnd wph cM
+      ppjquot.3 recnd mulcld wph cW cW wph cW ppjquot.1 recnd wph cW ppjquot.1
+      recnd mulcld wph cW cW wph cW ppjquot.1 recnd wph cW ppjquot.1 recnd wph
+      cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz wph cL cM cW
+      ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz mulne0d divdird eqcomd
+      ppnested wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc
+      co cmin co cW cW cmul co cdiv co c9 cW cW cmul co cmul co cW cW cmul co
+      cdiv co cL cL cmul co cM cM cmul co caddc co cW cW cmul co cdiv co cmin
+      co wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc co cW
+      cW cmul co wph c9 cW cW cmul co wph c9 c9 cr wcel wph 9re a1i recnd wph
+      cW cW wph cW ppjquot.1 recnd wph cW ppjquot.1 recnd mulcld mulcld wph cL
+      cL cmul co cM cM cmul co wph cL cL wph cL ppjquot.2 recnd wph cL
+      ppjquot.2 recnd mulcld wph cM cM wph cM ppjquot.3 recnd wph cM ppjquot.3
+      recnd mulcld addcld wph cW cW wph cW ppjquot.1 recnd wph cW ppjquot.1
+      recnd mulcld wph cW cW wph cW ppjquot.1 recnd wph cW ppjquot.1 recnd wph
+      cL cM cW ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz wph cL cM cW
+      ppjquot.1 ppjquot.2 ppjquot.3 ppjquot.4 ppjnz mulne0d divsubdird eqcomd
+      ppnested wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc
+      co cmin co c1 cW cW cmul co cdiv ppjquot.4 oveq1d eqtrd wph cW cW cmul
+      co cW c2 cexp co c1 cdiv wph cW c2 cexp co cW cW cmul co wph cW wph cW
+      ppjquot.1 recnd sqvald eqcomd oveq2d eqtrd $.
   $}
 
   ${
@@ -606,9 +576,9 @@
        sign assumption on the two coefficients is needed. $)
     ppjunit $p |- ( ph -> ( ( 9 x. ( W x. W ) ) - ( ( L x. L ) + ( M x. M ) )
       ) = 1 ) $=
-      wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc co cmin
-      co cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul
-      co cmin co c1 wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co
+    wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co caddc co cmin co
+      cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co cmul co cR cmul co
+      cmin co c1 wph c9 cW cW cmul co cmul co cL cL cmul co cM cM cmul co
       caddc co cmin co cC cC cmul co cK c2 cexp co cmul co cE cE cmul co cH c2
       cexp co cmul co caddc co c2 cC cE cmul co cmul co cH cR cmul co cK cmul
       co cmul co cmin co cA c2 cexp co cB c2 cexp co caddc co c2 cA cB cmul co
@@ -616,54 +586,41 @@
       cM cmul co caddc co cmin co cC cC cmul co c9 cY cY cmul co cV cV cmul co
       caddc co cmin co cmul co cE cE cmul co c9 cX cX cmul co cU cU cmul co
       caddc co cmin co cmul co caddc co c2 cC cE cmul co cmul co c9 cX cY cmul
-      co cU cV cmul co caddc co cmin co cmul co cmin co cC cC cmul co cK c2
-      cexp co cmul co cE cE cmul co cH c2 cexp co cmul co caddc co c2 cC cE
-      cmul co cmul co cH cR cmul co cK cmul co cmul co cmin co wph c9 cW cW
-      cmul co cmul co cL cL cmul co cM cM cmul co caddc co cmin co c9 cC cE
-      cmin co cC cE cmin co cmul co cmul co cC cY cmul co cE cX cmul co cmin
-      co cC cY cmul co cE cX cmul co cmin co cmul co cC cV cmul co cE cU cmul
-      co cmin co cC cV cmul co cE cU cmul co cmin co cmul co caddc co cmin co
-      cC cC cmul co c9 cY cY cmul co cV cV cmul co caddc co cmin co cmul co cE
-      cE cmul co c9 cX cX cmul co cU cU cmul co caddc co cmin co cmul co caddc
-      co c2 cC cE cmul co cmul co c9 cX cY cmul co cU cV cmul co caddc co cmin
-      co cmul co cmin co wph c9 cW cW cmul co cmul co c9 cC cE cmin co cC cE
-      cmin co cmul co cmul co cL cL cmul co cM cM cmul co caddc co cC cY cmul
-      co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin co cmul co cC
-      cV cmul co cE cU cmul co cmin co cC cV cmul co cE cU cmul co cmin co
-      cmul co caddc co cmin wph cW cW cmul co cC cE cmin co cC cE cmin co cmul
-      co c9 cmul wph cW cC cE cmin co cW cC cE cmin co cmul ppjunit.18
-      ppjunit.18 oveq12d oveq2d wph cL cL cmul co cC cY cmul co cE cX cmul co
-      cmin co cC cY cmul co cE cX cmul co cmin co cmul co cM cM cmul co cC cV
-      cmul co cE cU cmul co cmin co cC cV cmul co cE cU cmul co cmin co cmul
-      co caddc wph cL cC cY cmul co cE cX cmul co cmin co cL cC cY cmul co cE
-      cX cmul co cmin co cmul ppjunit.19 ppjunit.19 oveq12d wph cM cC cV cmul
-      co cE cU cmul co cmin co cM cC cV cmul co cE cU cmul co cmin co cmul
-      ppjunit.20 ppjunit.20 oveq12d oveq12d oveq12d wph cC cU cE cV cX cY wph
-      cC wph cA cB cC cR cU cE cH cK cL cM cV cW cX cY ppjunit.1 ppjunit.2
-      ppjunit.3 ppjunit.4 ppjunit.5 ppjunit.6 ppjunit.7 ppjunit.8 ppjunit.9
-      ppjunit.10 ppjunit.11 ppjunit.12 ppjunit.13 ppjunit.14 ppjunit.15
-      ppjunit.16 ppjunit.17 ppjunit.18 ppjunit.19 ppjunit.20 ppjcre recnd wph
-      cE wph cA cB cC cR cU cE cH cK cL cM cV cW cX cY ppjunit.1 ppjunit.2
-      ppjunit.3 ppjunit.4 ppjunit.5 ppjunit.6 ppjunit.7 ppjunit.8 ppjunit.9
-      ppjunit.10 ppjunit.11 ppjunit.12 ppjunit.13 ppjunit.14 ppjunit.15
-      ppjunit.16 ppjunit.17 ppjunit.18 ppjunit.19 ppjunit.20 ppjere recnd wph
-      cX ppjunit.6 recnd wph cU ppjunit.7 recnd wph cY ppjunit.8 recnd wph cV
-      ppjunit.9 recnd ppjform eqtrd wph cC cC cmul co c9 cY cY cmul co cV cV
+      co cU cV cmul co caddc co cmin co cmul co cmin cC cC cmul co cK c2 cexp
+      co cmul co cE cE cmul co cH c2 cexp co cmul co caddc co c2 cC cE cmul co
+      cmul co cH cR cmul co cK cmul co cmul co wph c9 cW cW cmul co cmul co cL
+      cL cmul co cM cM cmul co caddc cmin c9 cC cE cmin co cC cE cmin co cmul
+      co cmul co cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul
+      co cmin co cmul co cC cV cmul co cE cU cmul co cmin co cC cV cmul co cE
+      cU cmul co cmin co cmul co caddc co cC cC cmul co c9 cY cY cmul co cV cV
       cmul co caddc co cmin co cmul co cE cE cmul co c9 cX cX cmul co cU cU
-      cmul co caddc co cmin co cmul co caddc co cC cC cmul co cK c2 cexp co
-      cmul co cE cE cmul co cH c2 cexp co cmul co caddc co c2 cC cE cmul co
-      cmul co c9 cX cY cmul co cU cV cmul co caddc co cmin co cmul co c2 cC cE
-      cmul co cmul co cH cR cmul co cK cmul co cmul co cmin wph cC cC cmul co
-      c9 cY cY cmul co cV cV cmul co caddc co cmin co cmul co cC cC cmul co cK
-      c2 cexp co cmul co cE cE cmul co c9 cX cX cmul co cU cU cmul co caddc co
-      cmin co cmul co cE cE cmul co cH c2 cexp co cmul co caddc wph c9 cY cY
-      cmul co cV cV cmul co caddc co cmin co cK c2 cexp co cC cC cmul co cmul
-      ppjunit.14 oveq2d wph c9 cX cX cmul co cU cU cmul co caddc co cmin co cH
-      c2 cexp co cE cE cmul co cmul ppjunit.13 oveq2d oveq12d wph c9 cX cY
-      cmul co cU cV cmul co caddc co cmin co cH cR cmul co cK cmul co c2 cC cE
-      cmul co cmul co cmul ppjunit.15 oveq2d oveq12d eqtrd wph cA cB cC cR cE
-      cH cK wph cA ppjunit.1 recnd wph cB ppjunit.2 recnd wph cC wph cA cB cC
-      cR cU cE cH cK cL cM cV cW cX cY ppjunit.1 ppjunit.2 ppjunit.3 ppjunit.4
+      cmul co caddc co cmin co cmul co caddc co c2 cC cE cmul co cmul co c9 cX
+      cY cmul co cU cV cmul co caddc co cmin co cmul co cmin co wph cW cW cmul
+      co cC cE cmin co cC cE cmin co cmul co c9 cmul wph cW cC cE cmin co cW
+      cC cE cmin co cmul ppjunit.18 ppjunit.18 oveq12d oveq2d wph cL cL cmul
+      co cC cY cmul co cE cX cmul co cmin co cC cY cmul co cE cX cmul co cmin
+      co cmul co cM cM cmul co cC cV cmul co cE cU cmul co cmin co cC cV cmul
+      co cE cU cmul co cmin co cmul co caddc wph cL cC cY cmul co cE cX cmul
+      co cmin co cL cC cY cmul co cE cX cmul co cmin co cmul ppjunit.19
+      ppjunit.19 oveq12d wph cM cC cV cmul co cE cU cmul co cmin co cM cC cV
+      cmul co cE cU cmul co cmin co cmul ppjunit.20 ppjunit.20 oveq12d oveq12d
+      wph cC cU cE cV cX cY wph cC wph cA cB cC cR cU cE cH cK cL cM cV cW cX
+      cY ppjunit.1 ppjunit.2 ppjunit.3 ppjunit.4 ppjunit.5 ppjunit.6 ppjunit.7
+      ppjunit.8 ppjunit.9 ppjunit.10 ppjunit.11 ppjunit.12 ppjunit.13
+      ppjunit.14 ppjunit.15 ppjunit.16 ppjunit.17 ppjunit.18 ppjunit.19
+      ppjunit.20 ppjcre recnd wph cE wph cA cB cC cR cU cE cH cK cL cM cV cW
+      cX cY ppjunit.1 ppjunit.2 ppjunit.3 ppjunit.4 ppjunit.5 ppjunit.6
+      ppjunit.7 ppjunit.8 ppjunit.9 ppjunit.10 ppjunit.11 ppjunit.12
+      ppjunit.13 ppjunit.14 ppjunit.15 ppjunit.16 ppjunit.17 ppjunit.18
+      ppjunit.19 ppjunit.20 ppjere recnd wph cX ppjunit.6 recnd wph cU
+      ppjunit.7 recnd wph cY ppjunit.8 recnd wph cV ppjunit.9 recnd ppjform
+      ppnested wph cC cC cmul co c9 cY cY cmul co cV cV cmul co caddc co cmin
+      co cK c2 cexp co cE cE cmul co c9 cX cX cmul co cU cU cmul co caddc co
+      cmin co cH c2 cexp co caddc ppjunit.14 ppjunit.13 pprightpair wph c9 cX
+      cY cmul co cU cV cmul co caddc co cmin co cH cR cmul co cK cmul co c2 cC
+      cE cmul co cmul co cmul ppjunit.15 oveq2d ppoveqtr wph cA cB cC cR cE cH
+      cK wph cA ppjunit.1 recnd wph cB ppjunit.2 recnd wph cC wph cA cB cC cR
+      cU cE cH cK cL cM cV cW cX cY ppjunit.1 ppjunit.2 ppjunit.3 ppjunit.4
       ppjunit.5 ppjunit.6 ppjunit.7 ppjunit.8 ppjunit.9 ppjunit.10 ppjunit.11
       ppjunit.12 ppjunit.13 ppjunit.14 ppjunit.15 ppjunit.16 ppjunit.17
       ppjunit.18 ppjunit.19 ppjunit.20 ppjcre recnd wph cE wph cA cB cC cR cU

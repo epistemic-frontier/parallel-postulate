@@ -70,113 +70,107 @@ $( Discharge both auxiliary coefficients using the Pasch coefficient lemma. $)
     wph vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin
       co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin
       co cN cmul co wceq w3a vp cc0 c1 cicc co wrex vr cc0 c1 cicc co wrex va
-      cv cU cY cI co wcel va cv cV cX cI co wcel wa va cP wrex wph cS cT cM
-      cN vr vp ppaschr.6 ppaschr.7 ppaschr.8 ppaschr.9 wph cc0 cS cle wbr cc0
+      cv cU cY cI co wcel va cv cV cX cI co wcel wa va cP wrex wph cS cT cM cN
+      vr vp ppaschr.6 ppaschr.7 ppaschr.8 ppaschr.9 wph cc0 cS cle wbr cc0 cT
+      cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT
+      caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc
+      co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc
+      co cU c2nd cfv wceq wa ppaschr.10 simpld simp1d wph cc0 cS cle wbr cc0
       cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS
       cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
       caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
-      caddc co cU c2nd cfv wceq wa ppaschr.10 simpld simp1d wph cc0 cS cle
-      wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle
-      wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv
-      cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv
-      cmul co caddc co cU c2nd cfv wceq wa ppaschr.10 simpld simp2d wph cc0
-      cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0
-      cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st
-      cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd
-      cfv cmul co caddc co cU c2nd cfv wceq wa ppaschr.10 simpld simp3d wph
-      cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr
-      cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ
-      c1st cfv cmul co caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ
-      c2nd cfv cmul co caddc co cV c2nd cfv wceq wa ppaschr.11 simpld simp1d
-      wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle
-      wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN
-      cZ c1st cfv cmul co caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN
-      cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa ppaschr.11 simpld
-      simp2d wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0
-      cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY c1st cfv
-      cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq cM cY c2nd cfv
-      cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa ppaschr.11
-      simpld simp3d ppaschcoef wph vp cv c1 vr cv cmin co c1 cT cmin co cmul
-      co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin
-      co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a va cv cU cY cI co
-      wcel va cv cV cX cI co wcel wa va cP wrex vr vp cc0 c1 cicc co cc0 c1
-      cicc co wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa wa
-      vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin
-      co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin
-      co cN cmul co wceq w3a va cv cU cY cI co wcel va cv cV cX cI co wcel wa
-      va cP wrex wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa
-      wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv
-      cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv
-      cmin co cN cmul co wceq w3a wa vx vy vt cP vp cv vr cv cS cT cU vi vj
-      vk cI cM cN cV cX cY cZ vs va ppaschr.p ppaschr.i wph cX cP wcel vr cv
-      cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co
-      c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co
-      wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
-      ppaschr.1 ad2antrr wph cY cP wcel vr cv cc0 c1 cicc co wcel vp cv cc0
-      c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr
+      caddc co cU c2nd cfv wceq wa ppaschr.10 simpld simp2d wph cc0 cS cle wbr
+      cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr
+      cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
+      caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
+      caddc co cU c2nd cfv wceq wa ppaschr.10 simpld simp3d wph cc0 cM cle wbr
+      cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr
+      cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co
+      caddc co cV c2nd cfv wceq wa ppaschr.11 simpld simp1d wph cc0 cM cle wbr
+      cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr
+      cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co
+      caddc co cV c2nd cfv wceq wa ppaschr.11 simpld simp2d wph cc0 cM cle wbr
+      cc0 cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr
+      cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co
+      caddc co cV c2nd cfv wceq wa ppaschr.11 simpld simp3d ppaschcoef wph vp
+      cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1
+      cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
+      cmul co wceq w3a va cv cU cY cI co wcel va cv cV cX cI co wcel wa va cP
+      wrex vr vp cc0 c1 cicc co wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1
+      cicc co wcel wa wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr
       cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul
-      co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.2 ad2antrr wph cZ cP
+      co c1 vp cv cmin co cN cmul co wceq w3a wa vx vy vt cP vp cv vr cv cS cT
+      cU vi vj vk cI cM cN cV cX cY cZ vs va ppaschr.p ppaschr.i wph cX cP
       wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr
       cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin
       co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co
-      wceq w3a ppaschr.3 ad2antrr wph cU cP wcel vr cv cc0 c1 cicc co wcel vp
+      wceq w3a ppaschr.1 ad2antrr wph cY cP wcel vr cv cc0 c1 cicc co wcel vp
       cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co
       wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co
-      cT cmul co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.4 ad2antrr wph
-      cV cP wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv
-      c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1
-      cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
-      cmul co wceq w3a ppaschr.5 ad2antrr wph cS cr wcel vr cv cc0 c1 cicc co
+      cT cmul co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.2 ad2antrr wph
+      cZ cP wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv
+      c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN
+      cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
+      cmul co wceq w3a ppaschr.3 ad2antrr wph cU cP wcel vr cv cc0 c1 cicc co
       wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co
       cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv
-      cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.6
-      ad2antrr wph cT cr wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co
-      wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp
-      cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp
-      cv cmin co cN cmul co wceq w3a ppaschr.7 ad2antrr wph cM cr wcel vr cv
-      cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co
-      c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co
+      cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.4
+      ad2antrr wph cV cP wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co
+      wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv
+      cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv
+      cmin co cN cmul co wceq w3a ppaschr.5 ad2antrr wph cS cr wcel vr cv cc0
+      c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1
+      cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co
       wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
-      ppaschr.8 ad2antrr wph cN cr wcel vr cv cc0 c1 cicc co wcel vp cv cc0
-      c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr
-      cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul
-      co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.9 ad2antrr wph cc0 cS
-      cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul
-      co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul
-      co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa vr cv cc0 c1
-      cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT
-      cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq
-      c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
+      ppaschr.6 ad2antrr wph cT cr wcel vr cv cc0 c1 cicc co wcel vp cv cc0 c1
+      cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv
+      c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co
+      c1 vp cv cmin co cN cmul co wceq w3a ppaschr.7 ad2antrr wph cM cr wcel
+      vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv
+      cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co
+      cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co
+      wceq w3a ppaschr.8 ad2antrr wph cN cr wcel vr cv cc0 c1 cicc co wcel vp
+      cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co
+      wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co
+      cT cmul co c1 vp cv cmin co cN cmul co wceq w3a ppaschr.9 ad2antrr wph
+      cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv
+      cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv
+      cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa vr cv cc0
+      c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin co c1
+      cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co
+      wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
       ppaschr.10 ad2antrr wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1
       wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st
       cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd
-      cfv wceq wa wa vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa
-      vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin
-      co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin
-      co cN cmul co wceq w3a ppaschr.11 ad2antrr wph vr cv cc0 c1 cicc co
-      wcel vp cv cc0 c1 cicc co wcel vp cv c1 vr cv cmin co c1 cT cmin co
-      cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv
-      cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a simplrl wph vr
-      cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel vp cv c1 vr cv cmin co
+      cfv wceq wa wa vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp
+      cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1
+      cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
+      cmul co wceq w3a ppaschr.11 ad2antrr wph vr cv cc0 c1 cicc co wcel vp cv
+      cc0 c1 cicc co wcel vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr
+      cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul
+      co c1 vp cv cmin co cN cmul co wceq w3a simplrl wph vr cv cc0 c1 cicc co
+      wcel vp cv cc0 c1 cicc co wcel vp cv c1 vr cv cmin co c1 cT cmin co cmul
+      co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin
+      co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a simplrr wph vr cv cc0
+      c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa wa vp cv c1 vr cv cmin co
       c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co
       wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
-      simplrr wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa wa
-      vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin
-      co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin
-      co cN cmul co wceq w3a simpr wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1
-      cicc co wcel wa wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr
-      cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul
-      co c1 vp cv cmin co cN cmul co wceq w3a wa wph vr cv cc0 c1 cicc co
-      wcel c1 vr cv cmin co cU c1st cfv cmul co vr cv cY c1st cfv cmul co
-      caddc co c1 vr cv cmin co cU c2nd cfv cmul co vr cv cY c2nd cfv cmul co
-      caddc co cop cP wcel wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co
-      wcel wa vp cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp
-      cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp
-      cv cmin co cN cmul co wceq w3a simpll wph vr cv cc0 c1 cicc co wcel vp
-      cv cc0 c1 cicc co wcel vp cv c1 vr cv cmin co c1 cT cmin co cmul co
-      wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul co wceq c1 vr cv cmin co
-      cT cmul co c1 vp cv cmin co cN cmul co wceq w3a simplrl ppaschr.cvx
-      syl2anc ppaschwit ex rexlimdvva mpd $.
+      simpr wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa wa vp
+      cv c1 vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1
+      cN cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
+      cmul co wceq w3a wa wph vr cv cc0 c1 cicc co wcel c1 vr cv cmin co cU
+      c1st cfv cmul co vr cv cY c1st cfv cmul co caddc co c1 vr cv cmin co cU
+      c2nd cfv cmul co vr cv cY c2nd cfv cmul co caddc co cop cP wcel wph vr
+      cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel wa vp cv c1 vr cv cmin
+      co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN cmin co cmul
+      co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN cmul co wceq w3a
+      simpll wph vr cv cc0 c1 cicc co wcel vp cv cc0 c1 cicc co wcel vp cv c1
+      vr cv cmin co c1 cT cmin co cmul co wceq vr cv c1 vp cv cmin co c1 cN
+      cmin co cmul co wceq c1 vr cv cmin co cT cmul co c1 vp cv cmin co cN
+      cmul co wceq w3a simplrl ppaschr.cvx syl2anc ppaschwit ppexpair mpd $.
 $}
 
 ${
@@ -262,84 +256,77 @@ ${
 $( Eliminate the two real weights for the second incidence. $)
   ppaschm $p |- ( ph -> E. a e. P ( a e. ( U I Y ) /\ a e. ( V I X ) ) ) $=
     wph cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a
-      vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st
-      cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co
-      cV c2nd cfv wceq wa wa vn cr wrex vm cr wrex va cv cU cY cI co wcel va
-      cv cV cX cI co wcel wa va cP wrex ppaschm.9 wph cc0 vm cv cle wbr cc0
-      vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul
-      co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd
-      cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa
-      va cv cU cY cI co wcel va cv cV cX cI co wcel wa va cP wrex vm vn cr cr
-      wph vm cv cr wcel vn cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle
-      wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ
-      c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn
-      cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa va cv cU cY cI
-      co wcel va cv cV cX cI co wcel wa va cP wrex wph vm cv cr wcel vn cv cr
-      wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1
-      wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co
-      cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co
-      caddc co cV c2nd cfv wceq wa wa wa vx vy vt cP cS cT cU vi vj vk cI vm
-      cv vn cv cV cX cY cZ vs vr va ppaschm.p ppaschm.i wph vm cv cr wcel vn
-      cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc
-      co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
-      caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
-      cmul co caddc co cV c2nd cfv wceq wa wa wa wph vr cv cc0 c1 cicc co
-      wcel c1 vr cv cmin co cU c1st cfv cmul co vr cv cY c1st cfv cmul co
-      caddc co c1 vr cv cmin co cU c2nd cfv cmul co vr cv cY c2nd cfv cmul co
-      caddc co cop cP wcel wph vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle
-      wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st
-      cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv
-      cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq
-      wa wa simpll ppaschm.cvx sylan wph cX cP wcel vm cv cr wcel vn cv cr
-      wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1
-      wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co
-      cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co
-      caddc co cV c2nd cfv wceq wa wa ppaschm.1 ad2antrr wph cY cP wcel vm cv
-      cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn
-      cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv
-      cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ
-      c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.2 ad2antrr wph
-      cZ cP wcel vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv
-      cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn
-      cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul
-      co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.3
-      ad2antrr wph cU cP wcel vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle
-      wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st
-      cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv
-      cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq
-      wa wa ppaschm.4 ad2antrr wph cV cP wcel vm cv cr wcel vn cv cr wcel wa
-      cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm
-      cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv
+      vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv
       wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV
-      c2nd cfv wceq wa wa ppaschm.5 ad2antrr wph cS cr wcel vm cv cr wcel vn
-      cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co
-      c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc
-      co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co
-      caddc co cV c2nd cfv wceq wa wa ppaschm.6 ad2antrr wph cT cr wcel vm cv
-      cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn
-      cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv
-      cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ
-      c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.7 ad2antrr wph
-      vm cv cr wcel vn cv cr wcel cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv
-      vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv
-      cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ
-      c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa simplrl wph vm cv cr
-      wcel vn cv cr wcel cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
-      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul
-      co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd
-      cfv cmul co caddc co cV c2nd cfv wceq wa wa simplrr wph cc0 cS cle wbr
-      cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ
-      c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ
-      c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa vm cv cr wcel vn cv cr
-      wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1
-      wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co
-      cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co
-      caddc co cV c2nd cfv wceq wa wa ppaschm.8 ad2antrr wph vm cv cr wcel vn
-      cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc
-      co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      c2nd cfv wceq wa wa vn cr wrex vm cr wrex va cv cU cY cI co wcel va cv
+      cV cX cI co wcel wa va cP wrex ppaschm.9 wph cc0 vm cv cle wbr cc0 vn cv
+      cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv
+      cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co
+      vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa va cv cU cY cI
+      co wcel va cv cV cX cI co wcel wa va cP wrex vm vn cr wph vm cv cr wcel
+      vn cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
       caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
-      cmul co caddc co cV c2nd cfv wceq wa wa simpr ppaschr ex rexlimdvva mpd
-      $.
+      cmul co caddc co cV c2nd cfv wceq wa wa wa vx vy vt cP cS cT cU vi vj vk
+      cI vm cv vn cv cV cX cY cZ vs vr va ppaschm.p ppaschm.i wph vm cv cr
+      wcel vn cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
+      cmul co caddc co cV c2nd cfv wceq wa wa wa wph vr cv cc0 c1 cicc co wcel
+      c1 vr cv cmin co cU c1st cfv cmul co vr cv cY c1st cfv cmul co caddc co
+      c1 vr cv cmin co cU c2nd cfv cmul co vr cv cY c2nd cfv cmul co caddc co
+      cop cP wcel wph vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn
+      cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn
+      cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul
+      co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa simpll
+      ppaschm.cvx sylan wph cX cP wcel vm cv cr wcel vn cv cr wcel wa cc0 vm
+      cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY
+      c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm
+      cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv
+      wceq wa wa ppaschm.1 ad2antrr wph cY cP wcel vm cv cr wcel vn cv cr wcel
+      wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a
+      vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv
+      wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV
+      c2nd cfv wceq wa wa ppaschm.2 ad2antrr wph cZ cP wcel vm cv cr wcel vn
+      cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc co
+      c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co caddc co
+      cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv cmul co
+      caddc co cV c2nd cfv wceq wa wa ppaschm.3 ad2antrr wph cU cP wcel vm cv
+      cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
+      cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.4 ad2antrr wph cV cP
+      wcel vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr
+      vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st
+      cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ
+      c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.5 ad2antrr wph
+      cS cr wcel vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv
+      cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv
+      cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co
+      vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.6
+      ad2antrr wph cT cr wcel vm cv cr wcel vn cv cr wcel wa cc0 vm cv cle wbr
+      cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv
+      cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY
+      c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+      wa ppaschm.7 ad2antrr wph vm cv cr wcel vn cv cr wcel cc0 vm cv cle wbr
+      cc0 vn cv cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv
+      cmul co vn cv cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY
+      c2nd cfv cmul co vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+      wa simplrl wph vm cv cr wcel vn cv cr wcel cc0 vm cv cle wbr cc0 vn cv
+      cle wbr vm cv vn cv caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv
+      cZ c1st cfv cmul co caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co
+      vn cv cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa wa simplrr wph
+      cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv
+      cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv
+      cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa vm cv cr
+      wcel vn cv cr wcel wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
+      cmul co caddc co cV c2nd cfv wceq wa wa ppaschm.8 ad2antrr wph vm cv cr
+      wcel vn cv cr wcel wa wa cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
+      cmul co caddc co cV c2nd cfv wceq wa wa simpr ppaschr ppexpair mpd $.
 $}
 
 ${
@@ -436,76 +423,70 @@ ${
 $( Eliminate the two real weights for the first incidence. $)
   ppaschh $p |- ( ph -> E. a e. P ( a e. ( U I Y ) /\ a e. ( V I X ) ) ) $=
     wph cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a
-      vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st
-      cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co
-      cU c2nd cfv wceq wa wa vl cr wrex vh cr wrex va cv cU cY cI co wcel va
-      cv cV cX cI co wcel wa va cP wrex ppaschh.6 wph cc0 vh cv cle wbr cc0
-      vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul
-      co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv cX c2nd
-      cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa
-      va cv cU cY cI co wcel va cv cV cX cI co wcel wa va cP wrex vh vl cr cr
-      wph vh cv cr wcel vl cv cr wcel wa wa cc0 vh cv cle wbr cc0 vl cv cle
-      wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ
-      c1st cfv cmul co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl
-      cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa va cv cU cY cI
-      co wcel va cv cV cX cI co wcel wa va cP wrex wph vh cv cr wcel vl cv cr
-      wcel wa wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1
-      wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co
-      cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co
-      caddc co cU c2nd cfv wceq wa wa wa vx vy vt cP vh cv vl cv cU vi vj vk
-      vm vn cI cV cX cY cZ vs vr va ppaschh.p ppaschh.i wph vh cv cr wcel vl
-      cv cr wcel wa wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc
-      co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co
+      vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv
+      wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU
+      c2nd cfv wceq wa wa vl cr wrex vh cr wrex va cv cU cY cI co wcel va cv
+      cV cX cI co wcel wa va cP wrex ppaschh.6 wph cc0 vh cv cle wbr cc0 vl cv
+      cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv
+      cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co
+      vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa va cv cU cY cI
+      co wcel va cv cV cX cI co wcel wa va cP wrex vh vl cr wph vh cv cr wcel
+      vl cv cr wcel wa wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv
+      caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co
       caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv
-      cmul co caddc co cU c2nd cfv wceq wa wa wa wph vr cv cc0 c1 cicc co
-      wcel c1 vr cv cmin co cU c1st cfv cmul co vr cv cY c1st cfv cmul co
-      caddc co c1 vr cv cmin co cU c2nd cfv cmul co vr cv cY c2nd cfv cmul co
-      caddc co cop cP wcel wph vh cv cr wcel vl cv cr wcel wa cc0 vh cv cle
-      wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st
-      cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv
-      cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      wa wa simpll ppaschh.cvx sylan wph cX cP wcel vh cv cr wcel vl cv cr
-      wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1
-      wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co
-      cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co
-      caddc co cU c2nd cfv wceq wa wa ppaschh.1 ad2antrr wph cY cP wcel vh cv
-      cr wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl
-      cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv
-      cmul co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ
-      c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.2 ad2antrr wph
-      cZ cP wcel vh cv cr wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv
-      cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl
+      cmul co caddc co cU c2nd cfv wceq wa wa wa vx vy vt cP vh cv vl cv cU vi
+      vj vk vm vn cI cV cX cY cZ vs vr va ppaschh.p ppaschh.i wph vh cv cr
+      wcel vl cv cr wcel wa wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv
+      caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co
+      caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv
+      cmul co caddc co cU c2nd cfv wceq wa wa wa wph vr cv cc0 c1 cicc co wcel
+      c1 vr cv cmin co cU c1st cfv cmul co vr cv cY c1st cfv cmul co caddc co
+      c1 vr cv cmin co cU c2nd cfv cmul co vr cv cY c2nd cfv cmul co caddc co
+      cop cP wcel wph vh cv cr wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl
+      cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl
       cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul
-      co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.3
-      ad2antrr wph cU cP wcel vh cv cr wcel vl cv cr wcel wa cc0 vh cv cle
-      wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st
-      cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv
-      cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      wa wa ppaschh.4 ad2antrr wph cV cP wcel vh cv cr wcel vl cv cr wcel wa
-      cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh
-      cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv
-      wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU
-      c2nd cfv wceq wa wa ppaschh.5 ad2antrr wph vh cv cr wcel vl cv cr wcel
-      cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh
-      cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv
-      wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU
-      c2nd cfv wceq wa wa simplrl wph vh cv cr wcel vl cv cr wcel cc0 vh cv
-      cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX
+      co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa simpll
+      ppaschh.cvx sylan wph cX cP wcel vh cv cr wcel vl cv cr wcel wa cc0 vh
+      cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX
       c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh
       cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv
-      wceq wa wa simplrr wph vh cv cr wcel vl cv cr wcel wa wa cc0 vh cv cle
-      wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st
-      cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh cv
-      cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      wa wa simpr wph cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv caddc
-      co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
+      wceq wa wa ppaschh.1 ad2antrr wph cY cP wcel vh cv cr wcel vl cv cr wcel
+      wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a
+      vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv
+      wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU
+      c2nd cfv wceq wa wa ppaschh.2 ad2antrr wph cZ cP wcel vh cv cr wcel vl
+      cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co
+      c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co
+      cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co
+      caddc co cU c2nd cfv wceq wa wa ppaschh.3 ad2antrr wph cU cP wcel vh cv
+      cr wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv
+      caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co
+      caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv
+      cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.4 ad2antrr wph cV cP
+      wcel vh cv cr wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr
+      vh cv vl cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st
+      cfv cmul co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ
+      c2nd cfv cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.5 ad2antrr wph
+      vh cv cr wcel vl cv cr wcel cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl
+      cv caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul
+      co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv
+      cmul co caddc co cU c2nd cfv wceq wa wa simplrl wph vh cv cr wcel vl cv
+      cr wcel cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq
+      w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st
+      cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU
+      c2nd cfv wceq wa wa simplrr wph vh cv cr wcel vl cv cr wcel wa wa cc0 vh
+      cv cle wbr cc0 vl cv cle wbr vh cv vl cv caddc co c1 wceq w3a vh cv cX
+      c1st cfv cmul co vl cv cZ c1st cfv cmul co caddc co cU c1st cfv wceq vh
+      cv cX c2nd cfv cmul co vl cv cZ c2nd cfv cmul co caddc co cU c2nd cfv
+      wceq wa wa simpr wph cc0 vm cv cle wbr cc0 vn cv cle wbr vm cv vn cv
+      caddc co c1 wceq w3a vm cv cY c1st cfv cmul co vn cv cZ c1st cfv cmul co
       caddc co cV c1st cfv wceq vm cv cY c2nd cfv cmul co vn cv cZ c2nd cfv
       cmul co caddc co cV c2nd cfv wceq wa wa vn cr wrex vm cr wrex vh cv cr
       wcel vl cv cr wcel wa cc0 vh cv cle wbr cc0 vl cv cle wbr vh cv vl cv
-      caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul
-      co caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd
-      cfv cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.7 ad2antrr ppaschm
-      ex rexlimdvva mpd $.
+      caddc co c1 wceq w3a vh cv cX c1st cfv cmul co vl cv cZ c1st cfv cmul co
+      caddc co cU c1st cfv wceq vh cv cX c2nd cfv cmul co vl cv cZ c2nd cfv
+      cmul co caddc co cU c2nd cfv wceq wa wa ppaschh.7 ad2antrr ppaschm
+      ppexpair mpd $.
 $}
 
 ${

@@ -35,6 +35,16 @@ $( The disk satisfies the defining clauses of TarskiG including set continuity. 
 $}
 
 ${
+  ppdifmem.1 $e |- A e. B $.
+  ppdifmem.2 $e |- A e/ C $.
+  $( Use one witness for both tests. Pair the proofs before detaching the
+     equivalence to use each premise once in the expanded proof. $)
+  ppdifmem $p |- A e. ( B \ C ) $=
+    cA cB cC cdif wcel cA cB wcel cA cC wcel wn wa cA cB wcel cA cC wcel wn
+      ppdifmem.1 cA cC ppdifmem.2 neli pm3.2i cA cB cC eldif mpbir $.
+$}
+
+${
   $d x y i j k s t f g h l m u v a b c $.
 $( Fully expanded neutral structure, identical to the witness of ppkleinnot. $)
   ppkleing $p |- ( { <. ( Base ` ndx ) , { <. x , y >. | ( x e. RR /\ y e. RR
@@ -157,108 +167,10 @@ $( The same expanded structure lies in the difference. $)
       co caddc co c9 clt wbr w3a vx vy copab c9 vi cv c1st cfv vj cv c1st cfv
       cmul co vi cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co c2 cexp
       co c9 vi cv c1st cfv vi cv c1st cfv cmul co vi cv c2nd cfv vi cv c2nd
-      cfv cmul co caddc co cmin co c9 vj cv c1st cfv vj cv c1st cfv cmul co
-      vj cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co cmul co cdiv co
-      cmpo cop cnx citv cfv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp
-      co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel
-      vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a
-      vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-      wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co
-      caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv
-      c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr
-      wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab crab cmpo cop ctp cnx clng cfv vf
-      vg vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc
-      co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp
-      co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vf cv csn cdif
-      vh cv vf cv vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy
-      cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv
-      cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
-      copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-      w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co
-      vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv
-      cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx
-      cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9
-      clt wbr w3a vx vy copab crab cmpo co wcel vf cv vh cv vg cv vi vj vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo co wcel vg cv vf cv vh cv vi vj vx cv cr wcel vy cv cr wcel vx cv
-      c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-      caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv
-      cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv
-      vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs
-      cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel w3o vh vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab crab cmpo cop csts co cstrkg cstrkge cdif wcel cnx
-      cbs cfv vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab cop cnx cds cfv vi vj vx cv cr wcel
-      vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a
-      vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr w3a vx vy copab c9 vi cv c1st cfv vj cv c1st cfv
-      cmul co vi cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co c2 cexp
-      co c9 vi cv c1st cfv vi cv c1st cfv cmul co vi cv c2nd cfv vi cv c2nd
-      cfv cmul co caddc co cmin co c9 vj cv c1st cfv vj cv c1st cfv cmul co
-      vj cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co cmul co cdiv co
-      cmpo cop cnx citv cfv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp
-      co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel
-      vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a
-      vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-      wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co
-      caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv
-      c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr
-      wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab crab cmpo cop ctp cnx clng cfv vf
-      vg vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc
-      co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp
-      co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vf cv csn cdif
-      vh cv vf cv vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy
-      cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv
-      cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
-      copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-      w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co
-      vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv
-      cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx
-      cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9
-      clt wbr w3a vx vy copab crab cmpo co wcel vf cv vh cv vg cv vi vj vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo co wcel vg cv vf cv vh cv vi vj vx cv cr wcel vy cv cr wcel vx cv
-      c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-      caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv
-      cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv
-      vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs
-      cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel w3o vh vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab crab cmpo cop csts co cstrkg wcel cnx cbs cfv vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cop cnx cds cfv vi vj vx cv cr wcel vy cv cr wcel
-      vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab
-      vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co
-      c9 clt wbr w3a vx vy copab c9 vi cv c1st cfv vj cv c1st cfv cmul co vi
-      cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co c2 cexp co c9 vi cv
-      c1st cfv vi cv c1st cfv cmul co vi cv c2nd cfv vi cv c2nd cfv cmul co
-      caddc co cmin co c9 vj cv c1st cfv vj cv c1st cfv cmul co vj cv c2nd
-      cfv vj cv c2nd cfv cmul co caddc co cmin co cmul co cdiv co cmpo cop
-      cnx citv cfv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr
+      cfv cmul co caddc co cmin co c9 vj cv c1st cfv vj cv c1st cfv cmul co vj
+      cv c2nd cfv vj cv c2nd cfv cmul co caddc co cmin co cmul co cdiv co cmpo
+      cop cnx citv cfv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy
+      cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr
       wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
       copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
       w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co
@@ -266,137 +178,38 @@ $( The same expanded structure lies in the difference. $)
       cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx
       cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9
       clt wbr w3a vx vy copab crab cmpo cop ctp cnx clng cfv vf vg vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab vf cv csn cdif vh cv vf
-      cv vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2
-      cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel
-      vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab
-      cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-      cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co vk cv
-      c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co
-      caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab crab cmpo co wcel vf cv vh cv vg cv vi vj vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo co wcel vg cv vf cv vh cv vi vj vx cv cr wcel vy cv cr wcel vx cv
-      c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-      caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv
-      cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv
-      vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs
-      cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel w3o vh vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab crab cmpo cop csts co cstrkge wcel wn vx vy vt vf
-      vg vh vi vj vk vs ppkleing cnx cbs cfv vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab cop
-      cnx cds cfv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2
-      cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel
-      vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab
-      c9 vi cv c1st cfv vj cv c1st cfv cmul co vi cv c2nd cfv vj cv c2nd cfv
-      cmul co caddc co cmin co c2 cexp co c9 vi cv c1st cfv vi cv c1st cfv
-      cmul co vi cv c2nd cfv vi cv c2nd cfv cmul co caddc co cmin co c9 vj cv
-      c1st cfv vj cv c1st cfv cmul co vj cv c2nd cfv vj cv c2nd cfv cmul co
-      caddc co cmin co cmul co cdiv co cmpo cop cnx citv cfv vi vj vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo cop ctp cnx clng cfv vf vg vx cv cr wcel vy cv cr wcel vx cv c2
-      cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vf cv csn cdif vh cv vf cv vg cv vi vj vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo co wcel vf cv vh cv vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv
-      c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-      caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv
-      cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv
-      vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs
-      cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
-      co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel vg cv vf cv vh
-      cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv
+      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr
+      w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2
+      cexp co caddc co c9 clt wbr w3a vx vy copab vf cv csn cdif vh cv vf cv
+      vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp
+      co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv
       c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs
       cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi
-      cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st
-      cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co
-      caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr
-      wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab crab cmpo co wcel w3o vh vx cv cr wcel vy cv cr
-      wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
-      copab crab cmpo cop csts co cstrkge vx vy vt vf vg vh vi vj vk vs
-      ppkleinnot neli cnx cbs cfv vx cv cr wcel vy cv cr wcel vx cv c2 cexp
-      co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab cop cnx cds cfv
-      vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv
-      c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab c9 vi
-      cv c1st cfv vj cv c1st cfv cmul co vi cv c2nd cfv vj cv c2nd cfv cmul
-      co caddc co cmin co c2 cexp co c9 vi cv c1st cfv vi cv c1st cfv cmul co
-      vi cv c2nd cfv vi cv c2nd cfv cmul co caddc co cmin co c9 vj cv c1st
-      cfv vj cv c1st cfv cmul co vj cv c2nd cfv vj cv c2nd cfv cmul co caddc
-      co cmin co cmul co cdiv co cmpo cop cnx citv cfv vi vj vx cv cr wcel vy
-      cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx
-      vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
-      caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr
-      vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj
-      cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv
-      cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa
-      vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co
-      vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab cmpo cop ctp
-      cnx clng cfv vf vg vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr
-      wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
-      copab vf cv csn cdif vh cv vf cv vg cv vi vj vx cv cr wcel vy cv cr
+      cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv
+      wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co
+      vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv
+      cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
+      copab crab cmpo co wcel vf cv vh cv vg cv vi vj vx cv cr wcel vy cv cr
       wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
       copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co
       caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt cv cle wbr
       vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul co vt cv vj
       cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi cv c2nd cfv
       cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd cfv wceq wa wa
-      vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co
-      vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel
-      vf cv vh cv vg cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy
-      cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv
-      cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
+      vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy
+      cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab cmpo co wcel vg
+      cv vf cv vh cv vi vj vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
+      c2 cexp co caddc co c9 clt wbr w3a vx vy copab vx cv cr wcel vy cv cr
+      wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
       copab cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
       w3a vs cv vi cv c1st cfv cmul co vt cv vj cv c1st cfv cmul co caddc co
       vk cv c1st cfv wceq vs cv vi cv c2nd cfv cmul co vt cv vj cv c2nd cfv
       cmul co caddc co vk cv c2nd cfv wceq wa wa vt cr wrex vs cr wrex vk vx
       cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9
-      clt wbr w3a vx vy copab crab cmpo co wcel vg cv vf cv vh cv vi vj vx cv
-      cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt
-      wbr w3a vx vy copab vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab cc0 vs cv cle wbr cc0 vt
-      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv vi cv c1st cfv cmul
-      co vt cv vj cv c1st cfv cmul co caddc co vk cv c1st cfv wceq vs cv vi
-      cv c2nd cfv cmul co vt cv vj cv c2nd cfv cmul co caddc co vk cv c2nd
-      cfv wceq wa wa vt cr wrex vs cr wrex vk vx cv cr wcel vy cv cr wcel vx
-      cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab
-      cmpo co wcel w3o vh vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv
-      c2 cexp co caddc co c9 clt wbr w3a vx vy copab crab cmpo cop csts co
-      cstrkg cstrkge eldif mpbir2an $.
+      clt wbr w3a vx vy copab crab cmpo co wcel w3o vh vx cv cr wcel vy cv cr
+      wcel vx cv c2 cexp co vy cv c2 cexp co caddc co c9 clt wbr w3a vx vy
+      copab crab cmpo cop csts co cstrkg cstrkge vx vy vt vf vg vh vi vj vk vs
+      ppkleing vx vy vt vf vg vh vi vj vk vs ppkleinnot ppdifmem $.
 $( A neutral Tarski geometry violating the Euclidean axiom exists. $)
   ppnegative $p |- ( TarskiG \ TarskiGE ) =/= (/) $=
     cnx cbs cfv vx cv cr wcel vy cv cr wcel vx cv c2 cexp co vy cv c2 cexp co

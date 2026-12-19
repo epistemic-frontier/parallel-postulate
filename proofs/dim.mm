@@ -5,74 +5,68 @@
     ppmdimxyv $p |- -. E. s e. RR E. t e. RR ( ( 0 <_ s /\ 0 <_ t /\ ( s + t )
       = 1 ) /\ ( ( ( s x. -u 2 ) + ( t x. 2 ) ) = 2 /\ ( ( s x. -u 2 ) + ( t x.
       -u 2 ) ) = 2 ) ) $=
+    cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv
+      c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co
+      vt cv c2 cneg cmul co caddc co c2 wceq wa wa vt cr wrex vs cr wrex c2 c2
+      cneg wceq c2 c2 cneg c2 cn wcel c2 c2 cneg wne 2nn c2 nnneneg ax-mp neii
       cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
-        co vt cv c2 cneg cmul co caddc co c2 wceq wa wa vt cr wrex vs cr wrex
-        c2 c2 cneg wceq c2 c2 cneg c2 cn wcel c2 c2 cneg wne 2nn c2 nnneneg
-        ax-mp neii cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
-        c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa c2 c2 cneg
-        wceq vs vt cr cr vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
-        vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt
-        cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul
-        co caddc co c2 wceq wa wa c2 c2 cneg wceq vs cv cr wcel vt cv cr wcel
-        wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-        vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg
-        cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa vs cv c2 cneg
-        cmul co vt cv c2 cneg cmul co caddc co c2 c2 cneg vs cv cr wcel vt cv
-        cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
-        c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa vs cv
-        c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co
-        vt cv c2 cneg cmul co caddc co c2 wceq vs cv cr wcel vt cv cr wcel wa
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
-        co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa cc0 vs cv cle wbr
-        cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul
-        co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2
-        cneg cmul co caddc co c2 wceq wa vs cv cr wcel vt cv cr wcel wa cc0 vs
-        cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2
-        cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt
-        cv c2 cneg cmul co caddc co c2 wceq wa wa simpr simprd simprd vs cv cr
-        wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-        caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2
-        wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa
-        wa c2 cneg vs cv vt cv vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr
-        cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul
-        co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2
-        cneg cmul co caddc co c2 wceq wa wa wa c2 vs cv cr wcel vt cv cr wcel
-        wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-        vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg
-        cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa 2cnd negcld vs
-        cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
-        vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc
-        co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq
-        wa wa wa vs cv vs cv cr wcel vt cv cr wcel wa vs cv cr wcel cc0 vs cv
-        cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2
-        cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt
-        cv c2 cneg cmul co caddc co c2 wceq wa wa vs cv cr wcel vt cv cr wcel
-        simpl adantr recnd vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
-        vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt
-        cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul
-        co caddc co c2 wceq wa wa wa vt cv vs cv cr wcel vt cv cr wcel wa vt cv
-        cr wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
-        c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa vs cv cr
-        wcel vt cv cr wcel simpr adantr recnd vs cv cr wcel vt cv cr wcel wa
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
-        co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa cc0 vs cv cle wbr
-        cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq vs cv cr wcel vt cv cr
-        wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
-        c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa cc0 vs
-        cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2
-        cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt
-        cv c2 cneg cmul co caddc co c2 wceq wa vs cv cr wcel vt cv cr wcel wa
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
-        co vt cv c2 cneg cmul co caddc co c2 wceq wa wa simpr simpld simp3d
-        pprayconst eqtr3d ex rexlimivv mto $.
+      cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
+      co vt cv c2 cneg cmul co caddc co c2 wceq wa wa c2 c2 cneg wceq vs vt cr
+      cr vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs
+      cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co
+      caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2
+      wceq wa wa c2 c2 cneg wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle
+      wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg
+      cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2
+      cneg cmul co caddc co c2 wceq wa wa wa vs cv c2 cneg cmul co vt cv c2
+      cneg cmul co caddc co c2 c2 cneg vs cv cr wcel vt cv cr wcel wa cc0 vs
+      cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2
+      cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt
+      cv c2 cneg cmul co caddc co c2 wceq wa wa wa cc0 vs cv cle wbr cc0 vt cv
+      cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2
+      cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co
+      caddc co c2 wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt
+      cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv
+      c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co
+      caddc co c2 wceq wa wa simpr simprrd vs cv cr wcel vt cv cr wcel wa cc0
+      vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv
+      c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co
+      vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa c2 cneg vs cv vt cv vs
+      cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt
+      cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co
+      c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa
+      wa wa c2 vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle
+      wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul
+      co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co
+      c2 wceq wa wa wa 2cnd negcld vs cv cr wcel vt cv cr wcel wa cc0 vs cv
+      cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg
+      cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2
+      cneg cmul co caddc co c2 wceq wa wa wa vs cv vs cv cr wcel vt cv cr wcel
+      wa vs cv cr wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc
+      co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq
+      vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa vs cv
+      cr wcel vt cv cr wcel simpl adantr recnd vs cv cr wcel vt cv cr wcel wa
+      cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
+      cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
+      co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa vt cv vs cv cr wcel
+      vt cv cr wcel wa vt cv cr wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
+      vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc
+      co c2 wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq
+      wa wa vs cv cr wcel vt cv cr wcel simpr adantr recnd vs cv cr wcel vt cv
+      cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
+      wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
+      c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa cc0 vs
+      cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq vs cv cr wcel
+      vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc
+      co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq
+      vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa wa
+      cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
+      cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
+      co vt cv c2 cneg cmul co caddc co c2 wceq wa vs cv cr wcel vt cv cr wcel
+      wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
+      vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg
+      cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa simpr simpld simp3d
+      pprayconst eqtr3d ex rexlimivv mto $.
   $}
 
   ${
@@ -82,71 +76,65 @@
     ppmdimvyx $p |- -. E. s e. RR E. t e. RR ( ( 0 <_ s /\ 0 <_ t /\ ( s + t )
       = 1 ) /\ ( ( ( s x. 2 ) + ( t x. 2 ) ) = -u 2 /\ ( ( s x. 2 ) + ( t x. -u
       2 ) ) = -u 2 ) ) $=
+    cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv
+      c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv
+      c2 cneg cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex c2 c2
+      cneg wceq c2 c2 cneg c2 cn wcel c2 c2 cneg wne 2nn c2 nnneneg ax-mp neii
       cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co
-        vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex
-        c2 c2 cneg wceq c2 c2 cneg c2 cn wcel c2 c2 cneg wne 2nn c2 nnneneg
-        ax-mp neii cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv
-        c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa c2 c2 cneg
-        wceq vs vt cr cr vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
-        vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv
-        c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co
-        caddc co c2 cneg wceq wa wa c2 c2 cneg wceq vs cv cr wcel vt cv cr wcel
-        wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-        vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul
-        co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa vs cv c2 cmul
-        co vt cv c2 cmul co caddc co c2 c2 cneg vs cv cr wcel vt cv cr wcel wa
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co
-        vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa c2 vs cv vt cv vs
-        cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
-        vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co
-        c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg
-        wceq wa wa wa 2cnd vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
-        vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv
-        c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co
-        caddc co c2 cneg wceq wa wa wa vs cv vs cv cr wcel vt cv cr wcel wa vs
-        cv cr wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv
-        c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa vs cv cr
-        wcel vt cv cr wcel simpl adantr recnd vs cv cr wcel vt cv cr wcel wa
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co
-        vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa vt cv vs cv cr
-        wcel vt cv cr wcel wa vt cv cr wcel cc0 vs cv cle wbr cc0 vt cv cle wbr
-        vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co
-        caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co
-        c2 cneg wceq wa wa vs cv cr wcel vt cv cr wcel simpr adantr recnd vs cv
-        cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt
-        cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2
-        cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq
-        wa wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
-        wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr
-        vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co
-        caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co
-        c2 cneg wceq wa wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-        caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg
-        wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa vs
-        cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
-        vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co
-        c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg
-        wceq wa wa simpr simpld simp3d pprayconst vs cv cr wcel vt cv cr wcel
-        wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-        vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul
-        co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa vs cv c2 cmul
-        co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2
-        cneg cmul co caddc co c2 cneg wceq vs cv cr wcel vt cv cr wcel wa cc0
-        vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv
-        c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt
-        cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa cc0 vs cv cle wbr cc0
-        vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv
-        c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co
-        caddc co c2 cneg wceq wa vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle
-        wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co
-        vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg
-        cmul co caddc co c2 cneg wceq wa wa simpr simprd simpld eqtr3d ex
-        rexlimivv mto $.
+      cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt
+      cv c2 cneg cmul co caddc co c2 cneg wceq wa wa c2 c2 cneg wceq vs vt cr
+      cr vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs
+      cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co
+      c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg
+      wceq wa wa c2 c2 cneg wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle
+      wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co
+      vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg
+      cmul co caddc co c2 cneg wceq wa wa wa vs cv c2 cmul co vt cv c2 cmul co
+      caddc co c2 c2 cneg vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
+      vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2
+      cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co
+      caddc co c2 cneg wceq wa wa wa c2 vs cv vt cv vs cv cr wcel vt cv cr
+      wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
+      w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2
+      cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa 2cnd vs cv
+      cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
+      caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg
+      wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa
+      wa vs cv vs cv cr wcel vt cv cr wcel wa vs cv cr wcel cc0 vs cv cle wbr
+      cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt
+      cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul
+      co caddc co c2 cneg wceq wa wa vs cv cr wcel vt cv cr wcel simpl adantr
+      recnd vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr
+      vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc
+      co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg
+      wceq wa wa wa vt cv vs cv cr wcel vt cv cr wcel wa vt cv cr wcel cc0 vs
+      cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2
+      cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2
+      cneg cmul co caddc co c2 cneg wceq wa wa vs cv cr wcel vt cv cr wcel
+      simpr adantr recnd vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0
+      vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2
+      cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co
+      caddc co c2 cneg wceq wa wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
+      vt cv caddc co c1 wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr
+      cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt
+      cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul
+      co caddc co c2 cneg wceq wa wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs
+      cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co
+      c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg
+      wceq wa vs cv cr wcel vt cv cr wcel wa cc0 vs cv cle wbr cc0 vt cv cle
+      wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co
+      caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2
+      cneg wceq wa wa simpr simpld simp3d pprayconst vs cv cr wcel vt cv cr
+      wcel wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
+      w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2
+      cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa wa cc0 vs cv
+      cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul
+      co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg
+      cmul co caddc co c2 cneg wceq vs cv cr wcel vt cv cr wcel wa cc0 vs cv
+      cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul
+      co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg
+      cmul co caddc co c2 cneg wceq wa wa simpr simprld eqtr3d ex rexlimivv
+      mto $.
   $}
 
   ${
@@ -202,94 +190,61 @@
     ppmtriangle $p |- -. ( <. 2 , 2 >. e. ( <. -u 2 , -u 2 >. I <. 2 , -u 2 >.
       ) \/ <. -u 2 , -u 2 >. e. ( <. 2 , 2 >. I <. 2 , -u 2 >. ) \/ <. 2 , -u 2
       >. e. ( <. -u 2 , -u 2 >. I <. 2 , 2 >. ) ) $=
-      c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop cI co wcel c2 cneg c2 cneg
-        cop c2 c2 cop c2 c2 cneg cop cI co wcel c2 c2 cneg cop c2 cneg c2 cneg
-        cop c2 c2 cop cI co wcel w3o wn c2 c2 cop c2 cneg c2 cneg cop c2 c2
-        cneg cop cI co wcel wn c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg cop cI
-        co wcel wn c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co wcel wn
-        w3a c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop cI co wcel wn c2 cneg
-        c2 cneg cop c2 c2 cop c2 c2 cneg cop cI co wcel wn c2 c2 cneg cop c2
-        cneg c2 cneg cop c2 c2 cop cI co wcel wn c2 c2 cop c2 cneg c2 cneg cop
-        c2 c2 cneg cop cI co wcel wn wtru c2 c2 cop c2 cneg c2 cneg cop c2 c2
-        cneg cop cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-        caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2
-        wceq vs cv c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa
-        vt cr wrex vs cr wrex vt vs ppmdimxyv wtru c2 c2 cop c2 cneg c2 cneg
-        cop c2 c2 cneg cop cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
-        vt cv caddc co c1 wceq w3a vs cv c2 cneg c2 cneg cop c1st cfv cmul co
-        vt cv c2 c2 cneg cop c1st cfv cmul co caddc co c2 c2 cop c1st cfv wceq
-        vs cv c2 cneg c2 cneg cop c2nd cfv cmul co vt cv c2 c2 cneg cop c2nd
-        cfv cmul co caddc co c2 c2 cop c2nd cfv wceq wa wa vt cr wrex vs cr
-        wrex cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-        w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2
-        cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa vt cr wrex vs
-        cr wrex wtru vt cP vi vj vk cI c2 cneg c2 cneg cop c2 c2 cneg cop c2 c2
-        cop vs ppmtriangle.i c2 cneg c2 cneg cop cP wcel wtru vx vy cP
-        ppmtriangle.p ppdiskpx a1i c2 c2 cneg cop cP wcel wtru vx vy cP
-        ppmtriangle.p ppdiskpy a1i c2 c2 cop cP wcel wtru vx vy cP
-        ppmtriangle.p ppdiskpv a1i cP cvv wcel wtru vx vy cP ppmtriangle.p
-        ppdiskex a1i ppitv wtru vt c2 cneg c2 cneg cop c1st cfv c2 c2 cneg cop
-        c1st cfv c2 c2 cop c1st cfv c2 cneg c2 cneg cop c2nd cfv c2 c2 cneg cop
-        c2nd cfv c2 c2 cop c2nd cfv c2 cneg c2 c2 c2 cneg c2 cneg c2 vs c2 cneg
-        c2 cneg cop c1st cfv c2 cneg wceq wtru ppdiskx1 a1i c2 c2 cneg cop c1st
-        cfv c2 wceq wtru ppdisky1 a1i c2 c2 cop c1st cfv c2 wceq wtru ppdiskv1
-        a1i c2 cneg c2 cneg cop c2nd cfv c2 cneg wceq wtru ppdiskx2 a1i c2 c2
-        cneg cop c2nd cfv c2 cneg wceq wtru ppdisky2 a1i c2 c2 cop c2nd cfv c2
-        wceq wtru ppdiskv2 a1i ppcoeq bitrd mtbiri mptru c2 cneg c2 cneg cop c2
-        c2 cop c2 c2 cneg cop cI co wcel wn wtru c2 cneg c2 cneg cop c2 c2 cop
-        c2 c2 cneg cop cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt
-        cv caddc co c1 wceq w3a vs cv c2 cmul co vt cv c2 cmul co caddc co c2
-        cneg wceq vs cv c2 cmul co vt cv c2 cneg cmul co caddc co c2 cneg wceq
-        wa wa vt cr wrex vs cr wrex vt vs ppmdimvyx wtru c2 cneg c2 cneg cop c2
-        c2 cop c2 c2 cneg cop cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs
-        cv vt cv caddc co c1 wceq w3a vs cv c2 c2 cop c1st cfv cmul co vt cv c2
-        c2 cneg cop c1st cfv cmul co caddc co c2 cneg c2 cneg cop c1st cfv wceq
-        vs cv c2 c2 cop c2nd cfv cmul co vt cv c2 c2 cneg cop c2nd cfv cmul co
-        caddc co c2 cneg c2 cneg cop c2nd cfv wceq wa wa vt cr wrex vs cr wrex
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cmul co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co
-        vt cv c2 cneg cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex
-        wtru vt cP vi vj vk cI c2 c2 cop c2 c2 cneg cop c2 cneg c2 cneg cop vs
-        ppmtriangle.i c2 c2 cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpv
-        a1i c2 c2 cneg cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpy a1i c2
-        cneg c2 cneg cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpx a1i cP
-        cvv wcel wtru vx vy cP ppmtriangle.p ppdiskex a1i ppitv wtru vt c2 c2
-        cop c1st cfv c2 c2 cneg cop c1st cfv c2 cneg c2 cneg cop c1st cfv c2 c2
-        cop c2nd cfv c2 c2 cneg cop c2nd cfv c2 cneg c2 cneg cop c2nd cfv c2 c2
-        c2 cneg c2 c2 cneg c2 cneg vs c2 c2 cop c1st cfv c2 wceq wtru ppdiskv1
-        a1i c2 c2 cneg cop c1st cfv c2 wceq wtru ppdisky1 a1i c2 cneg c2 cneg
-        cop c1st cfv c2 cneg wceq wtru ppdiskx1 a1i c2 c2 cop c2nd cfv c2 wceq
-        wtru ppdiskv2 a1i c2 c2 cneg cop c2nd cfv c2 cneg wceq wtru ppdisky2
-        a1i c2 cneg c2 cneg cop c2nd cfv c2 cneg wceq wtru ppdiskx2 a1i ppcoeq
-        bitrd mtbiri mptru c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co
-        wcel wn wtru c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co wcel
-        cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs
-        cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul
-        co vt cv c2 cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex
-        vt vs ppmdimxvy wtru c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co
-        wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-        w3a vs cv c2 cneg c2 cneg cop c1st cfv cmul co vt cv c2 c2 cop c1st cfv
-        cmul co caddc co c2 c2 cneg cop c1st cfv wceq vs cv c2 cneg c2 cneg cop
-        c2nd cfv cmul co vt cv c2 c2 cop c2nd cfv cmul co caddc co c2 c2 cneg
-        cop c2nd cfv wceq wa wa vt cr wrex vs cr wrex cc0 vs cv cle wbr cc0 vt
-        cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv
-        c2 cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cmul co
-        caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex wtru vt cP vi vj vk
-        cI c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg cop vs ppmtriangle.i c2
-        cneg c2 cneg cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpx a1i c2 c2
-        cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpv a1i c2 c2 cneg cop cP
-        wcel wtru vx vy cP ppmtriangle.p ppdiskpy a1i cP cvv wcel wtru vx vy cP
-        ppmtriangle.p ppdiskex a1i ppitv wtru vt c2 cneg c2 cneg cop c1st cfv
-        c2 c2 cop c1st cfv c2 c2 cneg cop c1st cfv c2 cneg c2 cneg cop c2nd cfv
-        c2 c2 cop c2nd cfv c2 c2 cneg cop c2nd cfv c2 cneg c2 c2 c2 cneg c2 c2
-        cneg vs c2 cneg c2 cneg cop c1st cfv c2 cneg wceq wtru ppdiskx1 a1i c2
-        c2 cop c1st cfv c2 wceq wtru ppdiskv1 a1i c2 c2 cneg cop c1st cfv c2
-        wceq wtru ppdisky1 a1i c2 cneg c2 cneg cop c2nd cfv c2 cneg wceq wtru
-        ppdiskx2 a1i c2 c2 cop c2nd cfv c2 wceq wtru ppdiskv2 a1i c2 c2 cneg
-        cop c2nd cfv c2 cneg wceq wtru ppdisky2 a1i ppcoeq bitrd mtbiri mptru
-        3pm3.2i c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop cI co wcel c2 cneg
-        c2 cneg cop c2 c2 cop c2 c2 cneg cop cI co wcel c2 c2 cneg cop c2 cneg
-        c2 cneg cop c2 c2 cop cI co wcel 3ioran mpbir $.
+    c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop cI co wcel c2 cneg c2 cneg
+      cop c2 c2 cop c2 c2 cneg cop cI co wcel c2 c2 cneg cop c2 cneg c2 cneg
+      cop c2 c2 cop cI co wcel w3o wn c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg
+      cop cI co wcel wn c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg cop cI co
+      wcel wn c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co wcel wn w3a
+      c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop cI co wcel wn c2 cneg c2
+      cneg cop c2 c2 cop c2 c2 cneg cop cI co wcel wn c2 c2 cneg cop c2 cneg
+      c2 cneg cop c2 c2 cop cI co wcel wn c2 c2 cop c2 cneg c2 cneg cop c2 c2
+      cneg cop cI co wcel wn wtru c2 c2 cop c2 cneg c2 cneg cop c2 c2 cneg cop
+      cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
+      wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2 wceq vs cv
+      c2 cneg cmul co vt cv c2 cneg cmul co caddc co c2 wceq wa wa vt cr wrex
+      vs cr wrex vt vs ppmdimxyv wtru vs vt vi vj vk c2 c2 c2 cneg c2 cneg cop
+      c2 c2 cneg cop cI c2 cneg c2 c2 cneg c2 cneg cP ppmtriangle.i c2 cneg c2
+      cneg cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpx a1i c2 c2 cneg cop
+      cP wcel wtru vx vy cP ppmtriangle.p ppdiskpy a1i c2 c2 cop cP wcel wtru
+      vx vy cP ppmtriangle.p ppdiskpv a1i cP cvv wcel wtru vx vy cP
+      ppmtriangle.p ppdiskex a1i c2 cneg c2 cneg cop c1st cfv c2 cneg wceq
+      wtru ppdiskx1 a1i c2 c2 cneg cop c1st cfv c2 wceq wtru ppdisky1 a1i c2
+      c2 cop c1st cfv c2 wceq wtru ppdiskv1 a1i c2 cneg c2 cneg cop c2nd cfv
+      c2 cneg wceq wtru ppdiskx2 a1i c2 c2 cneg cop c2nd cfv c2 cneg wceq wtru
+      ppdisky2 a1i c2 c2 cop c2nd cfv c2 wceq wtru ppdiskv2 a1i ppitvpair
+      mtbiri mptru c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg cop cI co wcel wn
+      wtru c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg cop cI co wcel cc0 vs cv
+      cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cmul
+      co vt cv c2 cmul co caddc co c2 cneg wceq vs cv c2 cmul co vt cv c2 cneg
+      cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex vt vs
+      ppmdimvyx wtru vs vt vi vj vk c2 cneg c2 cneg c2 c2 cop c2 c2 cneg cop
+      cI c2 c2 c2 c2 cneg cP ppmtriangle.i c2 c2 cop cP wcel wtru vx vy cP
+      ppmtriangle.p ppdiskpv a1i c2 c2 cneg cop cP wcel wtru vx vy cP
+      ppmtriangle.p ppdiskpy a1i c2 cneg c2 cneg cop cP wcel wtru vx vy cP
+      ppmtriangle.p ppdiskpx a1i cP cvv wcel wtru vx vy cP ppmtriangle.p
+      ppdiskex a1i c2 c2 cop c1st cfv c2 wceq wtru ppdiskv1 a1i c2 c2 cneg cop
+      c1st cfv c2 wceq wtru ppdisky1 a1i c2 cneg c2 cneg cop c1st cfv c2 cneg
+      wceq wtru ppdiskx1 a1i c2 c2 cop c2nd cfv c2 wceq wtru ppdiskv2 a1i c2
+      c2 cneg cop c2nd cfv c2 cneg wceq wtru ppdisky2 a1i c2 cneg c2 cneg cop
+      c2nd cfv c2 cneg wceq wtru ppdiskx2 a1i ppitvpair mtbiri mptru c2 c2
+      cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co wcel wn wtru c2 c2 cneg cop
+      c2 cneg c2 cneg cop c2 c2 cop cI co wcel cc0 vs cv cle wbr cc0 vt cv cle
+      wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv c2 cmul
+      co caddc co c2 wceq vs cv c2 cneg cmul co vt cv c2 cmul co caddc co c2
+      cneg wceq wa wa vt cr wrex vs cr wrex vt vs ppmdimxvy wtru vs vt vi vj
+      vk c2 c2 cneg c2 cneg c2 cneg cop c2 c2 cop cI c2 cneg c2 c2 cneg c2 cP
+      ppmtriangle.i c2 cneg c2 cneg cop cP wcel wtru vx vy cP ppmtriangle.p
+      ppdiskpx a1i c2 c2 cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpv a1i
+      c2 c2 cneg cop cP wcel wtru vx vy cP ppmtriangle.p ppdiskpy a1i cP cvv
+      wcel wtru vx vy cP ppmtriangle.p ppdiskex a1i c2 cneg c2 cneg cop c1st
+      cfv c2 cneg wceq wtru ppdiskx1 a1i c2 c2 cop c1st cfv c2 wceq wtru
+      ppdiskv1 a1i c2 c2 cneg cop c1st cfv c2 wceq wtru ppdisky1 a1i c2 cneg
+      c2 cneg cop c2nd cfv c2 cneg wceq wtru ppdiskx2 a1i c2 c2 cop c2nd cfv
+      c2 wceq wtru ppdiskv2 a1i c2 c2 cneg cop c2nd cfv c2 cneg wceq wtru
+      ppdisky2 a1i ppitvpair mtbiri mptru 3pm3.2i c2 c2 cop c2 cneg c2 cneg
+      cop c2 c2 cneg cop cI co wcel c2 cneg c2 cneg cop c2 c2 cop c2 c2 cneg
+      cop cI co wcel c2 c2 cneg cop c2 cneg c2 cneg cop c2 c2 cop cI co wcel
+      3ioran mpbir $.
   $}
 
   ${

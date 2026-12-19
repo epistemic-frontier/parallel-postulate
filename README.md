@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[**`ppnegative`**](proofs/total.mm#L401) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
+[**`ppnegative`**](proofs/total.mm#L214) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
 
-[`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L453) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).
+[`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L266) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).
 
-**Scope.** The two models establish model-theoretic independence in the [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm). No separate proof calculus or syntactic unprovability claim is formalized. `df-trkg` omits both dimension axioms. [`ppkleinld`](proofs/dim.mm#L374) proves the lower bound A8 (`TarskiGDim>= 2`) for the disk. The upper bound A9 remains outside the formalization.
+**Scope.** The two models establish model-theoretic independence in the [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm). No separate proof calculus or syntactic unprovability claim is formalized. `df-trkg` omits both dimension axioms. [`ppkleinld`](proofs/dim.mm#L329) proves the lower bound A8 (`TarskiGDim>= 2`) for the disk. The upper bound A9 remains outside the formalization.
 
 ## Mathematical Highlights
 
@@ -21,21 +21,23 @@ $$
 ## Why This Proof Path?
 
 1. **Why a real disk?** A10 holds vacuously for a point and by order on a line. Given two distinct points, segment construction (A4) lets us repeatedly copy a nondegenerate segment beyond an endpoint. The resulting intervals from a fixed origin are [nested](https://us.metamath.org/mpeuni/tgbtwnexch.html) and [strictly increasing](https://us.metamath.org/mpeuni/tgbtwnswapid.html), ruling out finite countermodels. A nonstandard coordinate field with gaps would violate A11.
-2. **Why Klein coordinates?** Poincaré geodesics generally follow circular arcs. The Klein disk inherits [whole Euclidean segments](proofs/seg.mm#L268-L269). Convexity keeps the [Pasch intersection](proofs/paschfinal.mm#L130) (A7) inside the disk. For A11, a separator for two nonempty sets lies on a segment joining them, hence inside the disk as well.
+2. **Why Klein coordinates?** Poincaré geodesics generally follow circular arcs. The Klein disk inherits [whole Euclidean segments](proofs/seg.mm#L268-L269). Convexity keeps the [Pasch intersection](proofs/paschfinal.mm#L147) (A7) inside the disk. For A11, a separator for two nonempty sets lies on a segment joining them, hence inside the disk as well.
 3. **Why five points?** [`df-trkge`](https://us.metamath.org/mpeuni/df-trkge.html) asks for two endpoints. Excluding every such pair directly avoids defining parallelism and deriving Playfair’s axiom from A10.
 
 ## Reviewer's Map & Scope
 
-**Machine verification.** The reference verifier [`metamath-exe`](sources.json) checked all 363 new theorems (136,958 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
+**Machine verification.** The reference verifier [`metamath-exe`](sources.json) checked all 381 new theorems (117,844 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
 
-**Mathematical review.** Most of the proof establishes neutrality. In particular, [A4](docs/proof.md#a4-constructs-the-extension) constructs an extension inside the bounded disk and [A5](docs/proof.md#a5-recovers-the-same-two-coefficients) recovers the same coefficients from congruences. Each count below includes the named theorem and its distinct project dependencies. The two groups share 3,411 tokens.
+**Proof sharing.** All 363 previous theorem statements and their mandatory frames are preserved. The six handoff proofs retain their original RPN tokens. The 18 new lemmas include `ppwall` for the separating inequality and `ppmeet` for the common Pasch witness. In `ppdifmem`, the proof of neutral membership is used once after logical expansion. The three intersections in `ppmassemble` use `ppinmem`. The existing distinct-variable conditions in `ppma4` admit `rgen2`, so its proof no longer needs `ax-13`. This local saving does not remove the axiom from `ppindep`. Both `ppsepno` and `ppmraw` inherit changes through their dependencies.
+
+**Mathematical review.** Most of the proof establishes neutrality. In particular, [A4](docs/proof.md#a4-constructs-the-extension) constructs an extension inside the bounded disk and [A5](docs/proof.md#a5-recovers-the-same-two-coefficients) recovers the same coefficients from congruences. Each count below includes the named theorem and its distinct project dependencies. The two groups share 3,485 tokens.
 
 | Entry point | RPN tokens | What to check |
 |---|---:|---|
-| [`ppmodel`](proofs/total.mm#L6-L21) | 107,654 | Membership in `TarskiG` requires A1–A7, A11 and the line condition. A1–A5 use equality of squared normalized Lorentz pairings for hyperbolic congruence. The `dist` value on the diagonal is 1. |
-| [`ppantistruct`](proofs/klein.mm#L38-L47) | 14,210 | The carrier and affine intervals alone exclude membership in `TarskiGE`. See the [coordinate bound](proofs/arith.mm#L112-L120) and the [missing endpoints](proofs/obstruction.mm#L125-L133). |
+| [`ppmodel`](proofs/total.mm#L6-L21) | 94,745 | Membership in `TarskiG` requires A1–A7, A11 and the line condition. A1–A5 use equality of squared normalized Lorentz pairings for hyperbolic congruence. The `dist` value on the diagonal is 1. |
+| [`ppantistruct`](proofs/klein.mm#L38-L47) | 12,722 | The carrier and affine intervals alone exclude membership in `TarskiGE`. See the [coordinate bound](proofs/arith.mm#L104-L112) and the [missing endpoints](proofs/obstruction.mm#L89-L97). |
 
-If you accept the `ppmodel` interface, the 14,210 tokens for `ppantistruct` cover the [entire A10 obstruction](docs/proof.md#five-points-and-a-missing-chord). Finally, check that [`ppkleing`](proofs/total.mm#L40) and [`ppkleinnot`](proofs/klein.mm#L67) describe the same structure when [`ppkleinmem`](proofs/total.mm#L115) combines them.
+If you accept the `ppmodel` interface, the 12,722 tokens for `ppantistruct` cover the [entire A10 obstruction](docs/proof.md#five-points-and-a-missing-chord). Finally, check that [`ppkleing`](proofs/total.mm#L50) and [`ppkleinnot`](proofs/klein.mm#L67) describe the same structure when [`ppkleinmem`](proofs/total.mm#L125) combines them.
 
 | Documentation | English | 简体中文 |
 |---|---|---|
