@@ -1,6 +1,6 @@
 # 平行公设在二维中性几何中的模型分离
 
-2026-12-21 · 本地验证稿 · 终点 `pp2indep`
+[English](README.md) · [固定版本](lock.json) · [核验报告](evidence/) · [闭合定理 `pp2indep`](separation.mm#L231)
 
 **两个原有模型都满足 A8、A9。** 把中性几何限定在二维，欧氏平面仍满足 A10，半径为三的 Klein 开圆盘仍违反 A10。两个模型都保留了对所有子集量化的连续性 A11。下文中的“独立性”指这两个模型给出的语义独立性。
 
@@ -129,8 +129,24 @@ $$
 - `Witness` 用精确有理数检查六组等距输入和一组不共线对照。测试只读取两坐标共用权重的结果。一般性来自 `hcplane` 及其调用。
 - 直接路线的新增源码共 24,915 个普通 RPN 标签。ProofScaffold 0.2.1 搜索见证替换与共享子证明，最终没有替换见证，抽取 16 条共享引理后为 22,936 步。按该工具统计的逻辑步骤从 717 增至 747，故保留原稿为审读入口。优化稿也通过两个验证器。此处没有最优性主张。
 
-补丁附带的 `author.py` 读取 ProofScaffold 核验过的断言，按类型匹配前提，计算代换所需的互异条件，生成四个普通 RPN 证明模块。生成阶段可读取完整 Cayley 库。验证阶段分别按两套依赖重放，直接路线只导入其中的 11 条引理。
+[`author.py`](author.py) 读取 ProofScaffold 核验过的断言，按类型匹配前提，计算代换所需的互异条件，生成四个普通 RPN 证明模块。生成阶段可读取完整 Cayley 库。验证阶段分别按两套依赖重放，直接路线只导入其中的 11 条引理。
 
-离线包中，先运行 `bash verify.sh --quick` 作 C 全量检查，`bash verify.sh --full` 加做 ProofScaffold 重放、依赖审计、负对照和压缩链接。`--rebuild` 重新生成四个证明模块，`--optimize` 复核优化结果。直接打开随附的 `Parallel-Postulate-A9.mm` 时，工作目录内应有同包的 `set.mm`，不用预先载入。源码补丁以 [parallel-postulate c7a1f8c](https://github.com/epistemic-frontier/parallel-postulate/tree/c7a1f8cf10c6735913da14b5788339ab6c6b9969) 为基线，新增模块位于 `variants/dimension-two`。`lock.json`、`evidence` 保留固定版本、哈希、调用及验证报告。
+## 从源码重放
+
+从仓库根目录运行。使用 Python 3.11 或更高版本，按 [lock.json](lock.json) 选定源码。将 `SETMM` 设为基础库文件，`CAYLEY` 设为 Cayley 仓库根目录，`MM` 指向编译好的 Metamath C 程序。`PS21` 和 `PS10` 分别指向 ProofScaffold 0.2.1 和 0.1.0 源码根目录的绝对路径。建议在干净的 Python 环境中按顺序运行，以免误用已安装的其他版本。0.1.0 链接器给 Python 验证器的时限是 60 秒，与全库重放并行时可能超时。
+
+```sh
+v=variants/dimension-two
+python3 "$v/check.py" "$SETMM" "$CAYLEY" "$MM" --quick
+PYTHONPATH="$PS21/src" python3 "$v/author.py" "$SETMM" "$CAYLEY"
+PYTHONPATH="$PS21/src" python3 "$v/check.py" "$SETMM" "$CAYLEY" "$MM"
+PYTHONPATH="$PS21/src" python3 "$v/check.py" "$SETMM" "$CAYLEY" "$MM" --route ray
+PYTHONPATH="$PS10/src" python3 "$v/link.py" "$SETMM" "$CAYLEY" "$MM"
+db=build/dimension-two/direct/full.mm
+PYTHONPATH="$PS21/src" python3 "$v/witnesses.py" "$db"
+PYTHONPATH="$PS21/src" python3 "$v/optimization.py" "$db" "$MM"
+```
+
+`--quick` 只运行 Metamath C。去掉它会加做 ProofScaffold 重放、依赖审计和截短对照，直接路线还会检查四项有意改错的证明。`link.py` 按原包固定的 0.1.0 版本执行安装和压缩链接。输出在 `build/dimension-two/` 下，可与[核验报告](evidence/)对照。
 
 研究方向、原有五点构形与 Cayley 几何工作由苑明理提出和指导。OpenAI Codex 协助完成本次推导、形式证明、代码、文档和复核。独立验证指不同程序的机械检查，尚无新增的人类独立审稿记录。

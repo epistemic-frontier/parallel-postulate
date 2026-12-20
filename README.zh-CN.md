@@ -4,15 +4,26 @@
 
 [引用](CITATION.cff) · [署名与来源](AUTHORSHIP_AND_PROVENANCE.md) · [逐项 AI 贡献](docs/AI_ATTRIBUTION.md)
 
-[包依赖与独立紧凑证明](variants/README.md) · 七条证明由 Cayley 仓的可选应用包提供。[下游接口测试](variants/consumer/check.mm)用一步引用闭合结论。
+[**`pp2indep`**](variants/dimension-two/separation.mm#L231) 证明了平行公设 A10 在**满足完整连续性的二维中性几何**中的模型论独立性。实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证 A10 失效。欧氏平面则满足 A10。两个模型都满足维数公理 A8 和 A9。
 
-[**`ppnegative`**](proofs/total.mm#L214) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
+| 模型 | A8 · 维数下界 | A9 · 维数上界 | A10 · 平行公设 |
+|---|---|---|---|
+| 欧氏平面 | [`ppflatld`](variants/dimension-two/common.mm#L5) | [`ppflatud`](variants/dimension-two/common.mm#L853) | [成立 · `ppflatge`](proofs/flat.mm#L25) |
+| 半径为三的克莱因圆盘 | [`ppkleinld`](proofs/dim.mm#L329) | [`ppkleinud`](variants/dimension-two/klein.mm#L661) | [不成立 · `ppkleinnot`](proofs/klein.mm#L67) |
 
-[`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L266) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
+[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 对 `TarskiG` 的定义不含两条维数公理。[二维应用](variants/dimension-two/README.zh-CN.md)将这个类限制到满足 `TarskiGDim>= 2` 且不满足 `TarskiGDim>= 3` 的结构。闭合定理在这个类中分别给出 A10 的正例和反例。项目没有另行编码形式演算，也没有形式化句法上的不可证性。
 
-**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L329) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`）。[二维应用](variants/dimension-two/README.zh-CN.md)补证欧氏平面的 A8 和两个模型的 A9。闭合定理 `pp2indep` 将 A10 的模型分离限制在恰为二维的中性几何中。原有 400 条证明保持不变。
+**原有结论。** [`ppnegative`](proofs/total.mm#L214) 证明 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`，[`ppflatne`](proofs/flat.mm#L40) 给出属于 `TarskiG ∩ TarskiGE` 的见证。[`ppindep`](proofs/total.mm#L266) 合并两者，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。原有 400 条证明的完整包、[七条证明的应用包和单文件紧凑证明](variants/README.md)均保留原有接口。[下游测试](variants/consumer/check.mm)用一步引用 `ppindep`。
 
 ## 数学要点
+
+**为什么 A9 成立？** 给定相异的两点 $U,V$，到它们等距的点都在同一条直线上。在圆盘中记 $h_X=\sqrt{9-\|X\|^2}$。对 Cayley 全等判据取正平方根，得到[仿射直线方程](variants/dimension-two/klein.mm#L249)
+
+$$
+X\cdot(h_V U-h_U V)=9(h_V-h_U).
+$$
+
+若法向量为零，代入任一等距点就有 $h_U=h_V>0$，从而 $U=V$，矛盾。在欧氏平面中，[极化恒等式](variants/dimension-two/common.mm#L597)直接给出法向量 $U-V$。两个模型中，任取三个等距点，必有一点介于另两点之间，重合的情形也包括在内。[`pp2upper`](variants/dimension-two/common.mm#L132) 据此排除维数至少为三的见证。
 
 **连续性强于一阶公理模式。** [`df-trkgb`](https://us.metamath.org/mpeuni/df-trkgb.html) 中，A11 的两个集合变元都遍历点集的幂集 `~P p`。这在集合论中表达了完整的二阶戴德金连续性。[塔斯基的一阶连续性公理模式](https://www.corelab.ntua.gr/studygroup/Tarski_ElGeom.pdf)只涉及可定义的点集，因此 A11 蕴含该模式的全部实例。反过来则不成立。实代数数域上的平面满足该模式，但直线上由 $\pi$ 确定的分割没有分隔点。这里的圆盘[满足完整的 A11](proofs/dcont.mm#L26-L27)，A10 仍然失效。
 
@@ -30,7 +41,7 @@ $$
 
 ## 审阅路线与核验范围
 
-**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 400 条新增定理，共 116,317 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
+**原包核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验原包的 400 条定理，共 116,317 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
 
 **证明共享。** 保留 `0b88d88` 的 381 条定理陈述、强制条件及六份交接证明。计入 19 条新引理后，净省 1,527 步。从 `ppindep` 追溯可达 354 条证明，合计 105,286 步。
 
@@ -51,6 +62,7 @@ $$
 
 | 文档 | English | 简体中文 |
 |---|---|---|
+| 维数公理与模型分离 | [Dimension two](variants/dimension-two/README.md) | [二维证明](variants/dimension-two/README.zh-CN.md) |
 | 几何构造与定理索引 | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
 | ProofScaffold 与核验 | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
 
@@ -75,7 +87,7 @@ skfd index build parallel-postulate
 
 [pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。入口按 `proofs/order` 依次引入 61 个模块。与上游 48,618 条证明合卷后，共验证 49,018 条。 修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
 
-## 重放
+## 重放原包
 
 准备 Python 3.11 或更高版本、Git、Bash 和 C 编译器。在项目根目录执行下列命令，会下载 [sources.json](sources.json) 固定的上游版本。另附的离线验证包内已备好相应源码和根目录下的 `verify.sh`。
 
@@ -95,7 +107,17 @@ cd build
 
 按 [proofs/order](proofs/order) 的次序把证明片段接到固定数据库之后，每相邻两份文件之间加一个换行符，即得 `build/parallel.mm`。普通逆波兰式文件就是证明源码，重放无需证明搜索、智能体调用或生成器。
 
-## 压缩重放
+## 重放二维公理
+
+运行 `bash tools/replay.sh` 后，将 `CAYLEY` 设为[固定版本的 Cayley 仓库](https://github.com/epistemic-frontier/hyperbolic-cayley-model/tree/112ef47815fa313dfb0d7736d72896fa83c57c2d)的根目录。在本仓库根目录运行以下命令，用 Metamath C 核验 `pp2indep` 的直接证明。
+
+```sh
+python3 variants/dimension-two/check.py build/deps/set.mm/set.mm "$CAYLEY" build/metamath --quick
+```
+
+[直接证明](variants/dimension-two/evidence/direct.json)在原有 400 条证明上引入 11 条 Cayley 引理，新增 37 条证明。全库共验证 49,066 条，去掉全部上游个人研究区后验证 31,792 条。[正射线证明](variants/dimension-two/evidence/ray.json)使用完整的 Cayley 包，另行合卷验证 49,203 条。两个全库版本都通过 ProofScaffold 的 `mmverify` 和 Metamath C 核验，均未新增公理。两条路线的重放、源码再生成和压缩链接见 [ProofScaffold 命令](variants/dimension-two/README.zh-CN.md#从源码重放)。
+
+## 压缩重放原包
 
 在项目根目录运行 `bash tools/replay.sh --compressed`。脚本先完成原有审计，再单独检出[固定版本](sources.json)的 ProofScaffold 0.1.0。[压缩程序](tools/compress.py)只改动项目证明中 `$=` 与 `$.` 之间的内容。程序重新解码，对全部 400 条证明逐一比较逆波兰式标签和次序。原始证明与验收记录保持不变。
 

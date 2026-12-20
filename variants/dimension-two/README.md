@@ -31,7 +31,7 @@ In either case `hcplane` orders the points using a coordinate on the line. One p
 
 ## Reproduce from source
 
-Use Python 3.11 or later and the snapshots in [lock.json](lock.json). From the repository root set `SETMM` to the file, `CAYLEY` to the Cayley checkout and `MM` to the compiled Metamath executable. Set `PS21` and `PS10` to the absolute checkout roots of ProofScaffold 0.2.1 and 0.1.0 respectively. Use clean Python environments to avoid resolving a different installed distribution.
+Use Python 3.11 or later and the snapshots in [lock.json](lock.json). From the repository root set `SETMM` to the file, `CAYLEY` to the Cayley checkout and `MM` to the compiled Metamath executable. Set `PS21` and `PS10` to the absolute checkout roots of ProofScaffold 0.2.1 and 0.1.0 respectively. Use clean Python environments to avoid resolving a different installed distribution. Run the commands in sequence. The 0.1.0 linker gives its Python verifier 60 seconds, so a concurrent full replay can cause a timeout.
 
 ```sh
 v=variants/dimension-two
@@ -45,7 +45,7 @@ PYTHONPATH="$PS21/src" python3 "$v/witnesses.py" "$db"
 PYTHONPATH="$PS21/src" python3 "$v/optimization.py" "$db" "$MM"
 ```
 
-The quick check runs C Metamath. Full checks also run ProofScaffold's `mmverify`, check the exact model terms and dependencies, and replay every new proof in `ProofSession` with a truncated control. The direct run also alters four separate claims or assumptions and requires C to reject the associated proofs. Reports appear under `build/dimension-two`. The [generator](author.py) uses verified assertion frames, builds typed substitutions and computes the required disjointness conditions. It writes all four proof modules under the build directory and compares the resulting bytes with the sources. The companion archive supplies the pinned sources and a single offline replay script.
+The quick check runs C Metamath. Full checks also run ProofScaffold's `mmverify`, check the exact model terms and dependencies, and replay every new proof in `ProofSession` with a truncated control. The direct run also alters four separate claims or assumptions and requires C to reject the associated proofs. Reports appear under `build/dimension-two`. The [generator](author.py) uses verified assertion frames, builds typed substitutions and computes the required disjointness conditions. It writes all four proof modules under the build directory and compares the resulting bytes with the sources. The [lock](lock.json) records the source commits and the unit digests.
 
 | Build | Above the foundation | Full database | Before user mathboxes |
 |---|---:|---:|---:|
