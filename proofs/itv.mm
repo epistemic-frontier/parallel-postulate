@@ -1,14 +1,3 @@
-${
-  pprightpair.1 $e |- ( ph -> B = C ) $.
-  pprightpair.2 $e |- ( ph -> P = Q ) $.
-  $( Transport both right factors before applying the outer operation. $)
-  pprightpair $p |- ( ph -> ( ( A x. B ) R ( D x. P ) ) = ( ( A x. C ) R ( D
-    x. Q ) ) ) $=
-    wph cA cB cmul co cA cC cmul co cD cP cmul co cD cQ cmul co cR wph cB cC
-      cA cmul pprightpair.1 oveq2d wph cP cQ cD cmul pprightpair.2 oveq2d
-      oveq12d $.
-$}
-
   ${
     $d s t ph $.
     ppitveq.1 $e |- ( ph -> A = D ) $.
@@ -23,33 +12,11 @@ $}
       ) /\ ( ( ( s x. ( 1st ` D ) ) + ( t x. ( 1st ` E ) ) ) = ( 1st ` F ) /\
       ( ( s x. ( 2nd ` D ) ) + ( t x. ( 2nd ` E ) ) ) = ( 2nd ` F ) ) ) ) )
       $=
-    wph cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-      vs cv cA c1st cfv cmul co vt cv cB c1st cfv cmul co caddc co cC c1st cfv
-      wceq vs cv cA c2nd cfv cmul co vt cv cB c2nd cfv cmul co caddc co cC
-      c2nd cfv wceq wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv
-      caddc co c1 wceq w3a vs cv cD c1st cfv cmul co vt cv cE c1st cfv cmul co
-      caddc co cF c1st cfv wceq vs cv cD c2nd cfv cmul co vt cv cE c2nd cfv
-      cmul co caddc co cF c2nd cfv wceq wa wa vs vt cr cr wph vs cv cA c1st
-      cfv cmul co vt cv cB c1st cfv cmul co caddc co cC c1st cfv wceq vs cv cA
-      c2nd cfv cmul co vt cv cB c2nd cfv cmul co caddc co cC c2nd cfv wceq wa
-      vs cv cD c1st cfv cmul co vt cv cE c1st cfv cmul co caddc co cF c1st cfv
-      wceq vs cv cD c2nd cfv cmul co vt cv cE c2nd cfv cmul co caddc co cF
-      c2nd cfv wceq wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc
-      co c1 wceq w3a wph vs cv cA c1st cfv cmul co vt cv cB c1st cfv cmul co
-      caddc co cC c1st cfv wceq vs cv cD c1st cfv cmul co vt cv cE c1st cfv
-      cmul co caddc co cF c1st cfv wceq vs cv cA c2nd cfv cmul co vt cv cB
-      c2nd cfv cmul co caddc co cC c2nd cfv wceq vs cv cD c2nd cfv cmul co vt
-      cv cE c2nd cfv cmul co caddc co cF c2nd cfv wceq wph vs cv cA c1st cfv
-      cmul co vt cv cB c1st cfv cmul co caddc co vs cv cD c1st cfv cmul co vt
-      cv cE c1st cfv cmul co caddc co cC c1st cfv cF c1st cfv wph vs cv cA
-      c1st cfv cD c1st cfv vt cv cB c1st cfv cE c1st cfv caddc wph cA cD c1st
-      ppitveq.1 fveq2d wph cB cE c1st ppitveq.2 fveq2d pprightpair wph cC cF
-      c1st ppitveq.3 fveq2d eqeq12d wph vs cv cA c2nd cfv cmul co vt cv cB
-      c2nd cfv cmul co caddc co vs cv cD c2nd cfv cmul co vt cv cE c2nd cfv
-      cmul co caddc co cC c2nd cfv cF c2nd cfv wph vs cv cA c2nd cfv cD c2nd
-      cfv vt cv cB c2nd cfv cE c2nd cfv caddc wph cA cD c2nd ppitveq.1 fveq2d
-      wph cB cE c2nd ppitveq.2 fveq2d pprightpair wph cC cF c2nd ppitveq.3
-      fveq2d eqeq12d anbi12d anbi2d 2rexbidv $.
+      wph vt cA c1st cfv cB c1st cfv cC c1st cfv cA c2nd cfv cB c2nd cfv cC
+      c2nd cfv cD c1st cfv cE c1st cfv cF c1st cfv cD c2nd cfv cE c2nd cfv cF
+      c2nd cfv vs wph cA cD c1st ppitveq.1 fveq2d wph cB cE c1st ppitveq.2
+      fveq2d wph cC cF c1st ppitveq.3 fveq2d wph cA cD c2nd ppitveq.1 fveq2d
+      wph cB cE c2nd ppitveq.2 fveq2d wph cC cF c2nd ppitveq.3 fveq2d ppcoeq $.
   $}
 
   ${

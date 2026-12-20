@@ -569,5 +569,5 @@
       wa vb cv cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa va cv cP
       wcel wa vb cv cP wcel simpr adantr vx cv cP wcel vy cv cP wcel wa va cv
       cP wcel wa vb cv cP wcel wa vx cv vy cv wne simpr ppbuild ex ppgenpair
-      rgen2a $.
+      pprguard $.
   $}

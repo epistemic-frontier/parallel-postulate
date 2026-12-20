@@ -94,7 +94,7 @@ $( An ordered pair embeds injectively in EE at dimension 2 by listing its two re
       ppdisk1red vw cv cP wcel vx vy vw cv cP ppf1.p vw cv cP wcel id
       ppdisk2red vw cv ppfcode syl2anc rgen c1 vw cv c1st cfv cop c2 vw cv
       c2nd cfv cop cpr c1 vv cv c1st cfv cop c2 vv cv c2nd cfv cop cpr wceq
-      vw cv vv cv wceq wi vw vv cP vw cv cP wcel vv cv cP wcel wa c1 vw cv
+      vw cv vv cv wceq wi vw vv cP cP vw cv cP wcel vv cv cP wcel wa c1 vw cv
       c1st cfv cop c2 vw cv c2nd cfv cop cpr c1 vv cv c1st cfv cop c2 vv cv
       c2nd cfv cop cpr wceq vw cv vv cv wceq vw cv cP wcel vv cv cP wcel wa
       c1 vw cv c1st cfv cop c2 vw cv c2nd cfv cop cpr c1 vv cv c1st cfv cop
@@ -134,7 +134,7 @@ $( An ordered pair embeds injectively in EE at dimension 2 by listing its two re
       wceq wa vw cv ppfcode2 a1i c2 c1 vv cv c1st cfv cop c2 vv cv c2nd cfv
       cop cpr cfv vv cv c2nd cfv wceq vw cv cP wcel vv cv cP wcel wa c1 vw cv
       c1st cfv cop c2 vw cv c2nd cfv cop cpr c1 vv cv c1st cfv cop c2 vv cv
-      c2nd cfv cop cpr wceq wa vv cv ppfcode2 a1i 3eqtr3d ppdiskeqd ex rgen2a
+      c2nd cfv cop cpr wceq wa vv cv ppfcode2 a1i 3eqtr3d ppdiskeqd ex rgen2
       pm3.2i vw vv cP c2 cee cfv c1 vw cv c1st cfv cop c2 vw cv c2nd cfv cop
       cpr c1 vv cv c1st cfv cop c2 vv cv c2nd cfv cop cpr cF ppf1.f vw cv vv
       cv wceq c1 vw cv c1st cfv cop c1 vv cv c1st cfv cop c2 vw cv c2nd cfv

@@ -111,7 +111,7 @@ $( The two affine expressions for the intersection agree in each coordinate. $)
       cmin co cT cmul co cZ cmul co caddc wph cQ cX cmul co cR cY cmul co wph
       cQ cX wph cQ wph cQ ppaschcoord.15 ppunitre recnd wph cX ppaschcoord.1
       recnd mulcld wph cR cY wph cR wph cR ppaschcoord.14 ppunitre recnd wph
-      cY ppaschcoord.2 recnd mulcld addcomd oveq1d wph cR cY cmul co cQ cX
+      cY ppaschcoord.2 recnd mulcld ppaddswap oveq1d wph cR cY cmul co cQ cX
       cmul co c1 cR cmin co cT cmul co cZ cmul co wph cR cY wph cR wph cR
       ppaschcoord.14 ppunitre recnd wph cY ppaschcoord.2 recnd mulcld wph cQ
       cX wph cQ wph cQ ppaschcoord.15 ppunitre recnd wph cX ppaschcoord.1

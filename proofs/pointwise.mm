@@ -11,11 +11,10 @@
   ${
     $d a b ph $.  $d b P $.
     ppnex2.1 $e |- ( ( ph /\ a e. P /\ b e. P ) -> -. ps ) $.
-    $( Quantify a pointwise contradiction over two candidate endpoints. $)
+    $( Discharge b first and then a by restricted existential negation. $)
     ppnex2 $p |- ( ph -> -. E. a e. P E. b e. P ps ) $=
-      wph wps wn vb cP wral va cP wral wps vb cP wrex va cP wrex wn
-      wph wps wn va vb cP cP wph va cv cP wcel vb cv cP wcel wps wn
-      ppnex2.1 3expb ralrimivva wps va vb cP cP ralnex2 sylib $.
+      wph wps vb cP wrex va cP wph va cv cP wcel wa wps vb cP wph va cv cP wcel
+      vb cv cP wcel wps wn ppnex2.1 3expa nrexdv nrexdv $.
   $}
 
   ${

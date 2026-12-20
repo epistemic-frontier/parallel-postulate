@@ -1,8 +1,8 @@
 {
-  "added": 381,
+  "added": 400,
   "added_axioms": 0,
-  "artifact_sha256": "1867d1f8a1dc0770499b493ce33b213238f1277ffec12e15112f5e3512413454",
-  "bytes": 53051868,
+  "artifact_sha256": "fcd48a34e27ddfaba7f86da170ce410b0838d486886826fb674fab5ca5b53a64",
+  "bytes": 53050789,
   "endpoints": {
     "ppflatne": {
       "ax_labels": [
@@ -110,7 +110,7 @@
       "axiom_and_definition_count": 358,
       "disjoint": [],
       "hypotheses": [],
-      "project_proofs_including_self": 338,
+      "project_proofs_including_self": 354,
       "statement": "|- ( ( TarskiG i^i TarskiGE ) =/= (/) /\\ ( TarskiG \\ TarskiGE ) =/= (/) )"
     },
     "ppnegative": {
@@ -165,14 +165,14 @@
       "axiom_and_definition_count": 358,
       "disjoint": [],
       "hypotheses": [],
-      "project_proofs_including_self": 333,
+      "project_proofs_including_self": 349,
       "statement": "|- ( TarskiG \\ TarskiGE ) =/= (/)"
     }
   },
   "metamath_exe": "pass",
   "mmverify": "pass",
   "proof_session": "pass",
-  "proofs": 48999,
+  "proofs": 49018,
   "rejected_truncations": {
     "ppdiskxy": "final_stack_size",
     "ppflatne": "final_stack_size",
@@ -181,7 +181,7 @@
     "pprayex": "final_stack_size",
     "ppsepno": "final_stack_size"
   },
-  "rpn_steps": 117844,
+  "rpn_steps": 116317,
   "set_mm_787": "model separation verified locally",
   "theorems": {
     "ppaddmem": {
@@ -192,6 +192,16 @@
       "module": "paschfinal",
       "needs": [],
       "steps": 17
+    },
+    "ppaddswap": {
+      "contract_sha256": "fa650e1f64798eeb2903538e0b5a1ddcfe0e0c37a188ad962eb305740cb3f0e0",
+      "essential": [
+        "ppaddswap.1",
+        "ppaddswap.2"
+      ],
+      "module": "arith",
+      "needs": [],
+      "steps": 22
     },
     "ppafcancel": {
       "contract_sha256": "7d1b6efcd7249cbc92cbb3966c46562f6991948fee56ee74981d299a45842a88",
@@ -576,6 +586,7 @@
       ],
       "module": "pasch",
       "needs": [
+        "ppaddswap",
         "ppaschsub",
         "ppunitre"
       ],
@@ -795,9 +806,11 @@
         "ppdisk2red",
         "ppdiskex",
         "ppmeet",
+        "ppraschwit1",
+        "ppraschwit2",
         "ppunitre"
       ],
-      "steps": 2586
+      "steps": 2018
     },
     "ppbetann": {
       "contract_sha256": "58f0390da777a8870b61bd44f7e705a3a952b2ada8a8379bde68b58b7219c02c",
@@ -1027,11 +1040,12 @@
         "ppcoeq.5",
         "ppcoeq.6"
       ],
-      "module": "diagonals",
+      "module": "ppsepx",
       "needs": [
-        "pprightpair"
+        "pprightpair",
+        "ppwdual"
       ],
-      "steps": 325
+      "steps": 324
     },
     "ppcompd": {
       "contract_sha256": "07d80e71051dffcd54974d1014cdeb37b91f897bf825a91ae3e04b2dacdbf875",
@@ -1940,6 +1954,7 @@
       ],
       "module": "polar",
       "needs": [
+        "ppaddswap",
         "ppdiskcancel",
         "ppdiskpol",
         "ppdiskpoleq",
@@ -2407,7 +2422,7 @@
         "ppfcode1",
         "ppfcode2"
       ],
-      "steps": 1120
+      "steps": 1121
     },
     "ppf1fd": {
       "contract_sha256": "d2cd096c2ba5b68c78782f745e795d08840fc4310ada89db4450bb336a64cf2b",
@@ -2466,9 +2481,10 @@
         "ppdisky2",
         "ppdiskz1",
         "ppdiskz2",
-        "ppitvpair"
+        "ppitvpair",
+        "pppull3"
       ],
-      "steps": 1340
+      "steps": 1094
     },
     "ppfcl": {
       "contract_sha256": "ebe253f4559b7db756baff7a4f9b408ba84ea6b11296559dfeecbe578fc5f57b",
@@ -2548,7 +2564,7 @@
       "needs": [
         "ppfimad"
       ],
-      "steps": 73
+      "steps": 74
     },
     "ppfimad": {
       "contract_sha256": "874b1cae98673f8a820b7ff5ab34ad2448b50dd7269b5a25dd484aaaa730e191",
@@ -2766,10 +2782,10 @@
         "ppfcl",
         "ppfcoord1",
         "ppfcoord2",
-        "ppfrevcl",
-        "ppfrevit"
+        "ppfrevit",
+        "pprfrev1"
       ],
-      "steps": 1066
+      "steps": 466
     },
     "ppfrevcl": {
       "contract_sha256": "62cb6d55bbf3284abec337fa7f7fd9f176a88f5e7bdd8d87f0faa9d372dceba4",
@@ -2804,9 +2820,10 @@
       "module": "frev",
       "needs": [
         "ppdiskcvxd",
-        "ppexpair"
+        "ppexpair",
+        "pprfrevpt1"
       ],
-      "steps": 1400
+      "steps": 1196
     },
     "ppfseg": {
       "contract_sha256": "8c4b997d138de94602c3b4bdd60e1863f978357d1b46c659100a274618396c98",
@@ -2993,7 +3010,7 @@
       "needs": [
         "ppid6d"
       ],
-      "steps": 62
+      "steps": 63
     },
     "ppid6closed": {
       "contract_sha256": "3befb86abfdf67d61b61af2c057b073e0b26f82c23c6b54dc87bc3881c90af57",
@@ -3020,9 +3037,12 @@
         "ppdiskex",
         "ppexpair",
         "ppitv",
-        "pprayconst"
+        "pprayconst",
+        "pprid6d1",
+        "pprid6d2",
+        "pprid6d3"
       ],
-      "steps": 2095
+      "steps": 1398
     },
     "ppindep": {
       "contract_sha256": "bb12d81dac1040ac3d0d68b0844750e07031a948749931865d75a6ceacb01606",
@@ -3082,9 +3102,9 @@
       ],
       "module": "itv",
       "needs": [
-        "pprightpair"
+        "ppcoeq"
       ],
-      "steps": 467
+      "steps": 76
     },
     "ppitvpair": {
       "contract_sha256": "8d170ed63eea3b530403276274984c8cf924df9dc84416b2825dd4b147f971d6",
@@ -3799,7 +3819,8 @@
       "needs": [
         "ppmdval",
         "ppmnormcl",
-        "ppmnormcom"
+        "ppmnormcom",
+        "pprguard"
       ],
       "steps": 756
     },
@@ -3824,11 +3845,16 @@
       ],
       "module": "segment",
       "needs": [
+        "ppdiskpu",
+        "ppdiskpx",
+        "ppdiskxu",
         "ppgenpair",
-        "ppkeepmem",
-        "ppma4deg"
+        "ppma4endpoint",
+        "pprapply",
+        "pprchoose",
+        "pprstart"
       ],
-      "steps": 716
+      "steps": 1672
     },
     "ppma4coord": {
       "contract_sha256": "92043b9a809b64e5431c460501bf859dd145b7c154783eefba17d27ea59e34b6",
@@ -3904,7 +3930,8 @@
         "ppaddmem",
         "ppbuild",
         "ppgenpair",
-        "ppkeepmem"
+        "ppkeepmem",
+        "pprguard"
       ],
       "steps": 371
     },
@@ -3931,8 +3958,10 @@
         "ppma4start.start"
       ],
       "module": "segment",
-      "needs": [],
-      "steps": 581
+      "needs": [
+        "pprstart"
+      ],
+      "steps": 55
     },
     "ppma5": {
       "contract_sha256": "679c640a7c100591efc3c7e760cb5200e10f9d8a931c554dbc3f2099f0a082f2",
@@ -3947,7 +3976,7 @@
         "ppkeepmem",
         "ppmcp5d"
       ],
-      "steps": 2210
+      "steps": 2211
     },
     "ppma5alpha": {
       "contract_sha256": "e2a75f74d32d0b27a511f864b87005ccd84447dc9a60548f0c9b057a3e44ab92",
@@ -4071,7 +4100,7 @@
         "ppgenpair",
         "ppkeepmem"
       ],
-      "steps": 733
+      "steps": 734
     },
     "ppmassemble": {
       "contract_sha256": "04cc26c1f49f7915c974585ca56ecde490f8be1be9479926bfbc6411ad18ba5c",
@@ -4260,9 +4289,11 @@
       "needs": [
         "ppmcpeq",
         "ppmcpne",
-        "ppmcpspec"
+        "ppmcpspec",
+        "pprmcp5d1",
+        "pprmcp5d2"
       ],
-      "steps": 2364
+      "steps": 1961
     },
     "ppmcpbi": {
       "contract_sha256": "ca6377788faebbc4b44e638a2be62e3608a3e108d12ba3c0ede10ea75ae86a60",
@@ -4865,7 +4896,7 @@
       ],
       "module": "pointwise",
       "needs": [],
-      "steps": 45
+      "steps": 31
     },
     "ppnowit": {
       "contract_sha256": "c7206c049351d218d82f9240ce715fdf0cb36b8b41dfe5cba2c7b3dcd199a4f5",
@@ -5295,6 +5326,79 @@
       ],
       "steps": 121
     },
+    "pppull3": {
+      "contract_sha256": "f19330b5153552d6c7bf49373d0e48ea823507449714b25609a4604b7972011a",
+      "essential": [
+        "pppull3.1",
+        "pppull3.2",
+        "pppull3.3",
+        "pppull3.4"
+      ],
+      "module": "obstruction",
+      "needs": [],
+      "steps": 71
+    },
+    "pprapply": {
+      "contract_sha256": "3d7b64760bc0d685fcaa456bb782bd0e611cca9cbecf4099b12489f7d463b498",
+      "essential": [
+        "pprapply.1",
+        "pprapply.2",
+        "pprapply.3"
+      ],
+      "module": "segment",
+      "needs": [],
+      "steps": 52
+    },
+    "ppraschwit1": {
+      "contract_sha256": "981dcdd9244db97a00f248f66aa237f518e7cc29e0f499460bb7a00c14d9d408",
+      "essential": [
+        "ppaschwit.p",
+        "ppaschwit.i",
+        "ppaschwit.1",
+        "ppaschwit.2",
+        "ppaschwit.3",
+        "ppaschwit.4",
+        "ppaschwit.5",
+        "ppaschwit.6",
+        "ppaschwit.7",
+        "ppaschwit.8",
+        "ppaschwit.9",
+        "ppaschwit.10",
+        "ppaschwit.11",
+        "ppaschwit.12",
+        "ppaschwit.13",
+        "ppaschwit.14",
+        "ppaschwit.15"
+      ],
+      "module": "paschwit",
+      "needs": [],
+      "steps": 181
+    },
+    "ppraschwit2": {
+      "contract_sha256": "be6a53556e8c4e649fe1f81e9bc8538b7d699ad51bf6f38aa7575632af4842a2",
+      "essential": [
+        "ppaschwit.p",
+        "ppaschwit.i",
+        "ppaschwit.1",
+        "ppaschwit.2",
+        "ppaschwit.3",
+        "ppaschwit.4",
+        "ppaschwit.5",
+        "ppaschwit.6",
+        "ppaschwit.7",
+        "ppaschwit.8",
+        "ppaschwit.9",
+        "ppaschwit.10",
+        "ppaschwit.11",
+        "ppaschwit.12",
+        "ppaschwit.13",
+        "ppaschwit.14",
+        "ppaschwit.15"
+      ],
+      "module": "paschwit",
+      "needs": [],
+      "steps": 181
+    },
     "ppray": {
       "contract_sha256": "ea8ad0094d00e5234d8558995b35884b93715b46242d0d2aaba111c7c80140d4",
       "essential": [
@@ -5390,6 +5494,17 @@
       ],
       "steps": 270
     },
+    "pprchoose": {
+      "contract_sha256": "9ac9f7c0933b6032c4ddb8f6cd0963c336c899bf91d72edf7ba3c453e9425e92",
+      "essential": [
+        "pprchoose.1",
+        "pprchoose.2",
+        "pprchoose.3"
+      ],
+      "module": "segment",
+      "needs": [],
+      "steps": 381
+    },
     "pprex2": {
       "contract_sha256": "633d8b5ffd684c707550716b8a9053c68e22646ea69e05283763f2722b31a40d",
       "essential": [
@@ -5399,15 +5514,158 @@
       "needs": [],
       "steps": 22
     },
+    "pprfrev1": {
+      "contract_sha256": "ce9f1552f9e20b04607663945d73145ea256e285c7178c2bbad08a2bf3e23dff",
+      "essential": [
+        "ppfrev.p",
+        "ppfrev.f",
+        "ppfrev.i",
+        "ppfrev.1",
+        "ppfrev.2",
+        "ppfrev.3",
+        "ppfrev.4"
+      ],
+      "module": "frev",
+      "needs": [
+        "ppfrevcl"
+      ],
+      "steps": 173
+    },
+    "pprfrevpt1": {
+      "contract_sha256": "05a2a01c4b2a874f093c82aee3b4e2e98c9b6327683f3589ccb06d5ba5173443",
+      "essential": [
+        "ppfrevpt.p"
+      ],
+      "module": "frev",
+      "needs": [],
+      "steps": 78
+    },
+    "pprguard": {
+      "contract_sha256": "87d9d85db198c14e34ac59320a4cc2c40bf45e3029d614a662199fd5b923dc60",
+      "essential": [
+        "pprguard.1"
+      ],
+      "module": "classes",
+      "needs": [],
+      "steps": 69
+    },
+    "pprid6d1": {
+      "contract_sha256": "37ecec92e993012502677187d2e9cb90fe45bcb762de03c98f928485e86ac8d2",
+      "essential": [
+        "ppid6d.1",
+        "ppid6d.2",
+        "ppid6d.3",
+        "ppid6d.4"
+      ],
+      "module": "identity",
+      "needs": [],
+      "steps": 147
+    },
+    "pprid6d2": {
+      "contract_sha256": "f7f68908488cdf87e74e1f5578b75f575bcf519ae8917c89b8b574810593fee7",
+      "essential": [
+        "ppid6d.1",
+        "ppid6d.2",
+        "ppid6d.3",
+        "ppid6d.4"
+      ],
+      "module": "identity",
+      "needs": [],
+      "steps": 147
+    },
+    "pprid6d3": {
+      "contract_sha256": "4aa9425603521d8e27b9367c776c9abf9643b98eb487661a2776102f8048510e",
+      "essential": [
+        "ppid6d.1",
+        "ppid6d.2",
+        "ppid6d.3",
+        "ppid6d.4"
+      ],
+      "module": "identity",
+      "needs": [],
+      "steps": 76
+    },
     "pprightpair": {
       "contract_sha256": "62acc33df762d906fa1316d32bcabe694e0b2da958e122529abe43b3626360b5",
       "essential": [
         "pprightpair.1",
         "pprightpair.2"
       ],
-      "module": "itv",
+      "module": "ppsepx",
       "needs": [],
       "steps": 33
+    },
+    "pprmcp5d1": {
+      "contract_sha256": "efa4d7e2480006b1b9e183d05162a5cb85a19473867e8192afcb3309a2ca4423",
+      "essential": [
+        "ppmcp5d.a3",
+        "ppmcp5d.law",
+        "ppmcp5d.x",
+        "ppmcp5d.y",
+        "ppmcp5d.z",
+        "ppmcp5d.u",
+        "ppmcp5d.a",
+        "ppmcp5d.b",
+        "ppmcp5d.c",
+        "ppmcp5d.v",
+        "ppmcp5d.pre"
+      ],
+      "module": "comparison",
+      "needs": [],
+      "steps": 82
+    },
+    "pprmcp5d2": {
+      "contract_sha256": "507284d0a46b513d6dbb283a43193aa4d52fbc39cf38b3aed5a674fa1b43ce97",
+      "essential": [
+        "ppmcp5d.a3",
+        "ppmcp5d.law",
+        "ppmcp5d.x",
+        "ppmcp5d.y",
+        "ppmcp5d.z",
+        "ppmcp5d.u",
+        "ppmcp5d.a",
+        "ppmcp5d.b",
+        "ppmcp5d.c",
+        "ppmcp5d.v",
+        "ppmcp5d.pre"
+      ],
+      "module": "comparison",
+      "needs": [],
+      "steps": 81
+    },
+    "pprstart": {
+      "contract_sha256": "909f7be40953dedb7c69e1a311d631056582cac8af82f1543fd7e8964756269d",
+      "essential": [
+        "pprstart.1"
+      ],
+      "module": "segment",
+      "needs": [],
+      "steps": 581
+    },
+    "pprwtbw1": {
+      "contract_sha256": "5a501f9ceb5f2d5dec6b0a493713251710584bbb712fefd3966a050676aeb884",
+      "essential": [],
+      "module": "weight",
+      "needs": [
+        "ppaschsub"
+      ],
+      "steps": 588
+    },
+    "pprwtbw2": {
+      "contract_sha256": "955297969b3f9f665ae297abdc2c5d3e3dba261426ea4107bf39b39ac67843a5",
+      "essential": [],
+      "module": "weight",
+      "needs": [],
+      "steps": 58
+    },
+    "pprwtfw1": {
+      "contract_sha256": "6df8d8ec303befe477c1aea0f0dc033d22f4d89abf7ec82a0ad2c465460037f8",
+      "essential": [],
+      "module": "weight",
+      "needs": [
+        "ppunitre"
+      ],
+      "steps": 89
     },
     "ppsep": {
       "contract_sha256": "62c403864543d8a7b7235d4038fb481e6f2e81747b0cdccd463479cdb5209517",
@@ -5472,6 +5730,7 @@
       ],
       "module": "arith",
       "needs": [
+        "ppaddswap",
         "ppseple"
       ],
       "steps": 324
@@ -5486,9 +5745,10 @@
       ],
       "module": "ppsepx",
       "needs": [
+        "ppcoeq",
         "ppsepno"
       ],
-      "steps": 957
+      "steps": 467
     },
     "ppunitre": {
       "contract_sha256": "86cd29ab998f90e0fa38efedc522378adc0671b44708520a4e6faa59e060e928",
@@ -5507,6 +5767,15 @@
       "module": "arith",
       "needs": [],
       "steps": 91
+    },
+    "ppwdual": {
+      "contract_sha256": "648e1ee28938346ca7dc786dce50e46327863ef5e0c1a6d2d3fd0f83e5038d81",
+      "essential": [
+        "ppwdual.1"
+      ],
+      "module": "ppsepx",
+      "needs": [],
+      "steps": 62
     },
     "ppweightex": {
       "contract_sha256": "c84f725982f940fa2df2f00e1e42399976d41dcadb95e21ec616dc0f516fe1ec",
@@ -5582,11 +5851,12 @@
       "essential": [],
       "module": "weight",
       "needs": [
-        "ppaschsub",
         "ppaschw",
-        "ppleftpair"
+        "ppleftpair",
+        "pprwtbw1",
+        "pprwtbw2"
       ],
-      "steps": 3060
+      "steps": 1755
     },
     "ppwtfw": {
       "contract_sha256": "236eac5dbf73b19a27af82405674803af15f2164129ddec664ce86aeb177c111",
@@ -5595,10 +5865,10 @@
       "needs": [
         "ppaschunit",
         "ppleftpair",
-        "ppunitre",
+        "pprwtfw1",
         "ppwtpair"
       ],
-      "steps": 1793
+      "steps": 1631
     },
     "ppwtpair": {
       "contract_sha256": "3011313b9e635b18dd050da2db18d3f97cad448f47eff3782c998fb48ff3f808",
@@ -5985,7 +6255,7 @@
   "without_upstream_mathboxes": {
     "axioms": 1865,
     "metamath_exe": "pass",
-    "proofs": 31725,
-    "sha256": "ab4d7c33be924b6c65830a8be40f1bee0e863f9de841a5e882ae5d1c7291f2a1"
+    "proofs": 31744,
+    "sha256": "7563339c5fc1589817ad1e865d1db528f9ef9ffde01b7ed8fa7433de28ce97c9"
   }
 }

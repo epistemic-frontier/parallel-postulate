@@ -1,38 +1,4 @@
 ${
-  $d s t ph $.
-  ppcoeq.1 $e |- ( ph -> A = J ) $.
-  ppcoeq.2 $e |- ( ph -> B = K ) $.
-  ppcoeq.3 $e |- ( ph -> C = L ) $.
-  ppcoeq.4 $e |- ( ph -> D = M ) $.
-  ppcoeq.5 $e |- ( ph -> E = N ) $.
-  ppcoeq.6 $e |- ( ph -> F = O ) $.
-$( Replace all six scalar coordinates in an affine segment test. $)
-  ppcoeq $p |- ( ph -> ( E. s e. RR E. t e. RR ( ( 0 <_ s /\ 0 <_ t /\ ( s +
-    t ) = 1 ) /\ ( ( ( s x. A ) + ( t x. B ) ) = C /\ ( ( s x. D ) + ( t x. E
-    ) ) = F ) ) <-> E. s e. RR E. t e. RR ( ( 0 <_ s /\ 0 <_ t /\ ( s + t ) =
-    1 ) /\ ( ( ( s x. J ) + ( t x. K ) ) = L /\ ( ( s x. M ) + ( t x. N ) ) =
-    O ) ) ) ) $=
-    wph cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a
-      vs cv cA cmul co vt cv cB cmul co caddc co cC wceq vs cv cD cmul co vt
-      cv cE cmul co caddc co cF wceq wa wa cc0 vs cv cle wbr cc0 vt cv cle wbr
-      vs cv vt cv caddc co c1 wceq w3a vs cv cJ cmul co vt cv cK cmul co caddc
-      co cL wceq vs cv cM cmul co vt cv cN cmul co caddc co cO wceq wa wa vs
-      vt cr cr wph vs cv cA cmul co vt cv cB cmul co caddc co cC wceq vs cv cD
-      cmul co vt cv cE cmul co caddc co cF wceq wa vs cv cJ cmul co vt cv cK
-      cmul co caddc co cL wceq vs cv cM cmul co vt cv cN cmul co caddc co cO
-      wceq wa cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-      w3a wph vs cv cA cmul co vt cv cB cmul co caddc co cC wceq vs cv cJ cmul
-      co vt cv cK cmul co caddc co cL wceq vs cv cD cmul co vt cv cE cmul co
-      caddc co cF wceq vs cv cM cmul co vt cv cN cmul co caddc co cO wceq wph
-      vs cv cA cmul co vt cv cB cmul co caddc co vs cv cJ cmul co vt cv cK
-      cmul co caddc co cC cL wph vs cv cA cJ vt cv cB cK caddc ppcoeq.1
-      ppcoeq.2 pprightpair ppcoeq.3 eqeq12d wph vs cv cD cmul co vt cv cE cmul
-      co caddc co vs cv cM cmul co vt cv cN cmul co caddc co cF cO wph vs cv
-      cD cM vt cv cE cN caddc ppcoeq.4 ppcoeq.5 pprightpair ppcoeq.6 eqeq12d
-      anbi12d anbi2d 2rexbidv $.
-$}
-
-${
   $d A v $.
   $d A w $.
   $d A x $.

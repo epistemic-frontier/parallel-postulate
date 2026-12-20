@@ -156,7 +156,7 @@ ${
       co caddc co cA cA cmul co cC cC cmul co caddc co wph cB cB cmul co cD cD
       cmul co caddc co wph cB cB cD cD ppddot.2 ppddot.2 ppddot.4 ppddot.4
       ppdotcl recnd wph cA cA cmul co cC cC cmul co caddc co wph cA cA cC cC
-      ppddot.1 ppddot.1 ppddot.3 ppddot.3 ppdotcl recnd addcomd wph cA cA cmul
+      ppddot.1 ppddot.1 ppddot.3 ppddot.3 ppdotcl recnd ppaddswap wph cA cA cmul
       co cC cC cmul co caddc co cB cB cmul co cD cD cmul co caddc co caddc co
       cA cC cmul co cA cC cmul co caddc co cB cD cmul co cB cD cmul co caddc
       co caddc co cB cD cmul co cB cD cmul co caddc co cA cC cmul co cA cC
@@ -165,7 +165,7 @@ ${
       co cB cD cmul co cB cD cmul co caddc co wph cA cC cmul co cA cC cmul co
       caddc co wph cA cC cA cC ppddot.1 ppddot.3 ppddot.1 ppddot.3 ppdotcl
       recnd wph cB cD cmul co cB cD cmul co caddc co wph cB cD cB cD ppddot.2
-      ppddot.4 ppddot.2 ppddot.4 ppdotcl recnd addcomd breqtrd eqbrtrd wph cA
+      ppddot.4 ppddot.2 ppddot.4 ppdotcl recnd ppaddswap breqtrd eqbrtrd wph cA
       cC ppddot.1 ppddot.3 ppdiskpol ppdiskcancel ppdiskpoleq $.
 $}
 

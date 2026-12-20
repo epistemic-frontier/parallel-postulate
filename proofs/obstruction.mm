@@ -1,4 +1,19 @@
 ${
+  pppull3.1 $e |- ( ph -> -. ( ch /\ ta /\ ze ) ) $.
+  pppull3.2 $e |- ( ph -> ( ps <-> ch ) ) $.
+  pppull3.3 $e |- ( ph -> ( th <-> ta ) ) $.
+  pppull3.4 $e |- ( ph -> ( et <-> ze ) ) $.
+  $( A refutation only needs the forward direction of each of the three tests.
+     Pull their joint failure back to the same candidate pair. $)
+  pppull3 $p |- ( ph -> -. ( ps /\ th /\ et ) ) $=
+    wph wps wth wet w3a wch wta wze w3a pppull3.1 wph wps wth wet w3a wch wta
+    wze wps wth wet w3a wps wph wch wps wth wet simp1 wph wps wch pppull3.2
+    biimpd syl5 wps wth wet w3a wth wph wta wps wth wet simp2 wph wth wta
+    pppull3.3 biimpd syl5 wps wth wet w3a wet wph wze wps wth wet simp3 wph wet
+    wze pppull3.4 biimpd syl5 3jcad mtod $.
+$}
+
+${
   $d x y i j k s t a b $.
   $d i j k s t a b P $.
   $d a b I $.
@@ -13,79 +28,64 @@ $( No pair of points in the disk meets the three interval tests. $)
     <. -u 2 , -u 2 >. I a ) /\ <. -u 2 , 2 >. e. ( <. -u 2 , -u 2 >. I b ) /\
     <. 2 , 2 >. e. ( a I b ) ) ) $=
     wtru va cv cP wcel vb cv cP wcel w3a c2 c2 cneg cop c2 cneg c2 cneg cop va
-      cv cI co wcel c2 cneg c2 cop c2 cneg c2 cneg cop vb cv cI co wcel c2 c2
-      cop va cv vb cv cI co wcel w3a cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv
-      vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt cv va cv c1st cfv
-      cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv va cv c2nd cfv cmul
-      co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex cc0 vs cv cle wbr
-      cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co
-      vt cv vb cv c1st cfv cmul co caddc co c2 cneg wceq vs cv c2 cneg cmul co
-      vt cv vb cv c2nd cfv cmul co caddc co c2 wceq wa wa vt cr wrex vs cr
-      wrex cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
-      w3a vs cv va cv c1st cfv cmul co vt cv vb cv c1st cfv cmul co caddc co
-      c2 wceq vs cv va cv c2nd cfv cmul co vt cv vb cv c2nd cfv cmul co caddc
-      co c2 wceq wa wa vt cr wrex vs cr wrex w3a wtru va cv cP wcel vb cv cP
-      wcel w3a vt va cv c1st cfv vb cv c2nd cfv va cv c2nd cfv vb cv c1st cfv
-      vs wtru va cv cP wcel vb cv cP wcel w3a vx vy va cv cP ppfail.p wtru va
-      cv cP wcel vb cv cP wcel simp2 ppdisk1red wtru va cv cP wcel vb cv cP
-      wcel w3a vx vy va cv cP ppfail.p wtru va cv cP wcel vb cv cP wcel simp2
-      ppdisk2red wtru va cv cP wcel vb cv cP wcel w3a vx vy vb cv cP ppfail.p
-      wtru va cv cP wcel vb cv cP wcel simp3 ppdisk1red wtru va cv cP wcel vb
-      cv cP wcel w3a vx vy vb cv cP ppfail.p wtru va cv cP wcel vb cv cP wcel
-      simp3 ppdisk2red wtru va cv cP wcel vb cv cP wcel w3a vx vy va cv cP
-      ppfail.p wtru va cv cP wcel vb cv cP wcel simp2 ppdisk1ltd wtru va cv cP
-      wcel vb cv cP wcel w3a vx vy vb cv cP ppfail.p wtru va cv cP wcel vb cv
-      cP wcel simp3 ppdisk2ltd ppcross wtru va cv cP wcel vb cv cP wcel w3a c2
-      c2 cneg cop c2 cneg c2 cneg cop va cv cI co wcel cc0 vs cv cle wbr cc0
-      vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co vt
-      cv va cv c1st cfv cmul co caddc co c2 wceq vs cv c2 cneg cmul co vt cv
-      va cv c2nd cfv cmul co caddc co c2 cneg wceq wa wa vt cr wrex vs cr wrex
-      c2 cneg c2 cop c2 cneg c2 cneg cop vb cv cI co wcel cc0 vs cv cle wbr
-      cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv c2 cneg cmul co
-      vt cv vb cv c1st cfv cmul co caddc co c2 cneg wceq vs cv c2 cneg cmul co
-      vt cv vb cv c2nd cfv cmul co caddc co c2 wceq wa wa vt cr wrex vs cr
-      wrex c2 c2 cop va cv vb cv cI co wcel cc0 vs cv cle wbr cc0 vt cv cle
-      wbr vs cv vt cv caddc co c1 wceq w3a vs cv va cv c1st cfv cmul co vt cv
-      vb cv c1st cfv cmul co caddc co c2 wceq vs cv va cv c2nd cfv cmul co vt
-      cv vb cv c2nd cfv cmul co caddc co c2 wceq wa wa vt cr wrex vs cr wrex
-      wtru va cv cP wcel vb cv cP wcel w3a vs vt vi vj vk c2 c2 cneg c2 cneg
-      c2 cneg cop va cv cI c2 cneg va cv c1st cfv c2 cneg va cv c2nd cfv cP
-      ppfail.i c2 cneg c2 cneg cop cP wcel wtru va cv cP wcel vb cv cP wcel
-      w3a vx vy cP ppfail.p ppdiskpx a1i wtru va cv cP wcel vb cv cP wcel
-      simp2 c2 c2 cneg cop cP wcel wtru va cv cP wcel vb cv cP wcel w3a vx vy
-      cP ppfail.p ppdiskpy a1i cP cvv wcel wtru va cv cP wcel vb cv cP wcel
-      w3a vx vy cP ppfail.p ppdiskex a1i c2 cneg c2 cneg cop c1st cfv c2 cneg
-      wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskx1 a1i wtru va cv cP
-      wcel vb cv cP wcel w3a va cv c1st cfv eqidd c2 c2 cneg cop c1st cfv c2
-      wceq wtru va cv cP wcel vb cv cP wcel w3a ppdisky1 a1i c2 cneg c2 cneg
-      cop c2nd cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskx2
-      a1i wtru va cv cP wcel vb cv cP wcel w3a va cv c2nd cfv eqidd c2 c2 cneg
-      cop c2nd cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdisky2
-      a1i ppitvpair wtru va cv cP wcel vb cv cP wcel w3a vs vt vi vj vk c2
-      cneg c2 c2 cneg c2 cneg cop vb cv cI c2 cneg vb cv c1st cfv c2 cneg vb
-      cv c2nd cfv cP ppfail.i c2 cneg c2 cneg cop cP wcel wtru va cv cP wcel
-      vb cv cP wcel w3a vx vy cP ppfail.p ppdiskpx a1i wtru va cv cP wcel vb
-      cv cP wcel simp3 c2 cneg c2 cop cP wcel wtru va cv cP wcel vb cv cP wcel
-      w3a vx vy cP ppfail.p ppdiskpz a1i cP cvv wcel wtru va cv cP wcel vb cv
-      cP wcel w3a vx vy cP ppfail.p ppdiskex a1i c2 cneg c2 cneg cop c1st cfv
-      c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskx1 a1i wtru va
-      cv cP wcel vb cv cP wcel w3a vb cv c1st cfv eqidd c2 cneg c2 cop c1st
-      cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskz1 a1i c2
-      cneg c2 cneg cop c2nd cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel
-      w3a ppdiskx2 a1i wtru va cv cP wcel vb cv cP wcel w3a vb cv c2nd cfv
-      eqidd c2 cneg c2 cop c2nd cfv c2 wceq wtru va cv cP wcel vb cv cP wcel
-      w3a ppdiskz2 a1i ppitvpair wtru va cv cP wcel vb cv cP wcel w3a vs vt vi
-      vj vk c2 c2 va cv vb cv cI va cv c1st cfv vb cv c1st cfv va cv c2nd cfv
-      vb cv c2nd cfv cP ppfail.i wtru va cv cP wcel vb cv cP wcel simp2 wtru
-      va cv cP wcel vb cv cP wcel simp3 c2 c2 cop cP wcel wtru va cv cP wcel
-      vb cv cP wcel w3a vx vy cP ppfail.p ppdiskpv a1i cP cvv wcel wtru va cv
-      cP wcel vb cv cP wcel w3a vx vy cP ppfail.p ppdiskex a1i wtru va cv cP
-      wcel vb cv cP wcel w3a va cv c1st cfv eqidd wtru va cv cP wcel vb cv cP
-      wcel w3a vb cv c1st cfv eqidd c2 c2 cop c1st cfv c2 wceq wtru va cv cP
-      wcel vb cv cP wcel w3a ppdiskv1 a1i wtru va cv cP wcel vb cv cP wcel w3a
-      va cv c2nd cfv eqidd wtru va cv cP wcel vb cv cP wcel w3a vb cv c2nd cfv
-      eqidd c2 c2 cop c2nd cfv c2 wceq wtru va cv cP wcel vb cv cP wcel w3a
-      ppdiskv2 a1i ppitvpair 3anbi123d mtbird $.
+    cv cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1
+    wceq w3a vs cv c2 cneg cmul co vt cv va cv c1st cfv cmul co caddc co c2
+    wceq vs cv c2 cneg cmul co vt cv va cv c2nd cfv cmul co caddc co c2 cneg
+    wceq wa wa vt cr wrex vs cr wrex c2 cneg c2 cop c2 cneg c2 cneg cop vb cv
+    cI co wcel cc0 vs cv cle wbr cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq
+    w3a vs cv c2 cneg cmul co vt cv vb cv c1st cfv cmul co caddc co c2 cneg
+    wceq vs cv c2 cneg cmul co vt cv vb cv c2nd cfv cmul co caddc co c2 wceq wa
+    wa vt cr wrex vs cr wrex c2 c2 cop va cv vb cv cI co wcel cc0 vs cv cle wbr
+    cc0 vt cv cle wbr vs cv vt cv caddc co c1 wceq w3a vs cv va cv c1st cfv
+    cmul co vt cv vb cv c1st cfv cmul co caddc co c2 wceq vs cv va cv c2nd cfv
+    cmul co vt cv vb cv c2nd cfv cmul co caddc co c2 wceq wa wa vt cr wrex vs
+    cr wrex wtru va cv cP wcel vb cv cP wcel w3a vt va cv c1st cfv vb cv c2nd
+    cfv va cv c2nd cfv vb cv c1st cfv vs wtru va cv cP wcel vb cv cP wcel w3a
+    vx vy va cv cP ppfail.p wtru va cv cP wcel vb cv cP wcel simp2 ppdisk1red
+    wtru va cv cP wcel vb cv cP wcel w3a vx vy va cv cP ppfail.p wtru va cv cP
+    wcel vb cv cP wcel simp2 ppdisk2red wtru va cv cP wcel vb cv cP wcel w3a vx
+    vy vb cv cP ppfail.p wtru va cv cP wcel vb cv cP wcel simp3 ppdisk1red wtru
+    va cv cP wcel vb cv cP wcel w3a vx vy vb cv cP ppfail.p wtru va cv cP wcel
+    vb cv cP wcel simp3 ppdisk2red wtru va cv cP wcel vb cv cP wcel w3a vx vy
+    va cv cP ppfail.p wtru va cv cP wcel vb cv cP wcel simp2 ppdisk1ltd wtru va
+    cv cP wcel vb cv cP wcel w3a vx vy vb cv cP ppfail.p wtru va cv cP wcel vb
+    cv cP wcel simp3 ppdisk2ltd ppcross wtru va cv cP wcel vb cv cP wcel w3a vs
+    vt vi vj vk c2 c2 cneg c2 cneg c2 cneg cop va cv cI c2 cneg va cv c1st cfv
+    c2 cneg va cv c2nd cfv cP ppfail.i c2 cneg c2 cneg cop cP wcel wtru va cv
+    cP wcel vb cv cP wcel w3a vx vy cP ppfail.p ppdiskpx a1i wtru va cv cP wcel
+    vb cv cP wcel simp2 c2 c2 cneg cop cP wcel wtru va cv cP wcel vb cv cP wcel
+    w3a vx vy cP ppfail.p ppdiskpy a1i cP cvv wcel wtru va cv cP wcel vb cv cP
+    wcel w3a vx vy cP ppfail.p ppdiskex a1i c2 cneg c2 cneg cop c1st cfv c2
+    cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskx1 a1i wtru va cv cP
+    wcel vb cv cP wcel w3a va cv c1st cfv eqidd c2 c2 cneg cop c1st cfv c2 wceq
+    wtru va cv cP wcel vb cv cP wcel w3a ppdisky1 a1i c2 cneg c2 cneg cop c2nd
+    cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskx2 a1i wtru va
+    cv cP wcel vb cv cP wcel w3a va cv c2nd cfv eqidd c2 c2 cneg cop c2nd cfv
+    c2 cneg wceq wtru va cv cP wcel vb cv cP wcel w3a ppdisky2 a1i ppitvpair
+    wtru va cv cP wcel vb cv cP wcel w3a vs vt vi vj vk c2 cneg c2 c2 cneg c2
+    cneg cop vb cv cI c2 cneg vb cv c1st cfv c2 cneg vb cv c2nd cfv cP ppfail.i
+    c2 cneg c2 cneg cop cP wcel wtru va cv cP wcel vb cv cP wcel w3a vx vy cP
+    ppfail.p ppdiskpx a1i wtru va cv cP wcel vb cv cP wcel simp3 c2 cneg c2 cop
+    cP wcel wtru va cv cP wcel vb cv cP wcel w3a vx vy cP ppfail.p ppdiskpz a1i
+    cP cvv wcel wtru va cv cP wcel vb cv cP wcel w3a vx vy cP ppfail.p ppdiskex
+    a1i c2 cneg c2 cneg cop c1st cfv c2 cneg wceq wtru va cv cP wcel vb cv cP
+    wcel w3a ppdiskx1 a1i wtru va cv cP wcel vb cv cP wcel w3a vb cv c1st cfv
+    eqidd c2 cneg c2 cop c1st cfv c2 cneg wceq wtru va cv cP wcel vb cv cP wcel
+    w3a ppdiskz1 a1i c2 cneg c2 cneg cop c2nd cfv c2 cneg wceq wtru va cv cP
+    wcel vb cv cP wcel w3a ppdiskx2 a1i wtru va cv cP wcel vb cv cP wcel w3a vb
+    cv c2nd cfv eqidd c2 cneg c2 cop c2nd cfv c2 wceq wtru va cv cP wcel vb cv
+    cP wcel w3a ppdiskz2 a1i ppitvpair wtru va cv cP wcel vb cv cP wcel w3a vs
+    vt vi vj vk c2 c2 va cv vb cv cI va cv c1st cfv vb cv c1st cfv va cv c2nd
+    cfv vb cv c2nd cfv cP ppfail.i wtru va cv cP wcel vb cv cP wcel simp2 wtru
+    va cv cP wcel vb cv cP wcel simp3 c2 c2 cop cP wcel wtru va cv cP wcel vb
+    cv cP wcel w3a vx vy cP ppfail.p ppdiskpv a1i cP cvv wcel wtru va cv cP
+    wcel vb cv cP wcel w3a vx vy cP ppfail.p ppdiskex a1i wtru va cv cP wcel vb
+    cv cP wcel w3a va cv c1st cfv eqidd wtru va cv cP wcel vb cv cP wcel w3a vb
+    cv c1st cfv eqidd c2 c2 cop c1st cfv c2 wceq wtru va cv cP wcel vb cv cP
+    wcel w3a ppdiskv1 a1i wtru va cv cP wcel vb cv cP wcel w3a va cv c2nd cfv
+    eqidd wtru va cv cP wcel vb cv cP wcel w3a vb cv c2nd cfv eqidd c2 c2 cop
+    c2nd cfv c2 wceq wtru va cv cP wcel vb cv cP wcel w3a ppdiskv2 a1i
+    ppitvpair pppull3 $.
 $( The exact denial of the existential clause of the Euclidean axiom. $)
   ppfail $p |- -. E. a e. P E. b e. P ( <. 2 , -u 2 >. e. ( <. -u 2 , -u 2 >.
     I a ) /\ <. -u 2 , 2 >. e. ( <. -u 2 , -u 2 >. I b ) /\ <. 2 , 2 >. e. (

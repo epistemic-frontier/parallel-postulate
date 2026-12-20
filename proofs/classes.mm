@@ -1,3 +1,15 @@
+${
+  $d y A $.
+  pprguard.1 $e |- ( ( x e. A /\ y e. A ) -> ph ) $.
+  $( Use ~ rgen2a only on a domain projection. Generalize the geometric
+     premise once, with no new distinct-variable condition on x and y. $)
+  pprguard $p |- A. x e. A A. y e. A ph $=
+    wph vy cA wral vx cA vx cv cA wcel vx cv cA wcel vy cA wral wph vy cA wral
+    vx cv cA wcel vy cA wral vx cA vx cv cA wcel vx vy cA vx cv cA wcel vy cv
+    cA wcel simpl rgen2a rspec vx cv cA wcel wph vy cA vx cv cA wcel vy cv cA
+    wcel wph pprguard.1 expcom ralimia syl rgen $.
+$}
+
   ${
     $d P i j $.
     ppmiex.p $e |- P e. _V $.
@@ -201,6 +213,6 @@
         cexp co c9 vy cv c1st cfv vy cv c1st cfv cmul co vy cv c2nd cfv vy cv
         c2nd cfv cmul co caddc co cmin co c9 vx cv c1st cfv vx cv c1st cfv cmul
         co vx cv c2nd cfv vx cv c2nd cfv cmul co caddc co cmin co cmul co cdiv
-        co wceq vy cv vx cv cD cP vi vj ppma1.d ppmdval ancoms 3eqtr4d rgen2a
+        co wceq vy cv vx cv cD cP vi vj ppma1.d ppmdval ancoms 3eqtr4d pprguard
         $.
   $}

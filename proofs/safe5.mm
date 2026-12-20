@@ -115,7 +115,7 @@ $( The four-point comparison law on the open disk. $)
       co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv cmul co caddc co vy cv
       vu cv cD co csqrt cfv cmul co vy cv vz cv cD co c1 cmin co vx cv vy cv
       cD co c1 cmin co cdiv co csqrt cfv vx cv vu cv cD co csqrt cfv cmul co
-      cmin co c2 cexp co wceq wi vu cP wral vz cP wral vx vy cP vx cv cP wcel
+      cmin co c2 cexp co wceq wi vu cP wral vz cP wral vx vy cP cP vx cv cP wcel
       vy cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel wa vz cv
       vu cv cD co vy cv vz cv cD co csqrt cfv vx cv vy cv cD co csqrt cfv vy
       cv vz cv cD co c1 cmin co vx cv vy cv cD co c1 cmin co cdiv co csqrt cfv
@@ -146,5 +146,5 @@ $( The four-point comparison law on the open disk. $)
       wa vu cv cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa vz cv cP
       wcel wa vu cv cP wcel simpr adantr vx cv cP wcel vy cv cP wcel wa vz cv
       cP wcel wa vu cv cP wcel wa vx cv vy cv wne simpr ppcompd ex impd
-      ppgenpair rgen2a $.
+      ppgenpair rgen2 $.
 $}

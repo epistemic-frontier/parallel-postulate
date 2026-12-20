@@ -76,6 +76,8 @@ The weights are nonnegative and sum to one, so $Y\in[X,Z]$. This includes the ca
 
 Relevant labels include `ppjunit`, `ppprojmem`, `ppprojpos`, `ppprojdist`, `ppbuilditv`, `ppbuild`, `ppma4safe` and `ppma4`.
 
+In `ppma4`, `pprchoose` supplies $w\in P$ with $w\ne Y$ and $X=Y\lor w=X$. Specializing via `pprstart` gives one nondegenerate construction with $Y\in[w,Z]$ and the length equation. Eliminate $w$ via `pprapply`. The same $Z$ satisfies both $X=Y\lor Y\in[X,Z]$ and the length equation. If $X=Y$, `ppma4endpoint` proves $Y\in[Y,Z]$ directly. The earlier case proof `ppma4deg` is still available separately.
+
 ### A5 recovers the same two coefficients
 
 Suppose $X\ne Y$ and $Y=\sigma X+\tau Z$ with $\sigma,\tau\geq0$ and $\sigma+\tau=1$. Then $\tau>0$. For any fourth point $U$, the affine relation gives

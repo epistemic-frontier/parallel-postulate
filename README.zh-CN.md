@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文**
 
+[包依赖与独立紧凑证明](variants/README.md) · 七条证明由 Cayley 仓的可选应用包提供。[下游接口测试](variants/consumer/check.mm)用一步引用闭合结论。
+
 [**`ppnegative`**](proofs/total.mm#L214) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
 
 [`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L266) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
@@ -26,23 +28,50 @@ $$
 
 ## 审阅路线与核验范围
 
-**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 381 条新增定理，共 117,844 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
+**机器核验。** 参考验证器 [`metamath-exe`](sources.json) 已在固定版本的数据库上核验全部 400 条新增定理，共 116,317 个普通逆波兰式（RPN）证明步骤。项目没有新增 `$a` 语句、常量或变量。[核验报告](evidence/report.json) 列出三条最终定理的精确陈述及其依赖的公理。三者都没有强制假设、变量或互异条件。
 
-**证明共享。** 原有 363 条定理的陈述和强制条件均保持不变。六份交接证明保留原来的 RPN 步骤。新增的 18 条引理中，`ppwall` 封装分离不等式，`ppmeet` 保留帕施交点的共同见证。`ppdifmem` 展开后只用一次中性模型的成员证明。`ppmassemble` 的三次交集推理共用 `ppinmem`。`ppma4` 已声明的互异条件允许使用 `rgen2`，这条定理不再需要 `ax-13`，但最终定理仍依赖它。交接定理 `ppsepno` 和 `ppmraw` 的下层依赖有变化。
+**证明共享。** 保留 `0b88d88` 的 381 条定理陈述、强制条件及六份交接证明。计入 19 条新引理后，净省 1,527 步。从 `ppindep` 追溯可达 354 条证明，合计 105,286 步。
 
-**数学审阅。** 大部分篇幅用于证明圆盘满足中性公理。其中，[A4](docs/proof.zh-CN.md#a4-的构造) 在有界圆盘内构造延长点，[A5](docs/proof.zh-CN.md#a5-反过来识别同一对系数) 从全等关系反推出同一对系数。下表每行统计该定理及其直接或间接引用的全部项目内证明，同一证明只计一次。两行有 3,485 步重叠。
+**反证何以缩短。** 给定一对端点，三项区间条件推出三项坐标条件。坐标条件共同导出矛盾，便可排除这对端点。[`pppull3`](proofs/obstruction.mm) 只取三项等价的正向蕴含。[`ppnex2`](proofs/pointwise.mm) 从内向外排除两层存在量词。确实需要双向等价时，[`ppwdual`](proofs/ppsepx.mm) 分别证明两个方向，每次保留同一对权重。[`ppaddswap`](proofs/arith.mm) 只使用一次各自的定义域前提。
+
+**A4 的全称推广。** [`pprguard`](proofs/classes.mm) 先推广简单的成员条件，再使用一次 [`ppma4ext`](proofs/build.mm) 中的几何构造，无需对两个点另加变量互异条件。另五处可直接用 `rgen2`。这组改动花去前面省下的 987 步中的 74 步。最终定理仍依赖 `ax-13`。
+
+**A4 只调用一次非退化构造。** [线段构造](proofs/segment.mm)中的 `pprchoose` 先选一个不同于给定经过点的辅助起点。起点与经过点不重合时沿用给定起点，重合时由端点律恢复介于关系。`pprapply` 使两种情形共用一个终点。展开到 `ppindep` 后，`ppbuild` 的使用从三次降为一次。保留原有接口的这项改写增加 1,444 步。另在六条证明中提取 12 处重复推导，节省 2,058 步，合计净省 614 步。
+
+**数学审阅。** 大部分篇幅用于证明圆盘满足中性公理。其中，[A4](docs/proof.zh-CN.md#a4-的构造) 在有界圆盘内构造延长点，[A5](docs/proof.zh-CN.md#a5-反过来识别同一对系数) 从全等关系反推出同一对系数。下表每行统计该定理及其直接或间接引用的全部项目内证明，同一证明只计一次。两行有 3,177 步重叠。
 
 | 审阅入口 | RPN 步数 | 核对要点 |
 |---|---:|---|
-| [`ppmodel`](proofs/total.mm#L6-L21) | 94,745 | 圆盘满足 `TarskiG` 要求的 A1–A7、A11 和直线条件。验证 A1–A5 时，通过比较归一化洛伦兹配对的平方是否相等，判定两条双曲线段是否全等。`dist` 在两点重合时取值为 1。 |
-| [`ppantistruct`](proofs/klein.mm#L38-L47) | 12,722 | 仅凭点集和仿射区间即可断定该结构不属于 `TarskiGE`。关键在于[坐标估计](proofs/arith.mm#L104-L112)和[排除所有候选端点对](proofs/obstruction.mm#L89-L97)。 |
+| [`ppmodel`](proofs/total.mm#L6-L21) | 92,936 | 圆盘满足 `TarskiG` 要求的 A1–A7、A11 和直线条件。验证 A1–A5 时，通过比较归一化洛伦兹配对的平方是否相等，判定两条双曲线段是否全等。`dist` 在两点重合时取值为 1。 |
+| [`ppantistruct`](proofs/klein.mm#L38-L47) | 11,735 | 仅凭点集和仿射区间即可断定该结构不属于 `TarskiGE`。关键在于[坐标估计](proofs/arith.mm#L114-L122)和[排除所有候选端点对](proofs/obstruction.mm#L89-L97)。 |
 
-若已接受 `ppmodel` 的结论，只需精读 `ppantistruct` 及其依赖（共 12,722 步），就能掌握[否定 A10 的完整论证](docs/proof.zh-CN.md#五点与缺失的弦)。最后，核对 [`ppkleinmem`](proofs/total.mm#L125) 合并的两项结论，确认 [`ppkleing`](proofs/total.mm#L50) 与 [`ppkleinnot`](proofs/klein.mm#L67) 指向同一个结构。
+若已接受 `ppmodel` 的结论，只需精读 `ppantistruct` 及其依赖（共 11,735 步），就能掌握[否定 A10 的完整论证](docs/proof.zh-CN.md#五点与缺失的弦)。最后，核对 [`ppkleinmem`](proofs/total.mm#L125) 合并的两项结论，确认 [`ppkleing`](proofs/total.mm#L50) 与 [`ppkleinnot`](proofs/klein.mm#L67) 指向同一个结构。
 
 | 文档 | English | 简体中文 |
 |---|---|---|
 | 几何构造与定理索引 | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
 | ProofScaffold 与核验 | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
+
+## ProofScaffold 证明包
+
+本节安装含 400 条证明的完整版。它与 [Cayley 仓的七条证明应用包](variants/README.md)同名，内容摘要不同。请分开设置 `SKFD_PATH`。需要 `ppf1fd` 的黎曼映射包以本节的完整版为依赖。
+
+本包直接引用固定的 `setmm`，导出 400 条定理，包括 `ppindep` 和从单射推出映射的 [`ppf1fd`](proofs/compat.mm)。[黎曼映射定理包](https://github.com/epistemic-frontier/riemann-mapping-theorem)在四处复用后者。依赖保持单向。
+
+使用 ProofScaffold 0.1.0，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。
+
+```sh
+export SKFD_PATH="$PWD/.skfd-packages"
+skfd install ../set.mm --name setmm --foundation
+python3 tools/package.py
+skfd install .
+skfd lint parallel-postulate
+skfd format --check .
+skfd verify parallel-postulate --level 1 --compressed
+skfd index build parallel-postulate
+```
+
+[pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。入口按 `proofs/order` 依次引入 61 个模块。与上游 48,618 条证明合卷后，共验证 49,018 条。 修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
 
 ## 重放
 
@@ -63,6 +92,17 @@ cd build
 ```
 
 按 [proofs/order](proofs/order) 的次序把证明片段接到固定数据库之后，每相邻两份文件之间加一个换行符，即得 `build/parallel.mm`。普通逆波兰式文件就是证明源码，重放无需证明搜索、智能体调用或生成器。
+
+## 压缩重放
+
+在项目根目录运行 `bash tools/replay.sh --compressed`。脚本先完成原有审计，再单独检出[固定版本](sources.json)的 ProofScaffold 0.1.0。[压缩程序](tools/compress.py)只改动项目证明中 `$=` 与 `$.` 之间的内容。程序重新解码，对全部 400 条证明逐一比较逆波兰式标签和次序。原始证明与验收记录保持不变。
+
+| 项目新增部分 | 原版 | 压缩版 |
+|---|---:|---:|
+| 字节数，含声明、注释和开头的换行符 | 744,087 | 337,849 |
+| 存储操作数，含保存与取回 | 116,317 | 47,915 |
+
+`mmverify` 与 Metamath C 程序均验证 `build/parallel.compressed.mm`。也可把 `build/parallel.extension.mm` 直接接在固定的 `set.mm` 后面，无需另加分隔符。把同一扩展接在所有上游个人研究区之前，得到 `build/main-only.compressed.mm`，两套验证器同样核过全部 31,744 条证明。摘要及总量见[核验记录](evidence/compression.json)，各条证明的成本见运行后生成的 `build/compression-by-label.json`。
 
 ## 数学来源
 

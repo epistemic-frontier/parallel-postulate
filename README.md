@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+[Package import and compact proof](variants/README.md) · The optional seven-proof application now lives in the Cayley repository. The [test consumer](variants/consumer/check.mm) imports its closed theorem in one step.
+
 [**`ppnegative`**](proofs/total.mm#L214) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
 
 [`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L266) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).
@@ -26,23 +28,50 @@ $$
 
 ## Reviewer's Map & Scope
 
-**Machine verification.** The reference verifier [`metamath-exe`](sources.json) checked all 381 new theorems (117,844 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
+**Machine verification.** The reference verifier [`metamath-exe`](sources.json) checked all 400 new theorems (116,317 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
 
-**Proof sharing.** All 363 previous theorem statements and their mandatory frames are preserved. The six handoff proofs retain their original RPN tokens. The 18 new lemmas include `ppwall` for the separating inequality and `ppmeet` for the common Pasch witness. In `ppdifmem`, the proof of neutral membership is used once after logical expansion. The three intersections in `ppmassemble` use `ppinmem`. The existing distinct-variable conditions in `ppma4` admit `rgen2`, so its proof no longer needs `ax-13`. This local saving does not remove the axiom from `ppindep`. Both `ppsepno` and `ppmraw` inherit changes through their dependencies.
+**Proof sharing.** All 381 theorem statements and mandatory frames from `0b88d88` are preserved, as are the six handoff proofs. The total falls by 1,527 tokens after charging all 19 new lemmas. The 354 proofs reachable from `ppindep` cost 105,286 tokens.
 
-**Mathematical review.** Most of the proof establishes neutrality. In particular, [A4](docs/proof.md#a4-constructs-the-extension) constructs an extension inside the bounded disk and [A5](docs/proof.md#a5-recovers-the-same-two-coefficients) recovers the same coefficients from congruences. Each count below includes the named theorem and its distinct project dependencies. The two groups share 3,485 tokens.
+**Why a refutation can be shorter.** For fixed endpoints, the three interval tests imply the three coordinate tests. A contradiction on the coordinate side therefore rules out the proposed endpoints. [`pppull3`](proofs/obstruction.mm) uses each equivalence only in the forward direction. [`ppnex2`](proofs/pointwise.mm) discharges the inner endpoint and then the outer one. [`ppwdual`](proofs/ppsepx.mm) retains both directions where an equivalence is required, keeping the same pair of weights. [`ppaddswap`](proofs/arith.mm) uses each domain premise once.
+
+**Generalization in A4.** [`pprguard`](proofs/classes.mm) first generalizes a membership test. The expensive construction in [`ppma4ext`](proofs/build.mm) then enters once, with no extra distinct-variable condition. Five other calls admit `rgen2` directly. These changes cost 74 extra tokens beyond the 987 saved elsewhere. The final theorem still uses `ax-13`.
+
+**One nondegenerate construction for A4.** In [segment.mm](proofs/segment.mm), `pprchoose` keeps the prescribed start whenever it differs from the specified point. For coincident points it supplies a different start. The endpoint law restores the original interval test while `pprapply` keeps one witness. The unfolded use of `ppbuild` at `ppindep` drops from three to one. Retaining the original interfaces costs 1,444 extra tokens for the A4 change. Factoring twelve repeated derivations in six proofs saves 2,058 tokens, for a net reduction of 614.
+
+**Mathematical review.** Most of the proof establishes neutrality. In particular, [A4](docs/proof.md#a4-constructs-the-extension) constructs an extension inside the bounded disk and [A5](docs/proof.md#a5-recovers-the-same-two-coefficients) recovers the same coefficients from congruences. Each count below includes the named theorem and its distinct project dependencies. The two groups share 3,177 tokens.
 
 | Entry point | RPN tokens | What to check |
 |---|---:|---|
-| [`ppmodel`](proofs/total.mm#L6-L21) | 94,745 | Membership in `TarskiG` requires A1–A7, A11 and the line condition. A1–A5 use equality of squared normalized Lorentz pairings for hyperbolic congruence. The `dist` value on the diagonal is 1. |
-| [`ppantistruct`](proofs/klein.mm#L38-L47) | 12,722 | The carrier and affine intervals alone exclude membership in `TarskiGE`. See the [coordinate bound](proofs/arith.mm#L104-L112) and the [missing endpoints](proofs/obstruction.mm#L89-L97). |
+| [`ppmodel`](proofs/total.mm#L6-L21) | 92,936 | Membership in `TarskiG` requires A1–A7, A11 and the line condition. A1–A5 use equality of squared normalized Lorentz pairings for hyperbolic congruence. The `dist` value on the diagonal is 1. |
+| [`ppantistruct`](proofs/klein.mm#L38-L47) | 11,735 | The carrier and affine intervals alone exclude membership in `TarskiGE`. See the [coordinate bound](proofs/arith.mm#L114-L122) and the [missing endpoints](proofs/obstruction.mm#L89-L97). |
 
-If you accept the `ppmodel` interface, the 12,722 tokens for `ppantistruct` cover the [entire A10 obstruction](docs/proof.md#five-points-and-a-missing-chord). Finally, check that [`ppkleing`](proofs/total.mm#L50) and [`ppkleinnot`](proofs/klein.mm#L67) describe the same structure when [`ppkleinmem`](proofs/total.mm#L125) combines them.
+If you accept the `ppmodel` interface, the 11,735 tokens for `ppantistruct` cover the [entire A10 obstruction](docs/proof.md#five-points-and-a-missing-chord). Finally, check that [`ppkleing`](proofs/total.mm#L50) and [`ppkleinnot`](proofs/klein.mm#L67) describe the same structure when [`ppkleinmem`](proofs/total.mm#L125) combines them.
 
 | Documentation | English | 简体中文 |
 |---|---|---|
 | Geometry and theorem map | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
 | ProofScaffold and verification | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
+
+## ProofScaffold package
+
+This installs the 400-proof distribution. The [seven-proof application](variants/README.md) has the same package name and a different payload digest. Use separate `SKFD_PATH` directories. The Riemann mapping package pins the full distribution for `ppf1fd`.
+
+This native proof package imports the pinned `setmm` foundation. Its 400 theorems include `ppindep` and [`ppf1fd`](proofs/compat.mm), a deduction that an injection is a function. The [Riemann mapping package](https://github.com/epistemic-frontier/riemann-mapping-theorem) uses the latter in four proofs. The geometry package has no reverse dependency.
+
+Use ProofScaffold 0.1.0 with the [pinned database](sources.json) saved as `../set.mm`. Run from this checkout using a fresh proof path.
+
+```sh
+export SKFD_PATH="$PWD/.skfd-packages"
+skfd install ../set.mm --name setmm --foundation
+python3 tools/package.py
+skfd install .
+skfd lint parallel-postulate
+skfd format --check .
+skfd verify parallel-postulate --level 1 --compressed
+skfd index build parallel-postulate
+```
+
+[pyproject.toml](pyproject.toml) declares the [entry](package.mm), direct imports and expected payload hashes. `uv build` also produces a wheel for `skfd install`. The entry follows the 61 modules in `proofs/order`. This build checks 49,018 theorems including the 48,618 upstream proofs. Run `python3 tools/package.py --write` to regenerate the package sources after reviewing a change. Keep the archived sources and evidence for the original replay unchanged.
 
 ## Replay
 
@@ -63,6 +92,17 @@ cd build
 ```
 
 [proofs/order](proofs/order) is the ordered manifest. Concatenating the pinned database and exactly those fragments with a newline between adjacent files produces `build/parallel.mm`. The normal RPN files are the proof sources. No proof search, agent access or generated proof oracle is needed for replay.
+
+## Compressed replay
+
+Run `bash tools/replay.sh --compressed` from the repository root. This first repeats the original audit, then fetches a separate [pinned](sources.json) ProofScaffold 0.1.0 checkout. The [encoder](tools/compress.py) changes only the text between `$=` and `$.` in project proofs. It decodes the result and matches every ordered RPN label for all 400 statements. The original proof files and verification records remain the source of truth.
+
+| Project extension | Original | Compressed |
+|---|---:|---:|
+| Bytes including declarations, comments and the leading newline | 744,087 | 337,849 |
+| Stored operations including saves and recalls | 116,317 | 47,915 |
+
+Both `mmverify` and the Metamath C program verify `build/parallel.compressed.mm`. To assemble it independently, append `build/parallel.extension.mm` directly to the pinned `set.mm` without inserting any separator. The same extension also passes both verifiers on the pre-mathbox prefix in `build/main-only.compressed.mm` (31,744 proofs). See the [locked hashes and totals](evidence/compression.json) and the generated `build/compression-by-label.json` for individual costs.
 
 ## Mathematical sources
 

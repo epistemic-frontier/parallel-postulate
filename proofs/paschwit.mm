@@ -68,159 +68,162 @@ ${
   ppaschwit.15 $e |- ( ph -> <. ( ( ( 1 - R ) x. ( 1st ` U ) ) + ( R x. ( 1st
     ` Y ) ) ) , ( ( ( 1 - R ) x. ( 2nd ` U ) ) + ( R x. ( 2nd ` Y ) ) ) >. e.
     P ) $.
+$( Read the first coordinate of the shared Pasch witness for both intervals.
+  $)
+  ppraschwit1 $p |- ( ph -> ( ( ( 1 - R ) x. ( 1st ` U ) ) + ( R x. ( 1st ` Y )
+  ) ) = ( 1st ` <. ( ( ( 1 - R ) x. ( 1st ` U ) ) + ( R x. ( 1st ` Y ) ) ) , (
+  ( ( 1 - R ) x. ( 2nd ` U ) ) + ( R x. ( 2nd ` Y ) ) ) >. ) ) $=
+    c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR
+    cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co
+    cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c1st cfv wceq wph
+    c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR
+    cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c1st cfv c1
+    cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
+    co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU
+    c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin co cU c1st cfv
+    cmul co cR cY c1st cfv cmul co caddc ovex c1 cR cmin co cU c2nd cfv cmul co
+    cR cY c2nd cfv cmul co caddc ovex op1st eqcomi a1i $.
+
+  $( Read the second coordinate of the shared Pasch witness for both intervals.
+  $)
+  ppraschwit2 $p |- ( ph -> ( ( ( 1 - R ) x. ( 2nd ` U ) ) + ( R x. ( 2nd ` Y )
+  ) ) = ( 2nd ` <. ( ( ( 1 - R ) x. ( 1st ` U ) ) + ( R x. ( 1st ` Y ) ) ) , (
+  ( ( 1 - R ) x. ( 2nd ` U ) ) + ( R x. ( 2nd ` Y ) ) ) >. ) ) $=
+    c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR
+    cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co
+    cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv wceq wph
+    c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR
+    cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv c1
+    cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin
+    co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU
+    c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin co cU c1st cfv
+    cmul co cR cY c1st cfv cmul co caddc ovex c1 cR cmin co cU c2nd cfv cmul co
+    cR cY c2nd cfv cmul co caddc ovex op2nd eqcomi a1i $.
+
 $( Given an admissible convex combination, exhibit the inner Pasch witness. $)
   ppaschwit $p |- ( ph -> E. a e. P ( a e. ( U I Y ) /\ a e. ( V I X ) ) ) $=
-    wph va c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co
-      c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop cP
-      cU cY cI co cV cX cI co ppaschwit.15 wph vt cP c1 cR cmin co cR vi vj vk
-      cI cU cY c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc
-      co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop
-      vs ppaschwit.i ppaschwit.4 ppaschwit.2 ppaschwit.15 cP cvv wcel wph vx
-      vy cP ppaschwit.p ppdiskex a1i wph c1 cR wph 1red wph cR ppaschwit.12
-      ppunitre resubcld wph cR ppaschwit.12 ppunitre wph cR ppaschwit.12
-      ppaschunit c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co
-      caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc
-      co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop
-      c1st cfv wceq wph c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul
-      co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co
-      caddc co cop c1st cfv c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv
-      cmul co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul
-      co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co
-      caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc
-      ovex c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc ovex
-      op1st eqcomi a1i c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul
-      co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co
-      caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc
-      co cop c2nd cfv wceq wph c1 cR cmin co cU c1st cfv cmul co cR cY c1st
-      cfv cmul co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv
-      cmul co caddc co cop c2nd cfv c1 cR cmin co cU c2nd cfv cmul co cR cY
-      c2nd cfv cmul co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st
-      cfv cmul co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv
-      cmul co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul
-      co caddc ovex c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co
-      caddc ovex op2nd eqcomi a1i ppaschintro wph vt cP c1 cQ cmin co cQ vi vj
-      vk cI cV cX c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co
-      caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc
-      co cop vs ppaschwit.i ppaschwit.5 ppaschwit.1 ppaschwit.15 cP cvv wcel
-      wph vx vy cP ppaschwit.p ppdiskex a1i wph c1 cQ wph 1red wph cQ
-      ppaschwit.13 ppunitre resubcld wph cQ ppaschwit.13 ppunitre wph cQ
-      ppaschwit.13 ppaschunit wph c1 cR cmin co cU c1st cfv cmul co cR cY c1st
-      cfv cmul co caddc co c1 cQ cmin co cV c1st cfv cmul co cQ cX c1st cfv
-      cmul co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul
-      co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co
-      caddc co cop c1st cfv wph cQ cR cS cT cU c1st cfv cM cN cV c1st cfv cX
-      c1st cfv cY c1st cfv cZ c1st cfv wph vx vy cX cP ppaschwit.p ppaschwit.1
-      ppdisk1red wph vx vy cY cP ppaschwit.p ppaschwit.2 ppdisk1red wph vx vy
-      cZ cP ppaschwit.p ppaschwit.3 ppdisk1red ppaschwit.6 ppaschwit.7
-      ppaschwit.8 ppaschwit.9 wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co
-      c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS
-      cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS
-      cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa
-      ppaschwit.10 simpld simp1d wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc
-      co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a
-      cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq
-      cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      wa ppaschwit.10 simpld simp2d wph cc0 cS cle wbr cc0 cT cle wbr cS cT
-      caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1
-      wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st
-      cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd
-      cfv wceq wa ppaschwit.10 simpld simp3d wph cc0 cM cle wbr cc0 cN cle wbr
-      cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
-      c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV
-      c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV
-      c2nd cfv wceq wa ppaschwit.11 simpld simp1d wph cc0 cM cle wbr cc0 cN
-      cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN
-      caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc
-      co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc
-      co cV c2nd cfv wceq wa ppaschwit.11 simpld simp2d wph cc0 cM cle wbr cc0
-      cN cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM
-      cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co
-      caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co
-      caddc co cV c2nd cfv wceq wa ppaschwit.11 simpld simp3d ppaschwit.12
-      ppaschwit.13 wph cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co
-      cU c1st cfv wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a
-      cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq
-      cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      ppaschwit.10 simprld eqcomd wph cM cY c1st cfv cmul co cN cZ c1st cfv
-      cmul co caddc co cV c1st cfv wph cc0 cM cle wbr cc0 cN cle wbr cM cN
-      caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc
-      co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc
-      co cV c2nd cfv wceq ppaschwit.11 simprld eqcomd wph cQ c1 cR cmin co c1
-      cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1
-      cR cmin co cT cmul co c1 cQ cmin co cN cmul co wceq ppaschwit.14 simp1d
-      wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN
-      cmin co cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin co cN cmul co
-      wceq ppaschwit.14 simp2d wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq
-      cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT cmul co c1
-      cQ cmin co cN cmul co wceq ppaschwit.14 simp3d ppaschcoord c1 cR cmin co
-      cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU
-      c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU c2nd
-      cfv cmul co cR cY c2nd cfv cmul co caddc co cop c1st cfv wceq wph c1 cR
-      cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
-      co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c1st cfv c1
-      cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR
-      cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
-      co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin co cU
-      c1st cfv cmul co cR cY c1st cfv cmul co caddc ovex c1 cR cmin co cU c2nd
-      cfv cmul co cR cY c2nd cfv cmul co caddc ovex op1st eqcomi a1i eqtr3d
-      wph c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1
-      cQ cmin co cV c2nd cfv cmul co cQ cX c2nd cfv cmul co caddc co c1 cR
-      cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
-      co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv wph
-      cQ cR cS cT cU c2nd cfv cM cN cV c2nd cfv cX c2nd cfv cY c2nd cfv cZ
-      c2nd cfv wph vx vy cX cP ppaschwit.p ppaschwit.1 ppdisk2red wph vx vy cY
-      cP ppaschwit.p ppaschwit.2 ppdisk2red wph vx vy cZ cP ppaschwit.p
-      ppaschwit.3 ppdisk2red ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9
-      wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle
-      wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT
-      cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT
-      cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa ppaschwit.10 simpld
-      simp1d wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0
-      cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul
-      co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul
-      co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa ppaschwit.10
-      simpld simp2d wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq
-      wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st
-      cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd
-      cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa
-      ppaschwit.10 simpld simp3d wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc
-      co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a
-      cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq
-      cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq
-      wa ppaschwit.11 simpld simp1d wph cc0 cM cle wbr cc0 cN cle wbr cM cN
-      caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1
-      wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st
-      cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd
-      cfv wceq wa ppaschwit.11 simpld simp2d wph cc0 cM cle wbr cc0 cN cle wbr
-      cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
-      c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV
-      c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV
-      c2nd cfv wceq wa ppaschwit.11 simpld simp3d ppaschwit.12 ppaschwit.13
-      wph cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv
-      wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st
-      cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq cS cX c2nd
-      cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq
-      ppaschwit.10 simprrd eqcomd wph cM cY c2nd cfv cmul co cN cZ c2nd cfv
-      cmul co caddc co cV c2nd cfv wph cc0 cM cle wbr cc0 cN cle wbr cM cN
-      caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc
-      co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc
-      co cV c2nd cfv wceq ppaschwit.11 simprrd eqcomd wph cQ c1 cR cmin co c1
-      cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1
-      cR cmin co cT cmul co c1 cQ cmin co cN cmul co wceq ppaschwit.14 simp1d
-      wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN
-      cmin co cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin co cN cmul co
-      wceq ppaschwit.14 simp2d wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq
-      cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT cmul co c1
-      cQ cmin co cN cmul co wceq ppaschwit.14 simp3d ppaschcoord c1 cR cmin co
-      cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin co cU
-      c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU c2nd
-      cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv wceq wph c1 cR
-      cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
-      co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv c1
-      cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR
-      cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin
-      co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cR cmin co cU
-      c1st cfv cmul co cR cY c1st cfv cmul co caddc ovex c1 cR cmin co cU c2nd
-      cfv cmul co cR cY c2nd cfv cmul co caddc ovex op2nd eqcomi a1i eqtr3d
-      ppaschintro ppmeet $.
+    wph va c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1
+    cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop cP cU cY
+    cI co cV cX cI co ppaschwit.15 wph vt cP c1 cR cmin co cR vi vj vk cI cU cY
+    c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR
+    cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co cop vs
+    ppaschwit.i ppaschwit.4 ppaschwit.2 ppaschwit.15 cP cvv wcel wph vx vy cP
+    ppaschwit.p ppdiskex a1i wph c1 cR wph 1red wph cR ppaschwit.12 ppunitre
+    resubcld wph cR ppaschwit.12 ppunitre wph cR ppaschwit.12 ppaschunit wph vx
+    vy vt cP cQ cR cS cT cU vi vj vk cI cM cN cV cX cY cZ vs ppaschwit.p
+    ppaschwit.i ppaschwit.1 ppaschwit.2 ppaschwit.3 ppaschwit.4 ppaschwit.5
+    ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 ppaschwit.10 ppaschwit.11
+    ppaschwit.12 ppaschwit.13 ppaschwit.14 ppaschwit.15 ppraschwit1 wph vx vy
+    vt cP cQ cR cS cT cU vi vj vk cI cM cN cV cX cY cZ vs ppaschwit.p
+    ppaschwit.i ppaschwit.1 ppaschwit.2 ppaschwit.3 ppaschwit.4 ppaschwit.5
+    ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 ppaschwit.10 ppaschwit.11
+    ppaschwit.12 ppaschwit.13 ppaschwit.14 ppaschwit.15 ppraschwit2 ppaschintro
+    wph vt cP c1 cQ cmin co cQ vi vj vk cI cV cX c1 cR cmin co cU c1st cfv cmul
+    co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY
+    c2nd cfv cmul co caddc co cop vs ppaschwit.i ppaschwit.5 ppaschwit.1
+    ppaschwit.15 cP cvv wcel wph vx vy cP ppaschwit.p ppdiskex a1i wph c1 cQ
+    wph 1red wph cQ ppaschwit.13 ppunitre resubcld wph cQ ppaschwit.13 ppunitre
+    wph cQ ppaschwit.13 ppaschunit wph c1 cR cmin co cU c1st cfv cmul co cR cY
+    c1st cfv cmul co caddc co c1 cQ cmin co cV c1st cfv cmul co cQ cX c1st cfv
+    cmul co caddc co c1 cR cmin co cU c1st cfv cmul co cR cY c1st cfv cmul co
+    caddc co c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co
+    cop c1st cfv wph cQ cR cS cT cU c1st cfv cM cN cV c1st cfv cX c1st cfv cY
+    c1st cfv cZ c1st cfv wph vx vy cX cP ppaschwit.p ppaschwit.1 ppdisk1red wph
+    vx vy cY cP ppaschwit.p ppaschwit.2 ppdisk1red wph vx vy cZ cP ppaschwit.p
+    ppaschwit.3 ppdisk1red ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 wph
+    cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0
+    cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv
+    cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv
+    cmul co caddc co cU c2nd cfv wceq wa ppaschwit.10 simpld simp1d wph cc0 cS
+    cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle
+    wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul
+    co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
+    caddc co cU c2nd cfv wceq wa ppaschwit.10 simpld simp2d wph cc0 cS cle wbr
+    cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS
+    cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc
+    co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co
+    cU c2nd cfv wceq wa ppaschwit.10 simpld simp3d wph cc0 cM cle wbr cc0 cN
+    cle wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN
+    caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co
+    cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV
+    c2nd cfv wceq wa ppaschwit.11 simpld simp1d wph cc0 cM cle wbr cc0 cN cle
+    wbr cM cN caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
+    c1 wceq w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st
+    cfv wceq cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv
+    wceq wa ppaschwit.11 simpld simp2d wph cc0 cM cle wbr cc0 cN cle wbr cM cN
+    caddc co c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq
+    w3a cM cY c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq
+    cM cY c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+    ppaschwit.11 simpld simp3d ppaschwit.12 ppaschwit.13 wph cS cX c1st cfv
+    cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wph cc0 cS cle wbr cc0
+    cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv
+    cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv
+    cmul co caddc co cU c2nd cfv wceq ppaschwit.10 simprld eqcomd wph cM cY
+    c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wph cc0 cM cle
+    wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ
+    c1st cfv cmul co caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ
+    c2nd cfv cmul co caddc co cV c2nd cfv wceq ppaschwit.11 simprld eqcomd wph
+    cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN cmin co
+    cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin co cN cmul co wceq
+    ppaschwit.14 simp1d wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1
+    cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin
+    co cN cmul co wceq ppaschwit.14 simp2d wph cQ c1 cR cmin co c1 cT cmin co
+    cmul co wceq cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT
+    cmul co c1 cQ cmin co cN cmul co wceq ppaschwit.14 simp3d ppaschcoord wph
+    vx vy vt cP cQ cR cS cT cU vi vj vk cI cM cN cV cX cY cZ vs ppaschwit.p
+    ppaschwit.i ppaschwit.1 ppaschwit.2 ppaschwit.3 ppaschwit.4 ppaschwit.5
+    ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 ppaschwit.10 ppaschwit.11
+    ppaschwit.12 ppaschwit.13 ppaschwit.14 ppaschwit.15 ppraschwit1 eqtr3d wph
+    c1 cR cmin co cU c2nd cfv cmul co cR cY c2nd cfv cmul co caddc co c1 cQ
+    cmin co cV c2nd cfv cmul co cQ cX c2nd cfv cmul co caddc co c1 cR cmin co
+    cU c1st cfv cmul co cR cY c1st cfv cmul co caddc co c1 cR cmin co cU c2nd
+    cfv cmul co cR cY c2nd cfv cmul co caddc co cop c2nd cfv wph cQ cR cS cT cU
+    c2nd cfv cM cN cV c2nd cfv cX c2nd cfv cY c2nd cfv cZ c2nd cfv wph vx vy cX
+    cP ppaschwit.p ppaschwit.1 ppdisk2red wph vx vy cY cP ppaschwit.p
+    ppaschwit.2 ppdisk2red wph vx vy cZ cP ppaschwit.p ppaschwit.3 ppdisk2red
+    ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 wph cc0 cS cle wbr cc0 cT
+    cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT
+    caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co
+    cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU
+    c2nd cfv wceq wa ppaschwit.10 simpld simp1d wph cc0 cS cle wbr cc0 cT cle
+    wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co
+    c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st
+    cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv
+    wceq wa ppaschwit.10 simpld simp2d wph cc0 cS cle wbr cc0 cT cle wbr cS cT
+    caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq
+    w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cU c1st cfv wceq
+    cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wceq wa
+    ppaschwit.10 simpld simp3d wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
+    c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY
+    c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq cM cY
+    c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+    ppaschwit.11 simpld simp1d wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
+    c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY
+    c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq cM cY
+    c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+    ppaschwit.11 simpld simp2d wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co
+    c1 wceq wph cc0 cM cle wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY
+    c1st cfv cmul co cN cZ c1st cfv cmul co caddc co cV c1st cfv wceq cM cY
+    c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wceq wa
+    ppaschwit.11 simpld simp3d ppaschwit.12 ppaschwit.13 wph cS cX c2nd cfv
+    cmul co cT cZ c2nd cfv cmul co caddc co cU c2nd cfv wph cc0 cS cle wbr cc0
+    cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv
+    cmul co caddc co cU c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv
+    cmul co caddc co cU c2nd cfv wceq ppaschwit.10 simprrd eqcomd wph cM cY
+    c2nd cfv cmul co cN cZ c2nd cfv cmul co caddc co cV c2nd cfv wph cc0 cM cle
+    wbr cc0 cN cle wbr cM cN caddc co c1 wceq w3a cM cY c1st cfv cmul co cN cZ
+    c1st cfv cmul co caddc co cV c1st cfv wceq cM cY c2nd cfv cmul co cN cZ
+    c2nd cfv cmul co caddc co cV c2nd cfv wceq ppaschwit.11 simprrd eqcomd wph
+    cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1 cQ cmin co c1 cN cmin co
+    cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin co cN cmul co wceq
+    ppaschwit.14 simp1d wph cQ c1 cR cmin co c1 cT cmin co cmul co wceq cR c1
+    cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT cmul co c1 cQ cmin
+    co cN cmul co wceq ppaschwit.14 simp2d wph cQ c1 cR cmin co c1 cT cmin co
+    cmul co wceq cR c1 cQ cmin co c1 cN cmin co cmul co wceq c1 cR cmin co cT
+    cmul co c1 cQ cmin co cN cmul co wceq ppaschwit.14 simp3d ppaschcoord wph
+    vx vy vt cP cQ cR cS cT cU vi vj vk cI cM cN cV cX cY cZ vs ppaschwit.p
+    ppaschwit.i ppaschwit.1 ppaschwit.2 ppaschwit.3 ppaschwit.4 ppaschwit.5
+    ppaschwit.6 ppaschwit.7 ppaschwit.8 ppaschwit.9 ppaschwit.10 ppaschwit.11
+    ppaschwit.12 ppaschwit.13 ppaschwit.14 ppaschwit.15 ppraschwit2 eqtr3d
+    ppaschintro ppmeet $.
 $}

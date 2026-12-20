@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parallel-postulate"
+version = "0.1.0"
+description = "Two models for the parallel postulate over set.mm"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["proof-scaffold==0.1.0"]
+
+[project.urls]
+Repository = "https://github.com/epistemic-frontier/parallel-postulate"
+
+[tool.skfd]
+entry = "package.mm"
+build-dependencies = ["setmm"]
+
+[tool.skfd.dependency-sha256]
+setmm = "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153"
+
+[tool.setuptools]
+packages = ["parallel_postulate"]
+package-dir = { "parallel_postulate" = "." }
+include-package-data = false
+
+[tool.setuptools.package-data]
+parallel_postulate = ["pyproject.toml", "package.mm", "proofs/*.mm"]

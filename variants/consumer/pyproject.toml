@@ -1,0 +1,12 @@
+[project]
+name = "parallel-consumer"
+version = "0.1.0.dev0"
+requires-python = ">=3.11"
+dependencies = ["proof-scaffold==0.1.0"]
+
+[tool.skfd]
+entry = "check.mm"
+build-dependencies = ["parallel-postulate"]
+
+[tool.skfd.dependency-sha256]
+parallel-postulate = "79896d7107f738ff13249e3ce100e975691a563fa19894a1212949d229e81486"

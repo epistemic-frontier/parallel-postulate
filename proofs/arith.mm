@@ -24,6 +24,16 @@
   $}
 
   ${
+    ppaddswap.1 $e |- ( ph -> A e. CC ) $.
+    ppaddswap.2 $e |- ( ph -> B e. CC ) $.
+    $( Apply the commutative law to the joint domain test. Each domain proof
+       occurs once when the inference is unfolded. $)
+    ppaddswap $p |- ( ph -> ( A + B ) = ( B + A ) ) $=
+      wph cA cc wcel cB cc wcel cA cB caddc co cB cA caddc co wceq ppaddswap.1
+      ppaddswap.2 cA cB addcom syl2anc $.
+  $}
+
+  ${
     ppsepsum.1 $e |- ( ph -> B e. RR ) $.
     ppsepsum.2 $e |- ( ph -> C e. RR ) $.
     ppsepsum.3 $e |- ( ph -> S e. RR ) $.
@@ -52,7 +62,7 @@
       c2 cneg cmul co caddc co cT c3 cmul co cle wph cS c2 cneg cmul co cT cC
       cmul co wph cS c2 cneg cmul co wph cS c2 cneg ppsepsum.3 wph c2 c2 cr
       wcel wph 2re a1i renegcld remulcld recnd wph cT cC cmul co wph cT cC
-      ppsepsum.4 ppsepsum.2 remulcld recnd addcomd wph cC cT cS ppsepsum.2
+      ppsepsum.4 ppsepsum.2 remulcld recnd ppaddswap wph cC cT cS ppsepsum.2
       ppsepsum.4 ppsepsum.3 ppsepsum.6 ppsepsum.8 ppsepsum.7 ppseple eqbrtrd
       le2addd wph cS cT caddc co c3 cmul co cS c3 cmul co cT c3 cmul co caddc
       co c3 wph cS cT c3 wph cS ppsepsum.3 recnd wph cT ppsepsum.4 recnd c3 cc
