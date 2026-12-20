@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "repository": "https://github.com/epistemic-frontier/parallel-postulate",
+  "source_commit": "74a90551751b2e6643961a302740aee695c3cfcc",
+  "software_version": "0.1.0",
+  "bibliographic_credit": {
+    "family-names": "Yuan",
+    "given-names": "Mingli",
+    "orcid": "https://orcid.org/0000-0002-6202-5671"
+  },
+  "source_license": null,
+  "public_paper": {
+    "id": "2612.01755v1",
+    "title": "Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry",
+    "url": "https://hexagonmath.org/2612.01755v1",
+    "contributor": "Mingli Yuan",
+    "orcid": "https://orcid.org/0000-0002-6202-5671",
+    "paper_license": "CC-BY-4.0",
+    "human_understanding": "some parts",
+    "text_origin": "primarily AI-generated",
+    "declared_tool": "OpenAI Codex",
+    "model": null,
+    "pdf_url": "https://hexagonmath.org/pdf/2612.01755v1",
+    "pdf_file": "2612.01755v1.pdf",
+    "pdf_sha256": "bfe8bb58fb705e459b7243d78010039d9ab24c8b0f79b31d9430ab8843566ae3"
+  },
+  "review": {
+    "independent_human_review": "not established by the audited records",
+    "github_review_submissions_checked": [
+      {
+        "url": "https://github.com/epistemic-frontier/parallel-postulate/pull/2",
+        "head": "413db348964a230053f1935601c4b902885df7d5",
+        "merged_at": "2026-12-15T16:56:58Z",
+        "count": 0
+      },
+      {
+        "url": "https://github.com/epistemic-frontier/parallel-postulate/pull/3",
+        "head": "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1",
+        "merged_at": "2026-12-20T02:02:19Z",
+        "count": 0
+      },
+      {
+        "url": "https://github.com/epistemic-frontier/parallel-postulate/pull/1",
+        "head": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+        "merged_at": "2026-12-14T08:51:59Z",
+        "count": 0
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "PP01",
+      "role": "mathematical-design",
+      "question": "How can Cayley geometry address set.mm issue 787?",
+      "result": "Five marked points distinguish the Euclidean witness from failure of A10 in the Klein model.",
+      "credit": "The paper credits Mingli Yuan with proposing the approach and OpenAI Codex with assistance on the construction, common extension formula and checks.",
+      "boundary": "The independence result is classical. The formal endpoint separates models over the pinned library.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "c447a7e463443cea8f0d289a657e58cb6b4beffb",
+        "ff29af0806160ede1594a0fa0320bbe4ad6032ee"
+      ],
+      "evidence": [
+        {
+          "path": "docs/proof.md",
+          "sha256": "80e7dd11771a665c755595ed36ec2cda87c2cdcc6cfc0463167ceb2a29a5bb37"
+        },
+        {
+          "path": "proofs/flat.mm",
+          "sha256": "c64fbfd7fca280c58a3e560201d1e205247e46ca32d2919a30bb54a5fae30dd1"
+        },
+        {
+          "path": "proofs/points.mm",
+          "sha256": "e7dad4e5c4863ae2b3e928b8bdbbefdd5f5b4087626da070b2a12950b3168b3c"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/1",
+      "external_source": "https://hexagonmath.org/2612.01755v1"
+    },
+    {
+      "id": "PP02",
+      "role": "formal-proof",
+      "question": "How were the two models assembled?",
+      "result": "Six receipts cover six initial normal RPN proofs. The guide assigns assembly to the coordinator.",
+      "credit": "The flat module credits the Codex proof team. The collaboration guide records broader work by host role.",
+      "boundary": "Only the named replies can be reconciled individually. The checkout was shared.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+        "14e901d3f547ba668d144fca5bd35c2d9a7587b9"
+      ],
+      "evidence": [
+        {
+          "path": "proofs/flat.mm",
+          "sha256": "c64fbfd7fca280c58a3e560201d1e205247e46ca32d2919a30bb54a5fae30dd1"
+        },
+        {
+          "path": "docs/collaboration.md",
+          "sha256": "9c6aef9bf2dde180833654ce7e7b73b33e4ca9d2f880e9a90dab9367acf5ae5a"
+        },
+        {
+          "path": "evidence/handoff/receipts.json",
+          "sha256": "decafc7198e82875b71fb2fdd63651baae42af15c77c5018943c694517df26f7"
+        },
+        {
+          "path": "proofs/total.mm",
+          "sha256": "0f94ed8b9ecae13b03287c1b592e64d4cef2e2c9fe76231920e86b4632fd32de"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/1"
+    },
+    {
+      "id": "PP03",
+      "role": "lemma-discovery",
+      "question": "Which earlier work is preserved by the compatibility lemmas?",
+      "result": "The compatibility module reconstructs seven mathbox results over the main library. The linked Riemann project uses ppf1fd.",
+      "credit": "The original f1fd is credited to BTernaryTau, 5 December 2026. The module retains all seven upstream credits.",
+      "boundary": "Local reconstruction, original statement and later reuse are separate contributions.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "ff29af0806160ede1594a0fa0320bbe4ad6032ee"
+      ],
+      "evidence": [
+        {
+          "path": "proofs/compat.mm",
+          "sha256": "1124bd31dd199a65a9857ec8ff8c6972a3f4f5167cf0782dd597ad98a2bf42f0"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/1",
+      "external_source": "https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm#L582582-L582585"
+    },
+    {
+      "id": "PP04",
+      "role": "review",
+      "question": "What do the witnesses establish?",
+      "result": "The README revision separates semantic model separation, continuity and dimension claims. The Cayley core later supplies separate upper dimension results.",
+      "credit": "PR 2 records changes to both guides. Its merge does not establish who reviewed the mathematics.",
+      "boundary": "No syntactic independence or external acceptance is asserted.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "413db348964a230053f1935601c4b902885df7d5",
+        "ce0b6a6e669f4dae51105e7c76a1cd24204f99f1"
+      ],
+      "evidence": [
+        {
+          "path": "docs/proof.md",
+          "sha256": "80e7dd11771a665c755595ed36ec2cda87c2cdcc6cfc0463167ceb2a29a5bb37"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/2"
+    },
+    {
+      "id": "PP05",
+      "role": "lemma-discovery",
+      "question": "How did sharing change witness constructions?",
+      "result": "Two stages retained the 363 original contracts. The last stage kept all 381 preceding contracts and added 19 helpers including pprchoose and ppwdual.",
+      "credit": "The integration commit credits Codex. No individual author is identified for each new helper.",
+      "boundary": "Frame equality alone cannot establish exact inlining. The RPN totals include helper bodies.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "0b88d88d8709dfa9951a365f0dfa79605c3336dd",
+        "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1"
+      ],
+      "evidence": [
+        {
+          "path": "proofs/segment.mm",
+          "sha256": "fb54fcbe1d62fcae8b0721f3c9af9a81bcd783a6fcd67889aff83c5002962c12"
+        },
+        {
+          "path": "proofs/ppsepx.mm",
+          "sha256": "5a028f21e842153d21c2055a2407f4b8593d79d6ce13ed2b41f002238a136e68"
+        },
+        {
+          "path": "proofs/obstruction.mm",
+          "sha256": "b0ce3d802950f31394c67b92d4409a4cbf31fb0584bf2c0f824414963510a979"
+        },
+        {
+          "path": "evidence/report.json",
+          "sha256": "03151e23c87bc99242ea0a42fbff23ce4e04e5a4a3bfb22fab105c36d615123b"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/3",
+      "codex_trailer_at": [
+        "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1"
+      ]
+    },
+    {
+      "id": "PP06",
+      "role": "software",
+      "question": "Which unit was installed?",
+      "result": "The full package supplies 400 proofs. The consumer selects a seven-proof Cayley application by digest.",
+      "credit": "The source header credits Codex for assembly. Commit 050d905 carries a Codex trailer.",
+      "boundary": "Only the full 0.1.0 package supplies ppf1fd. The Cayley application has version 0.1.1.dev0. The 351-proof compact file has a third assembly path.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "a5d2a8e1847af4e0c25cfd60d6c2801b5db114b5",
+        "8229c2de111e3b09a40c35c33718595b617fd7e4",
+        "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1",
+        "74a90551751b2e6643961a302740aee695c3cfcc"
+      ],
+      "evidence": [
+        {
+          "path": "tools/package.py",
+          "sha256": "695ad9e52f4d864c79504f840eea9e8ec097d688fba3f912be0e902c9d2baf56"
+        },
+        {
+          "path": "variants/README.md",
+          "sha256": "7914a946b9d5f1ec6cf8542853efa42a6ac390472c89fb58985a6cf2ba20b97d"
+        },
+        {
+          "path": "variants/lock.json",
+          "sha256": "cec08fe8264221febbd82bb7ce121bb8425549a47b954e6207030c004cf908e0"
+        },
+        {
+          "path": "variants/consumer/pyproject.toml",
+          "sha256": "a9be41274866a49ca32184d0bbfa0f4284f61461e5c6d930822aebb58afba028"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/3",
+      "external_source": "https://github.com/epistemic-frontier/hyperbolic-cayley-model/blob/2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f/applications/parallel-postulate/package.mm",
+      "codex_trailer_at": [
+        "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1"
+      ]
+    },
+    {
+      "id": "PP07",
+      "role": "independent-verification",
+      "question": "Do the databases reproduce?",
+      "result": "ProofSession rejects six truncations. Metamath C and mmverify check the full and pre-mathbox builds. All 400 compressed proofs restore the source label streams.",
+      "credit": "These are results of two implementations and replay. They confer no personal authorship.",
+      "boundary": "The compact variant and dependency consumer have separate counts and checks.",
+      "model": null,
+      "authenticated_identity": null,
+      "commits": [
+        "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+        "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1"
+      ],
+      "evidence": [
+        {
+          "path": "tools/check.py",
+          "sha256": "a577d80bffaa3f1273e9361787663b8a9947a922e542af9412cd3aedd9ba351e"
+        },
+        {
+          "path": "tools/compress.py",
+          "sha256": "f62b700c188d165f77ae3fb6ffe80e62b607738bb4a3124978654d37eed14fff"
+        },
+        {
+          "path": "evidence/report.json",
+          "sha256": "03151e23c87bc99242ea0a42fbff23ce4e04e5a4a3bfb22fab105c36d615123b"
+        },
+        {
+          "path": "evidence/compression.json",
+          "sha256": "d6bdf517644348e3bb2a8dd207fc792dcf03c149105eb94176438aeb23a88b7a"
+        },
+        {
+          "path": "variants/check.py",
+          "sha256": "8e043cf47e3b9b77b98ea4c28695cba740355782f24edb5b1c3a116af59edbcf"
+        }
+      ],
+      "pull_request": "https://github.com/epistemic-frontier/parallel-postulate/pull/3"
+    }
+  ],
+  "trace": {
+    "stages": [
+      {
+        "commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+        "proofs": 363,
+        "rpn": 136958,
+        "closure": 320,
+        "closure_rpn": 125970,
+        "extension_sha256": "9a968bdd9fff06c6904ca93e5c8a4b16f5587fe6829d3bb60f2c475ed3c42dc4"
+      },
+      {
+        "commit": "0b88d88d8709dfa9951a365f0dfa79605c3336dd",
+        "proofs": 381,
+        "rpn": 117844,
+        "closure": 338,
+        "closure_rpn": 107774,
+        "extension_sha256": "f47c6648149314e7423d34549608600139bf0c7979ce3cb715f0156035f300d3"
+      },
+      {
+        "commit": "050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1",
+        "proofs": 400,
+        "rpn": 116317,
+        "closure": 354,
+        "closure_rpn": 105286,
+        "extension_sha256": "19aca24400a2c5ae8f32c4ebd9b2f09af9686bbf2e232babb3635f703b90d189"
+      }
+    ],
+    "baseline": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+    "baseline_contracts_preserved": 363,
+    "original_bodies_changed": 102,
+    "added_since_baseline": 37,
+    "new_in_closure": 37,
+    "endpoint": "ppindep",
+    "handoff": [
+      {
+        "target": "ppflatne",
+        "host_label": "/root/euclidean",
+        "request_sha256": "2797768c1703c7aca6b5065abcbd237bfbcfce8dd7430294e72928c3c03a6ce3",
+        "response_sha256": "3eb873dcea8ab367b5bcfdf8b10ba2d53bc071d3e36fa6656ab334d9c3ef348c",
+        "goal": "Euclidean intersection is inhabited",
+        "module": "proofs/flat.mm",
+        "statement_sha256": "de0835d75c69dc88c469c70ce1a69e6098007495908ffd4f5ea3a1e9cfbee6d9",
+        "proof_tokens_sha256": "e5c90477c8c2ef37cb267a7a2b867881f8420a468177d2d39dd780ddba4d7900",
+        "archived_steps": 8,
+        "contract_sha256": "63a05272ea0b5c853c522779ae7cfce4d31c4020767e7063d5be8bd5c0ab195d",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 5,
+          "current_including_target": 5,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "ppnegax",
+        "host_label": "/root/tarski",
+        "request_sha256": "f656979ae4163e90663b92dff123122f38b8f224a7d6b299738d456dbc49a3d1",
+        "response_sha256": "ce8fd6f11414b0641beb4e15220cb83b9549e82f81a51f0441302a839d4089a4",
+        "goal": "Five inputs and nonexistence of the two witnesses refute A10",
+        "module": "proofs/nonflat.mm",
+        "statement_sha256": "374a6428dc4bbdd9f2d79f07f28a135a54ac217e6db1dd573f3917b576843b0a",
+        "proof_tokens_sha256": "27d8ce4afe2fe74aa900c9d4d6b6d2b7b284ad9c19d072004b91e6ce1db285fb",
+        "archived_steps": 35,
+        "contract_sha256": "f3f64141405d4d7e3d7e5064f3cd13628375e0863049ac89647f2fa14c98128f",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 2,
+          "current_including_target": 2,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "ppdiskxy",
+        "host_label": "/root/disk",
+        "request_sha256": "6f97a9e7956162fe995987f380cd836a5b9bf98448100660d7ccd1c274e45b58",
+        "response_sha256": "3d5c476fa5dc7611b27d8f320ea3e04619fc49cac59b2b58e7dccc4022cf031c",
+        "goal": "Both coordinates in the radius-three disk are below three",
+        "module": "proofs/disk.mm",
+        "statement_sha256": "d9b7741baee6631605cb5af0a7fdb310d1c10115b0289e43f12f992860f8b76e",
+        "proof_tokens_sha256": "7c14c2e76af6fa10cb3bdfdcb9db7f9c5d2596d59c5f6f9ffbdee4fb34a7b3e4",
+        "archived_steps": 195,
+        "contract_sha256": "b58352dcb8aa7a329b5b36a9d5ca658fccca17c600af653fa21dde004c0eae5b",
+        "in_endpoint": false,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 7,
+          "current_including_target": 7,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "ppsepno",
+        "host_label": "/root/separator",
+        "request_sha256": "61d1ee1099ea4f327154e7541c7b699fe4ca1512f04c58e59d7bab1600f979d2",
+        "response_sha256": "bce9eab10173af3d330338049292b5587259db000783fc7ab7c5e704699cdc00",
+        "goal": "The bounded ray coordinates exclude convex interpolation",
+        "module": "proofs/arith.mm",
+        "statement_sha256": "d0d7380398a9ee735b83d414867bbd20ea4bf7103fd9825595d769050a0d80cb",
+        "proof_tokens_sha256": "5bc797ece6d102cd1a223ee93c34afbc4088d9639dcd8159a5e91750d3985277",
+        "archived_steps": 657,
+        "contract_sha256": "9a42acc2e31335f41a208c6091bd6316c8996da665ae679238a158f90d609217",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 4,
+          "current_including_target": 6,
+          "added": [
+            "ppaddswap",
+            "ppwall"
+          ],
+          "removed": [],
+          "changed_bodies": [
+            "ppsep",
+            "ppsepsum"
+          ],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "pprayex",
+        "host_label": "/root/ray",
+        "request_sha256": "30903c9b3b5362c019a894b1cef18b74bbecf65d7ea44527a0b7877bf3bc7a46",
+        "response_sha256": "4f47f6b8dac0207316348eccb35ba2c265eb5a5a58834da1f85eeec125f53f98",
+        "goal": "Eliminate the weights in the horizontal ray",
+        "module": "proofs/ray.mm",
+        "statement_sha256": "36423ee50bfe3495e7247488f89b151dbba84f9bf719066f235304350578a9d4",
+        "proof_tokens_sha256": "3a745890d556cbde81bda015ad219ab678d412a01270a2134f65e019781fe9d7",
+        "archived_steps": 73,
+        "contract_sha256": "16fe1f7eb9d60695edbdfd4cd4b1cda959d91582d74c6626a67d10a0abbe7c1b",
+        "in_endpoint": false,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 5,
+          "current_including_target": 5,
+          "added": [],
+          "removed": [],
+          "changed_bodies": [],
+          "changed_contracts": []
+        }
+      },
+      {
+        "target": "ppmraw",
+        "host_label": "/root/structure",
+        "request_sha256": "38ea964c81ecf14e44e69131be72f66d1478787fc0978fb0284f523f585115f7",
+        "response_sha256": "01d9cdbf431a5422b7669c801a52416e624e38dfad8fec62acf2dff67fd6167c",
+        "goal": "Assemble the neutral structure from component obligations",
+        "module": "proofs/structure.mm",
+        "statement_sha256": "2ee6610570b95a93f6ad2a0fb143da448ea3cda99f18cdec74fb700669a72098",
+        "proof_tokens_sha256": "bd77e6ab90717ea58179d4b3befba7cd6a6db0cb47b7639239e585c360b4f97e",
+        "archived_steps": 263,
+        "contract_sha256": "f9e2e58fd305d688af01ae4a068e5020cfa9869031687247d1f911d11a92cab2",
+        "in_endpoint": true,
+        "model": null,
+        "authenticated_identity": null,
+        "project_dependency_history": {
+          "receipt_commit": "ff29af0806160ede1594a0fa0320bbe4ad6032ee",
+          "first_including_target": 11,
+          "current_including_target": 12,
+          "added": [
+            "ppinmem"
+          ],
+          "removed": [],
+          "changed_bodies": [
+            "ppmassemble"
+          ],
+          "changed_contracts": []
+        }
+      }
+    ],
+    "payload_sha256": "8f1113d8f8e53cc4e2df42ea3021500f0e7a8d253ca6abb63aa00dfc20855e9e",
+    "linked_substitutions": {},
+    "compression": {
+      "round_trips": 400,
+      "operations": 47915,
+      "compressed_extension_sha256": "690a2357434ef55a89ef307df3f1e4ae8ec60e5098b327bc1632e93f6c063941",
+      "database_sha256": "fcd48a34e27ddfaba7f86da170ce410b0838d486886826fb674fab5ca5b53a64",
+      "compressed_database_sha256": "d42eb78cc5d00d82feef4f311a58653d993e744f99b8f6de53b9f3a226ac6935"
+    },
+    "standalone": {
+      "file_sha256": "bea8378f95e9ac81acd688aaed40f8bfb58be0952c65668fe031057572a60917",
+      "combined_sha256": "7dfe901ed60d496aa57df40d4e78337373dc21729554685771c1de109c85c057"
+    }
+  },
+  "preparation": {
+    "date": "2026-12-20",
+    "tool": "OpenAI Codex",
+    "model": null,
+    "scope": "candidate citation, contribution records, artifact comparison and local checks"
+  },
+  "replay_inputs": {
+    "set.mm": {
+      "repo": "metamath/set.mm",
+      "commit": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+      "blob": "542af2fc3b93e3d0b54be42cf1ee4a41a1fc7b85",
+      "sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+      "proofs": 48618,
+      "axioms": 3090,
+      "before_mathboxes": {
+        "sha256": "2ed909b34bee229fca4b7c7e69ebdc306078f46bad59bd5695f98812c8239349",
+        "proofs": 31344,
+        "axioms": 1865
+      }
+    },
+    "proof-scaffold": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "3a3f6ea3140a18e843bebc8a07a226de4e70fa49",
+      "files": {
+        "slice.py": "ebad84b3d41475b5631f9931a56bc9f566105b78cdea4a7dfdec9158411da9d7",
+        "session.py": "edb30986ced156b4ef7b4d1a58ccdcbdced7407f3f890b5286b84dc3e3726d2b",
+        "mmverify.py": "f9b88eb8198d31df48e93039ffdf4b3d8e01ce69c47f36e1096116fc96a8933a",
+        "axiom_audit.py": "c9954daa50dc9857902bf764db8da48195ba79f518b29d418e21ffabebd96047"
+      }
+    },
+    "host": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "c107bef31f371da78866008bbfc2db3f52bf8ce7",
+      "agent_team.py": "be563772aa400accc3dc851cf989c40bc09b8bb9ad53b4023941055c1affa27c"
+    },
+    "metamath-exe": {
+      "repo": "metamath/metamath-exe",
+      "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+    },
+    "compression": {
+      "repo": "epistemic-frontier/proof-scaffold",
+      "commit": "e1a59c2d5e677a918efcdc25993114df4a018fbd"
+    }
+  },
+  "application": {
+    "name": "parallel-postulate",
+    "version": "0.1.1.dev0",
+    "entry": "applications/parallel-postulate/package.mm",
+    "source_commit": "8229c2de111e3b09a40c35c33718595b617fd7e4",
+    "source_file": "variants/Cayley-Parallel-Light.mm",
+    "file_sha256": "1f0cd67476be0e1e850ca6e6ad7e8340621fa71286b02134d2f7785ac1f34b60",
+    "payload_sha256": "79896d7107f738ff13249e3ce100e975691a563fa19894a1212949d229e81486",
+    "labels": {
+      "ppflatge": {
+        "original_module": "proofs/flat.mm",
+        "statement_sha256": "f8ab753782c0282247b4f97fa5ec4b3a155c20789b5e1d212b782ad27ecc32a1",
+        "suffix_tokens_sha256": "e709cab6e766471b74f81b8c626eaa2f3e1dcd0eb889fbfbc0f851a97ccacb71",
+        "normal_tokens_sha256": "e709cab6e766471b74f81b8c626eaa2f3e1dcd0eb889fbfbc0f851a97ccacb71"
+      },
+      "ppflatboth": {
+        "original_module": "proofs/flat.mm",
+        "statement_sha256": "936fed1b508c795c1997c2472a869052456b61a21bd3532640fc7ba14adb418c",
+        "suffix_tokens_sha256": "5a3eea176ba93fa11182f149205a88346314904fdfcaf690bc9ef836492eb9a7",
+        "normal_tokens_sha256": "e8953d365b4c37cb4d45203cad81dea1a16c6d7dc5fffb076b90a70bdfd288ac"
+      },
+      "ppflatin": {
+        "original_module": "proofs/flat.mm",
+        "statement_sha256": "8042fbf589978dd9b1ca4b740ffdad955f389974218a79952a42e2f75e3c0428",
+        "suffix_tokens_sha256": "a54d378f1acf2bbfe2111a9e57dd107dbe891836aaa083f285338579ee0916d1",
+        "normal_tokens_sha256": "d7b027a20be990b764ecfadaf31c6fd7951eb92cdbd4f0531cece4c4a2dc8ce7"
+      },
+      "ppflatne": {
+        "original_module": "proofs/flat.mm",
+        "statement_sha256": "de0835d75c69dc88c469c70ce1a69e6098007495908ffd4f5ea3a1e9cfbee6d9",
+        "suffix_tokens_sha256": "e5c90477c8c2ef37cb267a7a2b867881f8420a468177d2d39dd780ddba4d7900",
+        "normal_tokens_sha256": "e5c90477c8c2ef37cb267a7a2b867881f8420a468177d2d39dd780ddba4d7900"
+      },
+      "ppkleinmem": {
+        "original_module": "proofs/total.mm",
+        "statement_sha256": "884a2bb7b45e0bbd0a176ad45e8b0aabc00108362323485b8a573c0720feb058",
+        "suffix_tokens_sha256": "5e9271b428710b2c770dbac52dc8d54b9e74519fac9fa9450e8e8a80f8792a7c",
+        "normal_tokens_sha256": "b780032d0e39afbd48ac4cb6d73ad793156e73d852e9b79b37f293d5b94db92c"
+      },
+      "ppnegative": {
+        "original_module": "proofs/total.mm",
+        "statement_sha256": "35539ea4a0fc58a588168a965695da1803b3663dd5aed39dfac512201411e3ff",
+        "suffix_tokens_sha256": "7c216d94fe2a06731e52864cda03bc80390685cfb99aaa9d845150620d641644",
+        "normal_tokens_sha256": "307f67553a089dda5157d2db5735ad27cc61475f7ad216f9bbb06b54ed51f2d1"
+      },
+      "ppindep": {
+        "original_module": "proofs/total.mm",
+        "statement_sha256": "0707740f786413ae26571e396be118e345da3ca6c0c70b94ede3328c68b3cb3f",
+        "suffix_tokens_sha256": "3eb993d7c4216146f74e53a9404289512cdaaea548a7aa0f814745d36d8c94ec",
+        "normal_tokens_sha256": "3eb993d7c4216146f74e53a9404289512cdaaea548a7aa0f814745d36d8c94ec"
+      }
+    },
+    "endpoint_closure": 345,
+    "receiving_commit": "2ac9d3e23f822a3be5b8aaf85fa1aea7f82f2a6f",
+    "receiving_repository": "https://github.com/epistemic-frontier/hyperbolic-cayley-model",
+    "receiving_path": "applications/parallel-postulate/package.mm"
+  }
+}

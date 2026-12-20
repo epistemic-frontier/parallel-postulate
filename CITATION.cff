@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: Cite this software version and commit. Cite the related paper separately when using its mathematics.
+  See AUTHORSHIP_AND_PROVENANCE.md and docs/AI_ATTRIBUTION.md for item-level credit.
+type: software
+title: Five points and the parallel postulate in Metamath
+authors:
+- family-names: Yuan
+  given-names: Mingli
+  orcid: https://orcid.org/0000-0002-6202-5671
+repository-code: https://github.com/epistemic-frontier/parallel-postulate
+version: "0.1.0"
+commit: 74a90551751b2e6643961a302740aee695c3cfcc
+references:
+- type: unpublished
+  authors:
+  - family-names: Yuan
+    given-names: Mingli
+    orcid: https://orcid.org/0000-0002-6202-5671
+  title: 'Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry'
+  year: 2026
+  notes: Hexagon 2612.01755v1
+  url: https://hexagonmath.org/2612.01755v1

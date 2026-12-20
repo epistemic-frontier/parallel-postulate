@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
+[Citation](CITATION.cff) · [Authorship and provenance](AUTHORSHIP_AND_PROVENANCE.md) · [AI contributions](docs/AI_ATTRIBUTION.md)
+
 [Package import and compact proof](variants/README.md) · The optional seven-proof application now lives in the Cayley repository. The [test consumer](variants/consumer/check.mm) imports its closed theorem in one step.
 
 [**`ppnegative`**](proofs/total.mm#L214) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
@@ -106,9 +108,9 @@ Both `mmverify` and the Metamath C program verify `build/parallel.compressed.mm`
 
 ## Mathematical sources
 
-Two manuscripts by Mingli Yuan, with reserved Hexagon identifiers and under review at project initialization, motivate this construction.
+Two versioned preprints by Mingli Yuan motivate this construction. Their Hexagon records disclose the contributions to the mathematics and exposition.
 
-- **hexagon:2612.01755v1** · Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry
-- **hexagon:2612.01745v1** · The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates
+- [Hexagon 2612.01755v1](https://hexagonmath.org/2612.01755v1) · Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry
+- [Hexagon 2612.01745v1](https://hexagonmath.org/2612.01745v1) · The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates
 
-The first manuscript specifies the Tarski construction and the second supplies the Cayley background of the five-point choice. The proof uses the real disk and verifies the chosen coordinates directly. The authorship and verification records here describe this local formalization. They do not assert upstream acceptance or publication.
+The first manuscript specifies the Tarski construction and the second supplies the Cayley background of the five-point choice. The proof uses the real disk and verifies the chosen coordinates directly. The authorship and verification records here describe this local formalization. The preprint records do not establish upstream acceptance of the formalization or peer review.

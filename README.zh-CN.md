@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文**
 
+[引用](CITATION.cff) · [署名与来源](AUTHORSHIP_AND_PROVENANCE.md) · [逐项 AI 贡献](docs/AI_ATTRIBUTION.md)
+
 [包依赖与独立紧凑证明](variants/README.md) · 七条证明由 Cayley 仓的可选应用包提供。[下游接口测试](variants/consumer/check.mm)用一步引用闭合结论。
 
 [**`ppnegative`**](proofs/total.mm#L214) 证明了 `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`。在实数域上的贝尔特拉米–克莱因圆盘中，五个点就能见证欧几里得公理 A10 失效。整个圆盘满足 [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html) 规定的全部中性公理，包括完整的连续性公理。
@@ -106,9 +108,9 @@ cd build
 
 ## 数学来源
 
-本构造源于苑明理的两篇稿件。项目初始化时，两篇稿件均在审，Hexagon 已预留编号。
+本构造源于苑明理的两篇预印本。以下版本的 Hexagon 页面分别记录了数学构思与写作贡献。
 
-- **hexagon:2612.01755v1** · Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry
-- **hexagon:2612.01745v1** · The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates
+- [Hexagon 2612.01755v1](https://hexagonmath.org/2612.01755v1) · Five points and the parallel postulate: an algebraic proof of independence in Tarski geometry
+- [Hexagon 2612.01745v1](https://hexagonmath.org/2612.01745v1) · The Cayley model of arithmetic expression geometry: cyclic readings and integral hyperbolic coordinates
 
-第一篇给出 Tarski 几何构造，第二篇说明选取这五个点的 Cayley 模型背景。机检直接在实圆盘上验证所选坐标。这里记录的是本项目的形式化与复核结果，不代表上游已接收证明或论文已发表。
+第一篇给出 Tarski 几何构造，第二篇说明选取这五个点的 Cayley 模型背景。机检直接在实圆盘上验证所选坐标。这里记录的是本项目的形式化与复核结果，预印本的公开不代表上游已接收证明，也不代表同行评审已完成。
