@@ -1,2 +1,7 @@
 build/
 __pycache__/
+/.skfd-packages/
+/target/
+/dist/
+/*.egg-info/
+/.venv/

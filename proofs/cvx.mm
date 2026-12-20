@@ -30,19 +30,17 @@ ${
 $( Expand a weighted sum of sums and regroup by coordinate. $)
   ppcvxadd $p |- ( ph -> ( ( S x. ( A + B ) ) + ( T x. ( C + D ) ) ) = ( ( (
     S x. A ) + ( T x. C ) ) + ( ( S x. B ) + ( T x. D ) ) ) ) $=
-    wph cS cA cB caddc co cmul co cT cC cD caddc co cmul co caddc co cS cA
-      cmul co cS cB cmul co caddc co cT cC cmul co cT cD cmul co caddc co
-      caddc co cS cA cmul co cT cC cmul co caddc co cS cB cmul co cT cD cmul
-      co caddc co caddc co wph cS cA cB caddc co cmul co cS cA cmul co cS cB
-      cmul co caddc co cT cC cD caddc co cmul co cT cC cmul co cT cD cmul co
-      caddc co caddc wph cS cA cB wph cS ppcvxadd.s recnd wph cA ppcvxadd.a
-      recnd wph cB ppcvxadd.b recnd adddid wph cT cC cD wph cT ppcvxadd.t
-      recnd wph cC ppcvxadd.c recnd wph cD ppcvxadd.d recnd adddid oveq12d
-      wph cS cA cmul co cS cB cmul co cT cC cmul co cT cD cmul co wph cS cA
-      cmul co wph cS cA ppcvxadd.s ppcvxadd.a remulcld recnd wph cS cB cmul
-      co wph cS cB ppcvxadd.s ppcvxadd.b remulcld recnd wph cT cC cmul co wph
-      cT cC ppcvxadd.t ppcvxadd.c remulcld recnd wph cT cD cmul co wph cT cD
-      ppcvxadd.t ppcvxadd.d remulcld recnd add4d eqtrd $.
+    wph cS cA cB caddc co cmul co cT cC cD caddc co cmul caddc cS cA cmul co
+      cS cB cmul co caddc co cT cC cmul co cT cD cmul co caddc co cS cA cmul
+      co cT cC cmul co caddc co cS cB cmul co cT cD cmul co caddc co caddc co
+      wph cS cA cB wph cS ppcvxadd.s recnd wph cA ppcvxadd.a recnd wph cB
+      ppcvxadd.b recnd adddid wph cT cC cD wph cT ppcvxadd.t recnd wph cC
+      ppcvxadd.c recnd wph cD ppcvxadd.d recnd adddid wph cS cA cmul co cS cB
+      cmul co cT cC cmul co cT cD cmul co wph cS cA cmul co wph cS cA
+      ppcvxadd.s ppcvxadd.a remulcld recnd wph cS cB cmul co wph cS cB
+      ppcvxadd.s ppcvxadd.b remulcld recnd wph cT cC cmul co wph cT cC
+      ppcvxadd.t ppcvxadd.c remulcld recnd wph cT cD cmul co wph cT cD
+      ppcvxadd.t ppcvxadd.d remulcld recnd add4d ppnested $.
 $}
 
 ${
@@ -55,15 +53,13 @@ $( A common right factor passes through the weighted sum. $)
   ppcvxmul $p |- ( ph -> ( ( ( S x. A ) + ( T x. B ) ) x. C ) = ( ( S x. ( A
     x. C ) ) + ( T x. ( B x. C ) ) ) ) $=
     wph cS cA cmul co cT cB cmul co caddc co cC cmul co cS cA cmul co cC cmul
-      co cT cB cmul co cC cmul co caddc co cS cA cC cmul co cmul co cT cB cC
-      cmul co cmul co caddc co wph cS cA cmul co cT cB cmul co cC wph cS cA
-      cmul co wph cS cA ppcvxmul.s ppcvxmul.a remulcld recnd wph cT cB cmul
-      co wph cT cB ppcvxmul.t ppcvxmul.b remulcld recnd wph cC ppcvxmul.c
-      recnd adddird wph cS cA cmul co cC cmul co cS cA cC cmul co cmul co cT
-      cB cmul co cC cmul co cT cB cC cmul co cmul co caddc wph cS cA cC wph
-      cS ppcvxmul.s recnd wph cA ppcvxmul.a recnd wph cC ppcvxmul.c recnd
-      mulassd wph cT cB cC wph cT ppcvxmul.t recnd wph cB ppcvxmul.b recnd
-      wph cC ppcvxmul.c recnd mulassd oveq12d eqtrd $.
+      co cT cB cmul co cC cmul co caddc cS cA cC cmul co cmul co cT cB cC cmul
+      co cmul co wph cS cA cmul co cT cB cmul co cC wph cS cA cmul co wph cS
+      cA ppcvxmul.s ppcvxmul.a remulcld recnd wph cT cB cmul co wph cT cB
+      ppcvxmul.t ppcvxmul.b remulcld recnd wph cC ppcvxmul.c recnd adddird wph
+      cS cA cC wph cS ppcvxmul.s recnd wph cA ppcvxmul.a recnd wph cC
+      ppcvxmul.c recnd mulassd wph cT cB cC wph cT ppcvxmul.t recnd wph cB
+      ppcvxmul.b recnd wph cC ppcvxmul.c recnd mulassd ppoveqtr $.
 $}
 
 ${
@@ -80,43 +76,37 @@ $( Polarize each endpoint against the weighted mean C. After weighting the two i
   ppcvxpol $p |- ( ph -> ( C x. C ) <_ ( ( S x. ( A x. A ) ) + ( T x. ( B x.
     B ) ) ) ) $=
     wph cC cC cmul co cS cA cA cmul co cmul co cT cB cB cmul co cmul co caddc
-      co cle wbr cC cC cmul co cC cC cmul co caddc co cS cA cA cmul co cmul
-      co cT cB cB cmul co cmul co caddc co cC cC cmul co caddc co cle wbr wph
-      cC cC cmul co cC cC cmul co caddc co cS cA cA cmul co cC cC cmul co
-      caddc co cmul co cT cB cB cmul co cC cC cmul co caddc co cmul co caddc
-      co cS cA cA cmul co cmul co cT cB cB cmul co cmul co caddc co cC cC
-      cmul co caddc co cle wph cS cA cC cmul co cA cC cmul co caddc co cmul
-      co cT cB cC cmul co cB cC cmul co caddc co cmul co caddc co cC cC cmul
-      co cC cC cmul co caddc co cS cA cA cmul co cC cC cmul co caddc co cmul
-      co cT cB cB cmul co cC cC cmul co caddc co cmul co caddc co cle wph cS
-      cA cC cmul co cA cC cmul co caddc co cmul co cT cB cC cmul co cB cC
-      cmul co caddc co cmul co caddc co cS cA cC cmul co cmul co cT cB cC
-      cmul co cmul co caddc co cS cA cC cmul co cmul co cT cB cC cmul co cmul
-      co caddc co caddc co cC cC cmul co cC cC cmul co caddc co wph cA cC
-      cmul co cA cC cmul co cB cC cmul co cB cC cmul co cS cT wph cA cC
-      ppcvxpol.a ppcvxpol.c remulcld wph cA cC ppcvxpol.a ppcvxpol.c remulcld
-      wph cB cC ppcvxpol.b ppcvxpol.c remulcld wph cB cC ppcvxpol.b
-      ppcvxpol.c remulcld ppcvxpol.s ppcvxpol.t ppcvxadd wph cS cA cC cmul co
-      cmul co cT cB cC cmul co cmul co caddc co cC cC cmul co cS cA cC cmul
-      co cmul co cT cB cC cmul co cmul co caddc co cC cC cmul co caddc wph cS
-      cA cmul co cT cB cmul co caddc co cC cmul co cS cA cC cmul co cmul co
-      cT cB cC cmul co cmul co caddc co cC cC cmul co wph cA cB cC cS cT
-      ppcvxpol.a ppcvxpol.b ppcvxpol.c ppcvxpol.s ppcvxpol.t ppcvxmul wph cS
-      cA cmul co cT cB cmul co caddc co cC cC cmul ppcvxpol.val oveq1d eqtr3d
-      wph cS cA cmul co cT cB cmul co caddc co cC cmul co cS cA cC cmul co
-      cmul co cT cB cC cmul co cmul co caddc co cC cC cmul co wph cA cB cC cS
-      cT ppcvxpol.a ppcvxpol.b ppcvxpol.c ppcvxpol.s ppcvxpol.t ppcvxmul wph
-      cS cA cmul co cT cB cmul co caddc co cC cC cmul ppcvxpol.val oveq1d
-      eqtr3d oveq12d eqtrd wph cA cC cmul co cA cC cmul co caddc co cB cC
-      cmul co cB cC cmul co caddc co cA cA cmul co cC cC cmul co caddc co cB
-      cB cmul co cC cC cmul co caddc co cS cT wph cA cC cmul co cA cC cmul co
-      wph cA cC ppcvxpol.a ppcvxpol.c remulcld wph cA cC ppcvxpol.a
-      ppcvxpol.c remulcld readdcld wph cB cC cmul co cB cC cmul co wph cB cC
-      ppcvxpol.b ppcvxpol.c remulcld wph cB cC ppcvxpol.b ppcvxpol.c remulcld
-      readdcld wph cA cA cmul co cC cC cmul co wph cA cA ppcvxpol.a
-      ppcvxpol.a remulcld wph cC cC ppcvxpol.c ppcvxpol.c remulcld readdcld
-      wph cB cB cmul co cC cC cmul co wph cB cB ppcvxpol.b ppcvxpol.b
-      remulcld wph cC cC ppcvxpol.c ppcvxpol.c remulcld readdcld ppcvxpol.s
+      co cle wbr cC cC cmul co cC cC cmul co caddc co cS cA cA cmul co cmul co
+      cT cB cB cmul co cmul co caddc co cC cC cmul co caddc co cle wbr wph cC
+      cC cmul co cC cC cmul co caddc co cS cA cA cmul co cC cC cmul co caddc
+      co cmul co cT cB cB cmul co cC cC cmul co caddc co cmul co caddc co cS
+      cA cA cmul co cmul co cT cB cB cmul co cmul co caddc co cC cC cmul co
+      caddc co cle wph cS cA cC cmul co cA cC cmul co caddc co cmul co cT cB
+      cC cmul co cB cC cmul co caddc co cmul co caddc co cC cC cmul co cC cC
+      cmul co caddc co cS cA cA cmul co cC cC cmul co caddc co cmul co cT cB
+      cB cmul co cC cC cmul co caddc co cmul co caddc co cle wph cS cA cC cmul
+      co cA cC cmul co caddc co cmul co cT cB cC cmul co cB cC cmul co caddc
+      co cmul co caddc co cS cA cC cmul co cmul co cT cB cC cmul co cmul co
+      caddc co cS cA cC cmul co cmul co cT cB cC cmul co cmul co caddc co
+      caddc cC cC cmul co cC cC cmul co wph cA cC cmul co cA cC cmul co cB cC
+      cmul co cB cC cmul co cS cT wph cA cC ppcvxpol.a ppcvxpol.c remulcld wph
+      cA cC ppcvxpol.a ppcvxpol.c remulcld wph cB cC ppcvxpol.b ppcvxpol.c
+      remulcld wph cB cC ppcvxpol.b ppcvxpol.c remulcld ppcvxpol.s ppcvxpol.t
+      ppcvxadd wph cS cA cmul co cT cB cmul co caddc co cC cmul co cS cA cC
+      cmul co cmul co cT cB cC cmul co cmul co caddc co cC cC cmul co wph cA
+      cB cC cS cT ppcvxpol.a ppcvxpol.b ppcvxpol.c ppcvxpol.s ppcvxpol.t
+      ppcvxmul wph cS cA cmul co cT cB cmul co caddc co cC cC cmul
+      ppcvxpol.val oveq1d eqtr3d wph cS cA cmul co cT cB cmul co caddc co cC
+      cmul co cS cA cC cmul co cmul co cT cB cC cmul co cmul co caddc co cC cC
+      cmul co wph cA cB cC cS cT ppcvxpol.a ppcvxpol.b ppcvxpol.c ppcvxpol.s
+      ppcvxpol.t ppcvxmul wph cS cA cmul co cT cB cmul co caddc co cC cC cmul
+      ppcvxpol.val oveq1d eqtr3d ppoveqtr wph cA cC cmul co cA cC cmul co
+      caddc co cB cC cmul co cB cC cmul co caddc co cA cA cmul co cC cC cmul
+      co caddc co cB cB cmul co cC cC cmul co caddc co cS cT wph cA cC cA cC
+      ppcvxpol.a ppcvxpol.c ppcvxpol.a ppcvxpol.c ppdotcl wph cB cC cB cC
+      ppcvxpol.b ppcvxpol.c ppcvxpol.b ppcvxpol.c ppdotcl wph cA cA cC cC
+      ppcvxpol.a ppcvxpol.a ppcvxpol.c ppcvxpol.c ppdotcl wph cB cB cC cC
+      ppcvxpol.b ppcvxpol.b ppcvxpol.c ppcvxpol.c ppdotcl ppcvxpol.s
       ppcvxpol.t ppcvxpol.s0 ppcvxpol.t0 wph cA cC ppcvxpol.a ppcvxpol.c
       ppdiskpol wph cB cC ppcvxpol.b ppcvxpol.c ppdiskpol ppcvxlin eqbrtrrd
       wph cS cA cA cmul co cC cC cmul co caddc co cmul co cT cB cB cmul co cC
@@ -124,20 +114,19 @@ $( Polarize each endpoint against the weighted mean C. After weighting the two i
       cmul co cmul co caddc co cS cC cC cmul co cmul co cT cC cC cmul co cmul
       co caddc co caddc co cS cA cA cmul co cmul co cT cB cB cmul co cmul co
       caddc co cC cC cmul co caddc co wph cA cA cmul co cC cC cmul co cB cB
-      cmul co cC cC cmul co cS cT wph cA cA ppcvxpol.a ppcvxpol.a remulcld
-      wph cC cC ppcvxpol.c ppcvxpol.c remulcld wph cB cB ppcvxpol.b
-      ppcvxpol.b remulcld wph cC cC ppcvxpol.c ppcvxpol.c remulcld ppcvxpol.s
-      ppcvxpol.t ppcvxadd wph cS cC cC cmul co cmul co cT cC cC cmul co cmul
-      co caddc co cC cC cmul co cS cA cA cmul co cmul co cT cB cB cmul co
-      cmul co caddc co caddc wph cC cC cmul co cS cT wph cC cC cmul co wph cC
-      cC ppcvxpol.c ppcvxpol.c remulcld recnd wph cS ppcvxpol.s recnd wph cT
-      ppcvxpol.t recnd ppcvxpol.sum pprayconst oveq2d eqtrd breqtrd wph cC cC
-      cmul co cS cA cA cmul co cmul co cT cB cB cmul co cmul co caddc co cC
-      cC cmul co wph cC cC ppcvxpol.c ppcvxpol.c remulcld wph cS cA cA cmul
-      co cmul co cT cB cB cmul co cmul co wph cS cA cA cmul co ppcvxpol.s wph
-      cA cA ppcvxpol.a ppcvxpol.a remulcld remulcld wph cT cB cB cmul co
-      ppcvxpol.t wph cB cB ppcvxpol.b ppcvxpol.b remulcld remulcld readdcld
-      wph cC cC ppcvxpol.c ppcvxpol.c remulcld leadd1d mpbird $.
+      cmul co cC cC cmul co cS cT wph cA cA ppcvxpol.a ppcvxpol.a remulcld wph
+      cC cC ppcvxpol.c ppcvxpol.c remulcld wph cB cB ppcvxpol.b ppcvxpol.b
+      remulcld wph cC cC ppcvxpol.c ppcvxpol.c remulcld ppcvxpol.s ppcvxpol.t
+      ppcvxadd wph cS cC cC cmul co cmul co cT cC cC cmul co cmul co caddc co
+      cC cC cmul co cS cA cA cmul co cmul co cT cB cB cmul co cmul co caddc co
+      caddc wph cC cC cmul co cS cT wph cC cC cmul co wph cC cC ppcvxpol.c
+      ppcvxpol.c remulcld recnd wph cS ppcvxpol.s recnd wph cT ppcvxpol.t
+      recnd ppcvxpol.sum pprayconst oveq2d eqtrd breqtrd wph cC cC cmul co cS
+      cA cA cmul co cmul co cT cB cB cmul co cmul co caddc co cC cC cmul co
+      wph cC cC ppcvxpol.c ppcvxpol.c remulcld wph cS cA cA cmul co cT cB cB
+      cmul co ppcvxpol.s wph cA cA ppcvxpol.a ppcvxpol.a remulcld ppcvxpol.t
+      wph cB cB ppcvxpol.b ppcvxpol.b remulcld ppdotcl wph cC cC ppcvxpol.c
+      ppcvxpol.c remulcld leadd1d mpbird $.
 $}
 
 ${
@@ -153,21 +142,18 @@ $( Two-point convexity of the real square, including zero weights. $)
     2 ) ) + ( T x. ( B ^ 2 ) ) ) ) $=
     wph cS cA cmul co cT cB cmul co caddc co c2 cexp co cS cA cA cmul co cmul
       co cT cB cB cmul co cmul co caddc co cS cA c2 cexp co cmul co cT cB c2
-      cexp co cmul co caddc co cle wph cS cA cmul co cT cB cmul co caddc co
-      c2 cexp co cS cA cmul co cT cB cmul co caddc co cS cA cmul co cT cB
-      cmul co caddc co cmul co cS cA cA cmul co cmul co cT cB cB cmul co cmul
-      co caddc co cle wph cS cA cmul co cT cB cmul co caddc co wph cS cA cmul
-      co cT cB cmul co caddc co wph cS cA cmul co cT cB cmul co wph cS cA
-      ppcvxsq.s ppcvxsq.a remulcld wph cT cB ppcvxsq.t ppcvxsq.b remulcld
-      readdcld recnd sqvald wph cA cB cS cA cmul co cT cB cmul co caddc co cS
-      cT ppcvxsq.a ppcvxsq.b wph cS cA cmul co cT cB cmul co wph cS cA
-      ppcvxsq.s ppcvxsq.a remulcld wph cT cB ppcvxsq.t ppcvxsq.b remulcld
-      readdcld ppcvxsq.s ppcvxsq.t ppcvxsq.s0 ppcvxsq.t0 ppcvxsq.sum wph cS
-      cA cmul co cT cB cmul co caddc co eqidd ppcvxpol eqbrtrd wph cS cA c2
-      cexp co cmul co cS cA cA cmul co cmul co cT cB c2 cexp co cmul co cT cB
-      cB cmul co cmul co caddc wph cA c2 cexp co cA cA cmul co cS cmul wph cA
-      wph cA ppcvxsq.a recnd sqvald oveq2d wph cB c2 cexp co cB cB cmul co cT
-      cmul wph cB wph cB ppcvxsq.b recnd sqvald oveq2d oveq12d breqtrrd $.
+      cexp co cmul co caddc co cle wph cS cA cmul co cT cB cmul co caddc co c2
+      cexp co cS cA cmul co cT cB cmul co caddc co cS cA cmul co cT cB cmul co
+      caddc co cmul co cS cA cA cmul co cmul co cT cB cB cmul co cmul co caddc
+      co cle wph cS cA cmul co cT cB cmul co caddc co wph cS cA cmul co cT cB
+      cmul co caddc co wph cS cA cT cB ppcvxsq.s ppcvxsq.a ppcvxsq.t ppcvxsq.b
+      ppdotcl recnd sqvald wph cA cB cS cA cmul co cT cB cmul co caddc co cS
+      cT ppcvxsq.a ppcvxsq.b wph cS cA cT cB ppcvxsq.s ppcvxsq.a ppcvxsq.t
+      ppcvxsq.b ppdotcl ppcvxsq.s ppcvxsq.t ppcvxsq.s0 ppcvxsq.t0 ppcvxsq.sum
+      wph cS cA cmul co cT cB cmul co caddc co eqidd ppcvxpol eqbrtrd wph cS
+      cA c2 cexp co cA cA cmul co cT cB c2 cexp co cB cB cmul co caddc wph cA
+      wph cA ppcvxsq.a recnd sqvald wph cB wph cB ppcvxsq.b recnd sqvald
+      pprightpair breqtrrd $.
 $}
 
 ${
@@ -182,24 +168,23 @@ ${
   ppcvxlt.r $e |- ( ph -> B < 9 ) $.
 $( Bound the mean by the larger endpoint to retain strictness even if one coefficient vanishes. $)
   ppcvxlt $p |- ( ph -> ( ( S x. A ) + ( T x. B ) ) < 9 ) $=
-    wph cS cA cmul co cT cB cmul co caddc co cA cB cle wbr cB cA cif c9 wph
-      cS cA cmul co cT cB cmul co wph cS cA ppcvxlt.s ppcvxlt.a remulcld wph
-      cT cB ppcvxlt.t ppcvxlt.b remulcld readdcld wph cA cB cle wbr cB cA cr
-      ppcvxlt.b ppcvxlt.a ifcld c9 cr wcel wph 9re a1i wph cS cA cmul co cT
-      cB cmul co caddc co cS cA cB cle wbr cB cA cif cmul co cT cA cB cle wbr
-      cB cA cif cmul co caddc co cA cB cle wbr cB cA cif cle wph cA cB cA cB
-      cle wbr cB cA cif cA cB cle wbr cB cA cif cS cT ppcvxlt.a ppcvxlt.b wph
-      cA cB cle wbr cB cA cr ppcvxlt.b ppcvxlt.a ifcld wph cA cB cle wbr cB
-      cA cr ppcvxlt.b ppcvxlt.a ifcld ppcvxlt.s ppcvxlt.t ppcvxlt.s0
-      ppcvxlt.t0 wph cA cB ppcvxlt.a ppcvxlt.b ppmax1d wph cA cB ppcvxlt.a
-      ppcvxlt.b ppmax2d ppcvxlin wph cA cB cle wbr cB cA cif cS cT wph cA cB
-      cle wbr cB cA cif wph cA cB cle wbr cB cA cr ppcvxlt.b ppcvxlt.a ifcld
-      recnd wph cS ppcvxlt.s recnd wph cT ppcvxlt.t recnd ppcvxlt.sum
-      pprayconst breqtrd wph cB c9 clt wbr cA c9 clt wbr cA cB cle wbr cB cA
-      cif c9 clt wbr ppcvxlt.r ppcvxlt.l cA cB cle wbr cB c9 clt wbr cA c9
-      clt wbr cA cB cle wbr cB cA cif c9 clt wbr cB cA cB cA cB cle wbr cB cA
-      cif c9 clt breq1 cA cA cB cle wbr cB cA cif c9 clt breq1 ifboth syl2anc
-      lelttrd $.
+    wph cS cA cmul co cT cB cmul co caddc co cA cB cle wbr cB cA cif c9 wph cS
+      cA cT cB ppcvxlt.s ppcvxlt.a ppcvxlt.t ppcvxlt.b ppdotcl wph cA cB cle
+      wbr cB cA cr ppcvxlt.b ppcvxlt.a ifcld c9 cr wcel wph 9re a1i wph cS cA
+      cmul co cT cB cmul co caddc co cS cA cB cle wbr cB cA cif cmul co cT cA
+      cB cle wbr cB cA cif cmul co caddc co cA cB cle wbr cB cA cif cle wph cA
+      cB cA cB cle wbr cB cA cif cA cB cle wbr cB cA cif cS cT ppcvxlt.a
+      ppcvxlt.b wph cA cB cle wbr cB cA cr ppcvxlt.b ppcvxlt.a ifcld wph cA cB
+      cle wbr cB cA cr ppcvxlt.b ppcvxlt.a ifcld ppcvxlt.s ppcvxlt.t
+      ppcvxlt.s0 ppcvxlt.t0 wph cA cB ppcvxlt.a ppcvxlt.b ppmax1d wph cA cB
+      ppcvxlt.a ppcvxlt.b ppmax2d ppcvxlin wph cA cB cle wbr cB cA cif cS cT
+      wph cA cB cle wbr cB cA cif wph cA cB cle wbr cB cA cr ppcvxlt.b
+      ppcvxlt.a ifcld recnd wph cS ppcvxlt.s recnd wph cT ppcvxlt.t recnd
+      ppcvxlt.sum pprayconst breqtrd wph cB c9 clt wbr cA c9 clt wbr cA cB cle
+      wbr cB cA cif c9 clt wbr ppcvxlt.r ppcvxlt.l cA cB cle wbr cB c9 clt wbr
+      cA c9 clt wbr cA cB cle wbr cB cA cif c9 clt wbr cB cA cB cA cB cle wbr
+      cB cA cif c9 clt breq1 cA cA cB cle wbr cB cA cif c9 clt breq1 ifboth
+      syl2anc lelttrd $.
 $}
 
 ${
@@ -221,54 +206,45 @@ $( The sum of two squared coordinates stays strictly below 9 under convex interp
     wph cS cA cmul co cT cC cmul co caddc co cr wcel cS cB cmul co cT cD cmul
       co caddc co cr wcel cS cA cmul co cT cC cmul co caddc co c2 cexp co cS
       cB cmul co cT cD cmul co caddc co c2 cexp co caddc co c9 clt wbr wph cS
-      cA cmul co cT cC cmul co wph cS cA ppcvx2.s ppcvx2.a remulcld wph cT cC
-      ppcvx2.t ppcvx2.c remulcld readdcld wph cS cB cmul co cT cD cmul co wph
-      cS cB ppcvx2.s ppcvx2.b remulcld wph cT cD ppcvx2.t ppcvx2.d remulcld
-      readdcld wph cS cA cmul co cT cC cmul co caddc co c2 cexp co cS cB cmul
-      co cT cD cmul co caddc co c2 cexp co caddc co cS cA c2 cexp co cB c2
-      cexp co caddc co cmul co cT cC c2 cexp co cD c2 cexp co caddc co cmul
-      co caddc co c9 wph cS cA cmul co cT cC cmul co caddc co c2 cexp co cS
-      cB cmul co cT cD cmul co caddc co c2 cexp co wph cS cA cmul co cT cC
-      cmul co caddc co wph cS cA cmul co cT cC cmul co wph cS cA ppcvx2.s
-      ppcvx2.a remulcld wph cT cC ppcvx2.t ppcvx2.c remulcld readdcld resqcld
-      wph cS cB cmul co cT cD cmul co caddc co wph cS cB cmul co cT cD cmul
-      co wph cS cB ppcvx2.s ppcvx2.b remulcld wph cT cD ppcvx2.t ppcvx2.d
-      remulcld readdcld resqcld readdcld wph cS cA c2 cexp co cB c2 cexp co
-      caddc co cmul co cT cC c2 cexp co cD c2 cexp co caddc co cmul co wph cS
-      cA c2 cexp co cB c2 cexp co caddc co ppcvx2.s wph cA c2 cexp co cB c2
-      cexp co wph cA ppcvx2.a resqcld wph cB ppcvx2.b resqcld readdcld
-      remulcld wph cT cC c2 cexp co cD c2 cexp co caddc co ppcvx2.t wph cC c2
-      cexp co cD c2 cexp co wph cC ppcvx2.c resqcld wph cD ppcvx2.d resqcld
-      readdcld remulcld readdcld c9 cr wcel wph 9re a1i wph cS cA cmul co cT
-      cC cmul co caddc co c2 cexp co cS cB cmul co cT cD cmul co caddc co c2
-      cexp co caddc co cS cA c2 cexp co cmul co cT cC c2 cexp co cmul co
-      caddc co cS cB c2 cexp co cmul co cT cD c2 cexp co cmul co caddc co
+      cA cT cC ppcvx2.s ppcvx2.a ppcvx2.t ppcvx2.c ppdotcl wph cS cB cT cD
+      ppcvx2.s ppcvx2.b ppcvx2.t ppcvx2.d ppdotcl wph cS cA cmul co cT cC cmul
+      co caddc co c2 cexp co cS cB cmul co cT cD cmul co caddc co c2 cexp co
       caddc co cS cA c2 cexp co cB c2 cexp co caddc co cmul co cT cC c2 cexp
-      co cD c2 cexp co caddc co cmul co caddc co cle wph cS cA cmul co cT cC
-      cmul co caddc co c2 cexp co cS cB cmul co cT cD cmul co caddc co c2
-      cexp co cS cA c2 cexp co cmul co cT cC c2 cexp co cmul co caddc co cS
-      cB c2 cexp co cmul co cT cD c2 cexp co cmul co caddc co wph cS cA cmul
-      co cT cC cmul co caddc co wph cS cA cmul co cT cC cmul co wph cS cA
-      ppcvx2.s ppcvx2.a remulcld wph cT cC ppcvx2.t ppcvx2.c remulcld
-      readdcld resqcld wph cS cB cmul co cT cD cmul co caddc co wph cS cB
-      cmul co cT cD cmul co wph cS cB ppcvx2.s ppcvx2.b remulcld wph cT cD
-      ppcvx2.t ppcvx2.d remulcld readdcld resqcld wph cS cA c2 cexp co cmul
-      co cT cC c2 cexp co cmul co wph cS cA c2 cexp co ppcvx2.s wph cA
-      ppcvx2.a resqcld remulcld wph cT cC c2 cexp co ppcvx2.t wph cC ppcvx2.c
-      resqcld remulcld readdcld wph cS cB c2 cexp co cmul co cT cD c2 cexp co
-      cmul co wph cS cB c2 cexp co ppcvx2.s wph cB ppcvx2.b resqcld remulcld
-      wph cT cD c2 cexp co ppcvx2.t wph cD ppcvx2.d resqcld remulcld readdcld
-      wph cA cC cS cT ppcvx2.a ppcvx2.c ppcvx2.s ppcvx2.t ppcvx2.s0 ppcvx2.t0
-      ppcvx2.sum ppcvxsq wph cB cD cS cT ppcvx2.b ppcvx2.d ppcvx2.s ppcvx2.t
-      ppcvx2.s0 ppcvx2.t0 ppcvx2.sum ppcvxsq le2addd wph cA c2 cexp co cB c2
-      cexp co cC c2 cexp co cD c2 cexp co cS cT wph cA ppcvx2.a resqcld wph
-      cB ppcvx2.b resqcld wph cC ppcvx2.c resqcld wph cD ppcvx2.d resqcld
-      ppcvx2.s ppcvx2.t ppcvxadd breqtrrd wph cA c2 cexp co cB c2 cexp co
-      caddc co cC c2 cexp co cD c2 cexp co caddc co cS cT wph cA c2 cexp co
-      cB c2 cexp co wph cA ppcvx2.a resqcld wph cB ppcvx2.b resqcld readdcld
-      wph cC c2 cexp co cD c2 cexp co wph cC ppcvx2.c resqcld wph cD ppcvx2.d
-      resqcld readdcld ppcvx2.s ppcvx2.t ppcvx2.s0 ppcvx2.t0 ppcvx2.sum
-      ppcvx2.l ppcvx2.r ppcvxlt lelttrd 3jca $.
+      co cD c2 cexp co caddc co cmul co caddc co c9 wph cS cA cmul co cT cC
+      cmul co caddc co c2 cexp co cS cB cmul co cT cD cmul co caddc co c2 cexp
+      co wph cS cA cmul co cT cC cmul co caddc co wph cS cA cT cC ppcvx2.s
+      ppcvx2.a ppcvx2.t ppcvx2.c ppdotcl resqcld wph cS cB cmul co cT cD cmul
+      co caddc co wph cS cB cT cD ppcvx2.s ppcvx2.b ppcvx2.t ppcvx2.d ppdotcl
+      resqcld readdcld wph cS cA c2 cexp co cB c2 cexp co caddc co cT cC c2
+      cexp co cD c2 cexp co caddc co ppcvx2.s wph cA c2 cexp co cB c2 cexp co
+      wph cA ppcvx2.a resqcld wph cB ppcvx2.b resqcld readdcld ppcvx2.t wph cC
+      c2 cexp co cD c2 cexp co wph cC ppcvx2.c resqcld wph cD ppcvx2.d resqcld
+      readdcld ppdotcl c9 cr wcel wph 9re a1i wph cS cA cmul co cT cC cmul co
+      caddc co c2 cexp co cS cB cmul co cT cD cmul co caddc co c2 cexp co
+      caddc co cS cA c2 cexp co cmul co cT cC c2 cexp co cmul co caddc co cS
+      cB c2 cexp co cmul co cT cD c2 cexp co cmul co caddc co caddc co cS cA
+      c2 cexp co cB c2 cexp co caddc co cmul co cT cC c2 cexp co cD c2 cexp co
+      caddc co cmul co caddc co cle wph cS cA cmul co cT cC cmul co caddc co
+      c2 cexp co cS cB cmul co cT cD cmul co caddc co c2 cexp co cS cA c2 cexp
+      co cmul co cT cC c2 cexp co cmul co caddc co cS cB c2 cexp co cmul co cT
+      cD c2 cexp co cmul co caddc co wph cS cA cmul co cT cC cmul co caddc co
+      wph cS cA cT cC ppcvx2.s ppcvx2.a ppcvx2.t ppcvx2.c ppdotcl resqcld wph
+      cS cB cmul co cT cD cmul co caddc co wph cS cB cT cD ppcvx2.s ppcvx2.b
+      ppcvx2.t ppcvx2.d ppdotcl resqcld wph cS cA c2 cexp co cT cC c2 cexp co
+      ppcvx2.s wph cA ppcvx2.a resqcld ppcvx2.t wph cC ppcvx2.c resqcld
+      ppdotcl wph cS cB c2 cexp co cT cD c2 cexp co ppcvx2.s wph cB ppcvx2.b
+      resqcld ppcvx2.t wph cD ppcvx2.d resqcld ppdotcl wph cA cC cS cT
+      ppcvx2.a ppcvx2.c ppcvx2.s ppcvx2.t ppcvx2.s0 ppcvx2.t0 ppcvx2.sum
+      ppcvxsq wph cB cD cS cT ppcvx2.b ppcvx2.d ppcvx2.s ppcvx2.t ppcvx2.s0
+      ppcvx2.t0 ppcvx2.sum ppcvxsq le2addd wph cA c2 cexp co cB c2 cexp co cC
+      c2 cexp co cD c2 cexp co cS cT wph cA ppcvx2.a resqcld wph cB ppcvx2.b
+      resqcld wph cC ppcvx2.c resqcld wph cD ppcvx2.d resqcld ppcvx2.s
+      ppcvx2.t ppcvxadd breqtrrd wph cA c2 cexp co cB c2 cexp co caddc co cC
+      c2 cexp co cD c2 cexp co caddc co cS cT wph cA c2 cexp co cB c2 cexp co
+      wph cA ppcvx2.a resqcld wph cB ppcvx2.b resqcld readdcld wph cC c2 cexp
+      co cD c2 cexp co wph cC ppcvx2.c resqcld wph cD ppcvx2.d resqcld
+      readdcld ppcvx2.s ppcvx2.t ppcvx2.s0 ppcvx2.t0 ppcvx2.sum ppcvx2.l
+      ppcvx2.r ppcvxlt lelttrd 3jca $.
 $}
 
 ${

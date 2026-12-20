@@ -1,0 +1,33 @@
+{
+  "base_sha256": "32a75a33dc781e89c03878a0965294b71a408a632d3dfc958e435f27deaa1767",
+  "full": {
+    "axioms": 3090,
+    "body_bytes": 518902,
+    "compressed_body_bytes": 112664,
+    "compressed_database_bytes": 52644551,
+    "compressed_database_sha256": "d42eb78cc5d00d82feef4f311a58653d993e744f99b8f6de53b9f3a226ac6935",
+    "compressed_extension_bytes": 337849,
+    "compressed_extension_sha256": "690a2357434ef55a89ef307df3f1e4ae8ec60e5098b327bc1632e93f6c063941",
+    "database_bytes": 53050789,
+    "database_sha256": "fcd48a34e27ddfaba7f86da170ce410b0838d486886826fb674fab5ca5b53a64",
+    "extension_bytes": 744087,
+    "extension_sha256": "19aca24400a2c5ae8f32c4ebd9b2f09af9686bbf2e232babb3635f703b90d189",
+    "larger_bodies": 13,
+    "metamath_exe": "pass",
+    "mmverify": "pass",
+    "operations": 47915,
+    "proofs": 49018,
+    "recalls": 7993,
+    "round_trips": 400,
+    "rpn_steps": 116317,
+    "saves": 3602
+  },
+  "proof_scaffold": "e1a59c2d5e677a918efcdc25993114df4a018fbd",
+  "without_upstream_mathboxes": {
+    "axioms": 1865,
+    "metamath_exe": "pass",
+    "mmverify": "pass",
+    "proofs": 31744,
+    "sha256": "7f8d4b728847c5373fc124efd9644f9119234cf29b0966b34113ab605f7fa45a"
+  }
+}

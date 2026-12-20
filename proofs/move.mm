@@ -181,55 +181,44 @@ $( Use the normalized Lorentz pairing and cancel the height of the fourth point.
       csqrt cfv cZ cU cD co csqrt cfv wph vv vu cY cP ppaffheight.p
       ppaffheight.m2 pplifthre wph vv vu cX cP ppaffheight.p ppaffheight.m1
       pplifthre wph vv vu cZ cP ppaffheight.p ppaffheight.m3 pplifthre wph vv
-      vu cU cP ppaffheight.p ppaffheight.m4 pplifthre wph vv vu cX cU cD cP
-      vi vj ppaffheight.p ppaffheight.d ppaffheight.m1 ppaffheight.m4
-      ppliftmre wph vv vu cY cU cD cP vi vj ppaffheight.p ppaffheight.d
-      ppaffheight.m2 ppaffheight.m4 ppliftmre wph vv vu cZ cU cD cP vi vj
-      ppaffheight.p ppaffheight.d ppaffheight.m3 ppaffheight.m4 ppliftmre
-      ppaffheight.r1 ppaffheight.r2 wph c9 cU c1st cfv cU c1st cfv cmul co cU
-      c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt cfv wph vv vu cU cP
+      vu cU cP ppaffheight.p ppaffheight.m4 pplifthre wph vv vu cX cU cD cP vi
+      vj ppaffheight.p ppaffheight.d ppaffheight.m1 ppaffheight.m4 ppliftmre
+      wph vv vu cY cU cD cP vi vj ppaffheight.p ppaffheight.d ppaffheight.m2
+      ppaffheight.m4 ppliftmre wph vv vu cZ cU cD cP vi vj ppaffheight.p
+      ppaffheight.d ppaffheight.m3 ppaffheight.m4 ppliftmre ppaffheight.r1
+      ppaffheight.r2 wph c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU
+      c2nd cfv cmul co caddc co cmin co csqrt cfv wph vv vu cU cP
       ppaffheight.p ppaffheight.m4 pplifthpos gt0ne0d wph c9 cY c1st cfv cU
       c1st cfv cmul co cY c2nd cfv cU c2nd cfv cmul co caddc co cmin co cS c9
-      cX c1st cfv cU c1st cfv cmul co cX c2nd cfv cU c2nd cfv cmul co caddc
-      co cmin co cmul co cT c9 cZ c1st cfv cU c1st cfv cmul co cZ c2nd cfv cU
+      cX c1st cfv cU c1st cfv cmul co cX c2nd cfv cU c2nd cfv cmul co caddc co
+      cmin co cmul co cT c9 cZ c1st cfv cU c1st cfv cmul co cZ c2nd cfv cU
       c2nd cfv cmul co caddc co cmin co cmul co caddc co c9 cY c1st cfv cY
       c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt
       cfv cY cU cD co csqrt cfv cmul co c9 cU c1st cfv cU c1st cfv cmul co cU
-      c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cS c9
-      cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc
-      co cmin co csqrt cfv cX cU cD co csqrt cfv cmul co c9 cU c1st cfv cU
-      c1st cfv cmul co cU c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv
-      cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cZ cU cD co csqrt cfv
-      cmul co c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cmul co caddc co wph vv vu cD cP
-      cS cT cU vi vj cX cY cZ ppaffheight.p ppaffheight.d ppaffheight.m1
-      ppaffheight.m2 ppaffheight.m3 ppaffheight.m4 ppaffheight.r1
-      ppaffheight.r2 ppaffheight.aff ppaffdisk wph vv vu cY cU cD cP vi vj
-      ppaffheight.p ppaffheight.d ppaffheight.m2 ppaffheight.m4 ppliftpair
-      wph cS c9 cX c1st cfv cU c1st cfv cmul co cX c2nd cfv cU c2nd cfv cmul
-      co caddc co cmin co cmul co cS c9 cX c1st cfv cX c1st cfv cmul co cX
-      c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cX cU cD co
-      csqrt cfv cmul co c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cmul co cT c9 cZ
-      c1st cfv cU c1st cfv cmul co cZ c2nd cfv cU c2nd cfv cmul co caddc co
-      cmin co cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cZ cU cD co csqrt cfv cmul
-      co c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cmul co caddc wph c9 cX c1st cfv cU
-      c1st cfv cmul co cX c2nd cfv cU c2nd cfv cmul co caddc co cmin co c9 cX
+      c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cS c9 cX
       c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co
       cmin co csqrt cfv cX cU cD co csqrt cfv cmul co c9 cU c1st cfv cU c1st
       cfv cmul co cU c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cmul co cS cmul wph vv vu cX cU cD cP vi vj ppaffheight.p ppaffheight.d
-      ppaffheight.m1 ppaffheight.m4 ppliftpair oveq2d wph c9 cZ c1st cfv cU
-      c1st cfv cmul co cZ c2nd cfv cU c2nd cfv cmul co caddc co cmin co c9 cZ
-      c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co
-      cmin co csqrt cfv cZ cU cD co csqrt cfv cmul co c9 cU c1st cfv cU c1st
-      cfv cmul co cU c2nd cfv cU c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cmul co cT cmul wph vv vu cZ cU cD cP vi vj ppaffheight.p ppaffheight.d
-      ppaffheight.m3 ppaffheight.m4 ppliftpair oveq2d oveq12d 3eqtr3d
-      ppafcancel $.
+      cmul co cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
+      c2nd cfv cmul co caddc co cmin co csqrt cfv cZ cU cD co csqrt cfv cmul
+      co c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU c2nd cfv cmul co
+      caddc co cmin co csqrt cfv cmul co cmul co caddc co wph vv vu cD cP cS
+      cT cU vi vj cX cY cZ ppaffheight.p ppaffheight.d ppaffheight.m1
+      ppaffheight.m2 ppaffheight.m3 ppaffheight.m4 ppaffheight.r1
+      ppaffheight.r2 ppaffheight.aff ppaffdisk wph vv vu cY cU cD cP vi vj
+      ppaffheight.p ppaffheight.d ppaffheight.m2 ppaffheight.m4 ppliftpair wph
+      cS c9 cX c1st cfv cU c1st cfv cmul co cX c2nd cfv cU c2nd cfv cmul co
+      caddc co cmin co c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cX cU cD co csqrt cfv cmul co c9
+      cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU c2nd cfv cmul co caddc co
+      cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cU c1st cfv cmul co cZ c2nd
+      cfv cU c2nd cfv cmul co caddc co cmin co c9 cZ c1st cfv cZ c1st cfv cmul
+      co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cZ cU cD
+      co csqrt cfv cmul co c9 cU c1st cfv cU c1st cfv cmul co cU c2nd cfv cU
+      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co caddc wph vv vu cX
+      cU cD cP vi vj ppaffheight.p ppaffheight.d ppaffheight.m1 ppaffheight.m4
+      ppliftpair wph vv vu cZ cU cD cP vi vj ppaffheight.p ppaffheight.d
+      ppaffheight.m3 ppaffheight.m4 ppliftpair pprightpair 3eqtr3d ppafcancel $.
 $}
 
 ${

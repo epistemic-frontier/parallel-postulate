@@ -72,6 +72,8 @@ $$
 
 两个权重都非负且和为一，所以 $Y\in[X,Z]$。$F=G$ 时 $\beta=0$ 也成立。若 $X=Y$，从中心和一个角点中选取不同于 $Y$ 的辅助起点，先完成复制，再用端点介于关系消去辅助点。见 `ppjunit`、`ppprojmem`、`ppprojpos`、`ppprojdist`、`ppbuilditv`、`ppbuild`、`ppma4safe` 和 `ppma4`。
 
+在 `ppma4` 中，`pprchoose` 先给出 $w\in P$，满足 $w\ne Y$ 及 $X=Y\lor w=X$。由 `pprstart` 特化后使用一次非退化构造，得到 $Y\in[w,Z]$ 和距离等式。经 `pprapply` 消去 $w$，同一个 $Z$ 满足 $X=Y\lor Y\in[X,Z]$ 和距离等式。若 $X=Y$，`ppma4endpoint` 证明 $Y\in[Y,Z]$。全程没有重新选择 $Z$。原先按圆心与角点分开构造的 `ppma4deg` 仍可独立使用。
+
 ### A5 反过来识别同一对系数
 
 设 $X\ne Y$ 且 $Y=\sigma X+\tau Z$，其中 $\sigma,\tau\geq0$、$\sigma+\tau=1$，故 $\tau>0$。对任意第四点 $U$，先用仿射关系导出

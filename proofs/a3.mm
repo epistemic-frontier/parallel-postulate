@@ -18,25 +18,22 @@ $( Disk inequality in the multiplication notation of the Lorentz quotient. $)
   ppdisknd $p |- ( ph -> ( 9 - ( ( ( 1st ` A ) x. ( 1st ` A ) ) + ( ( 2nd ` A
     ) x. ( 2nd ` A ) ) ) ) e. RR ) $=
     wph c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv cmul co
-      caddc co c9 cr wcel wph 9re a1i wph cA c1st cfv cA c1st cfv cmul co cA
-      c2nd cfv cA c2nd cfv cmul co wph cA c1st cfv cA c1st cfv wph vu vv cA
-      cP ppma3.p ppma3.a ppdisk1red wph vu vv cA cP ppma3.p ppma3.a
-      ppdisk1red remulcld wph cA c2nd cfv cA c2nd cfv wph vu vv cA cP ppma3.p
-      ppma3.a ppdisk2red wph vu vv cA cP ppma3.p ppma3.a ppdisk2red remulcld
-      readdcld resubcld $.
+      caddc co c9 cr wcel wph 9re a1i wph cA c1st cfv cA c1st cfv cA c2nd cfv
+      cA c2nd cfv wph vu vv cA cP ppma3.p ppma3.a ppdisk1red wph vu vv cA cP
+      ppma3.p ppma3.a ppdisk1red wph vu vv cA cP ppma3.p ppma3.a ppdisk2red
+      wph vu vv cA cP ppma3.p ppma3.a ppdisk2red ppdotcl resubcld $.
 $( The diagonal Gram factor is strictly positive. $)
   ppdisknposd $p |- ( ph -> 0 < ( 9 - ( ( ( 1st ` A ) x. ( 1st ` A ) ) + ( (
     2nd ` A ) x. ( 2nd ` A ) ) ) ) ) $=
     wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv cmul co caddc
-      co c9 clt wbr cc0 c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA
-      c2nd cfv cmul co caddc co cmin co clt wbr wph vv vu cA cP ppma3.p
-      ppma3.a ppdiskradmd wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA
-      c2nd cfv cmul co caddc co c9 wph cA c1st cfv cA c1st cfv cmul co cA
-      c2nd cfv cA c2nd cfv cmul co wph cA c1st cfv cA c1st cfv wph vu vv cA
-      cP ppma3.p ppma3.a ppdisk1red wph vu vv cA cP ppma3.p ppma3.a
-      ppdisk1red remulcld wph cA c2nd cfv cA c2nd cfv wph vu vv cA cP ppma3.p
-      ppma3.a ppdisk2red wph vu vv cA cP ppma3.p ppma3.a ppdisk2red remulcld
-      readdcld c9 cr wcel wph 9re a1i posdifd mpbid $.
+      co c9 clt wbr cc0 c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd
+      cfv cmul co caddc co cmin co clt wbr wph vv vu cA cP ppma3.p ppma3.a
+      ppdiskradmd wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv
+      cmul co caddc co c9 wph cA c1st cfv cA c1st cfv cA c2nd cfv cA c2nd cfv
+      wph vu vv cA cP ppma3.p ppma3.a ppdisk1red wph vu vv cA cP ppma3.p
+      ppma3.a ppdisk1red wph vu vv cA cP ppma3.p ppma3.a ppdisk2red wph vu vv
+      cA cP ppma3.p ppma3.a ppdisk2red ppdotcl c9 cr wcel wph 9re a1i posdifd
+      mpbid $.
   ppdiskdiag $p |- ( ph -> ( ( ( 9 - ( ( ( 1st ` A ) x. ( 1st ` A ) ) + ( (
     2nd ` A ) x. ( 2nd ` A ) ) ) ) ^ 2 ) / ( ( 9 - ( ( ( 1st ` A ) x. ( 1st `
     A ) ) + ( ( 2nd ` A ) x. ( 2nd ` A ) ) ) ) x. ( 9 - ( ( ( 1st ` A ) x. (
@@ -50,20 +47,17 @@ ${
   ppma3.b $e |- ( ph -> B e. P ) $.
   ppdiskdotred $p |- ( ph -> ( ( ( 1st ` A ) x. ( 1st ` B ) ) + ( ( 2nd ` A )
     x. ( 2nd ` B ) ) ) e. RR ) $=
-    wph cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul co wph
-      cA c1st cfv cB c1st cfv wph vu vv cA cP ppma3.p ppma3.a ppdisk1red wph
-      vu vv cB cP ppma3.p ppma3.b ppdisk1red remulcld wph cA c2nd cfv cB c2nd
-      cfv wph vu vv cA cP ppma3.p ppma3.a ppdisk2red wph vu vv cB cP ppma3.p
-      ppma3.b ppdisk2red remulcld readdcld $.
+    wph cA c1st cfv cB c1st cfv cA c2nd cfv cB c2nd cfv wph vu vv cA cP
+      ppma3.p ppma3.a ppdisk1red wph vu vv cB cP ppma3.p ppma3.b ppdisk1red
+      wph vu vv cA cP ppma3.p ppma3.a ppdisk2red wph vu vv cB cP ppma3.p
+      ppma3.b ppdisk2red ppdotcl $.
   ppdisknred $p |- ( ph -> ( 9 - ( ( ( 1st ` A ) x. ( 1st ` B ) ) + ( ( 2nd `
     A ) x. ( 2nd ` B ) ) ) ) e. RR ) $=
     wph c9 cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul co
-      caddc co c9 cr wcel wph 9re a1i wph cA c1st cfv cB c1st cfv cmul co cA
-      c2nd cfv cB c2nd cfv cmul co wph cA c1st cfv cB c1st cfv wph vu vv cA
-      cP ppma3.p ppma3.a ppdisk1red wph vu vv cB cP ppma3.p ppma3.b
-      ppdisk1red remulcld wph cA c2nd cfv cB c2nd cfv wph vu vv cA cP ppma3.p
-      ppma3.a ppdisk2red wph vu vv cB cP ppma3.p ppma3.b ppdisk2red remulcld
-      readdcld resubcld $.
+      caddc co c9 cr wcel wph 9re a1i wph cA c1st cfv cB c1st cfv cA c2nd cfv
+      cB c2nd cfv wph vu vv cA cP ppma3.p ppma3.a ppdisk1red wph vu vv cB cP
+      ppma3.p ppma3.b ppdisk1red wph vu vv cA cP ppma3.p ppma3.a ppdisk2red
+      wph vu vv cB cP ppma3.p ppma3.b ppdisk2red ppdotcl resubcld $.
 ${
   ppma3.e $e |- ( ph -> ( ( ( 9 - ( ( ( 1st ` A ) x. ( 1st ` B ) ) + ( ( 2nd
     ` A ) x. ( 2nd ` B ) ) ) ) ^ 2 ) / ( ( 9 - ( ( ( 1st ` A ) x. ( 1st ` A )
@@ -76,30 +70,26 @@ $( A quotient of one implies the reverse polarization inequality. $)
     ) x. ( 2nd ` B ) ) ) + ( ( ( 1st ` A ) x. ( 1st ` B ) ) + ( ( 2nd ` A )
     x. ( 2nd ` B ) ) ) ) ) $=
     wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv cmul co caddc
-      co cB c1st cfv cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co
-      caddc co cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul
-      co caddc co wph cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv
-      cmul co wph cA c1st cfv cA c1st cfv wph vu vv cA cP ppma3.p ppma3.a
-      ppdisk1red wph vu vv cA cP ppma3.p ppma3.a ppdisk1red remulcld wph cA
-      c2nd cfv cA c2nd cfv wph vu vv cA cP ppma3.p ppma3.a ppdisk2red wph vu
-      vv cA cP ppma3.p ppma3.a ppdisk2red remulcld readdcld wph cB c1st cfv
-      cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co wph cB c1st cfv cB
-      c1st cfv wph vu vv cB cP ppma3.p ppma3.b ppdisk1red wph vu vv cB cP
-      ppma3.p ppma3.b ppdisk1red remulcld wph cB c2nd cfv cB c2nd cfv wph vu
-      vv cB cP ppma3.p ppma3.b ppdisk2red wph vu vv cB cP ppma3.p ppma3.b
-      ppdisk2red remulcld readdcld wph cA c1st cfv cB c1st cfv cmul co cA
-      c2nd cfv cB c2nd cfv cmul co wph cA c1st cfv cB c1st cfv wph vu vv cA
-      cP ppma3.p ppma3.a ppdisk1red wph vu vv cB cP ppma3.p ppma3.b
-      ppdisk1red remulcld wph cA c2nd cfv cB c2nd cfv wph vu vv cA cP ppma3.p
-      ppma3.a ppdisk2red wph vu vv cB cP ppma3.p ppma3.b ppdisk2red remulcld
-      readdcld wph c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv
+      co cB c1st cfv cB c1st cfv cmul co cB c2nd cfv cB c2nd cfv cmul co caddc
+      co cA c1st cfv cB c1st cfv cmul co cA c2nd cfv cB c2nd cfv cmul co caddc
+      co wph cA c1st cfv cA c1st cfv cA c2nd cfv cA c2nd cfv wph vu vv cA cP
+      ppma3.p ppma3.a ppdisk1red wph vu vv cA cP ppma3.p ppma3.a ppdisk1red
+      wph vu vv cA cP ppma3.p ppma3.a ppdisk2red wph vu vv cA cP ppma3.p
+      ppma3.a ppdisk2red ppdotcl wph cB c1st cfv cB c1st cfv cB c2nd cfv cB
+      c2nd cfv wph vu vv cB cP ppma3.p ppma3.b ppdisk1red wph vu vv cB cP
+      ppma3.p ppma3.b ppdisk1red wph vu vv cB cP ppma3.p ppma3.b ppdisk2red
+      wph vu vv cB cP ppma3.p ppma3.b ppdisk2red ppdotcl wph cA c1st cfv cB
+      c1st cfv cA c2nd cfv cB c2nd cfv wph vu vv cA cP ppma3.p ppma3.a
+      ppdisk1red wph vu vv cB cP ppma3.p ppma3.b ppdisk1red wph vu vv cA cP
+      ppma3.p ppma3.a ppdisk2red wph vu vv cB cP ppma3.p ppma3.b ppdisk2red
+      ppdotcl wph c9 cA c1st cfv cA c1st cfv cmul co cA c2nd cfv cA c2nd cfv
       cmul co caddc co cmin co c9 cB c1st cfv cB c1st cfv cmul co cB c2nd cfv
       cB c2nd cfv cmul co caddc co cmin co c9 cA c1st cfv cB c1st cfv cmul co
-      cA c2nd cfv cB c2nd cfv cmul co caddc co cmin co wph vv vu cA cP
-      ppma3.p ppma3.a ppdisknd wph vv vu cB cP ppma3.p ppma3.b ppdisknd wph
-      vv vu cA cB cP ppma3.p ppma3.a ppma3.b ppdisknred wph vv vu cA cP
-      ppma3.p ppma3.a ppdisknposd wph vv vu cB cP ppma3.p ppma3.b ppdisknposd
-      ppma3.e ppgramle ppdiskdual $.
+      cA c2nd cfv cB c2nd cfv cmul co caddc co cmin co wph vv vu cA cP ppma3.p
+      ppma3.a ppdisknd wph vv vu cB cP ppma3.p ppma3.b ppdisknd wph vv vu cA
+      cB cP ppma3.p ppma3.a ppma3.b ppdisknred wph vv vu cA cP ppma3.p ppma3.a
+      ppdisknposd wph vv vu cB cP ppma3.p ppma3.b ppdisknposd ppma3.e ppgramle
+      ppdiskdual $.
 $( The quotient separates coincident from distinct points. $)
   ppdisksame $p |- ( ph -> A = B ) $=
     wph vu vv cA cB cP ppma3.p ppma3.a ppma3.b wph cA c1st cfv cA c2nd cfv cB

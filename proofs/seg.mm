@@ -268,7 +268,7 @@ $( All disk intervals are carried onto the corresponding intervals of EEG at dim
   ppfima $p |- A. p e. P A. q e. P ( F " ( p I q ) ) = ( ( F ` p ) ( Itv ` (
     EEG ` 2 ) ) ( F ` q ) ) $=
     cF vp cv vq cv cI co cima vp cv cF cfv vq cv cF cfv c2 ceeng cfv citv cfv
-      co wceq vp vq cP vp cv cP wcel vq cv cP wcel wa vx vy vw vt vp cv vq cv
+      co wceq vp vq cP cP vp cv cP wcel vq cv cP wcel wa vx vy vw vt vp cv vq cv
       cP vi vj vk cF cI vs ppfima.p ppfima.f ppfima.i vp cv cP wcel vq cv cP
-      wcel simpl vp cv cP wcel vq cv cP wcel simpr ppfimad rgen2a $.
+      wcel simpl vp cv cP wcel vq cv cP wcel simpr ppfimad rgen2 $.
 $}

@@ -12,21 +12,19 @@ ${
   ppprojmuli $p |- ( ph -> ( W x. ( Z x. T ) ) = ( ( C x. ( Y x. T ) ) - ( E
     x. ( X x. T ) ) ) ) $=
     wph cW cZ cT cmul co cmul co cC cY cmul co cT cmul co cE cX cmul co cT
-      cmul co cmin co cC cY cT cmul co cmul co cE cX cT cmul co cmul co cmin
-      co wph cW cZ cT cmul co cmul co cW cZ cmul co cT cmul co cC cY cmul co
-      cE cX cmul co cmin co cT cmul co cC cY cmul co cT cmul co cE cX cmul co
-      cT cmul co cmin co wph cW cZ cmul co cT cmul co cW cZ cT cmul co cmul
-      co wph cW cZ cT wph cW ppprojmuli.3 recnd wph cZ ppprojmuli.6 recnd wph
-      cT ppprojmuli.7 recnd mulassd eqcomd wph cW cZ cmul co cC cY cmul co cE
-      cX cmul co cmin co cT cmul ppprojmuli.i oveq1d wph cC cY cmul co cE cX
-      cmul co cT wph cC cY cmul co wph cC cY ppprojmuli.1 ppprojmuli.5
-      remulcld recnd wph cE cX cmul co wph cE cX ppprojmuli.2 ppprojmuli.4
-      remulcld recnd wph cT ppprojmuli.7 recnd subdird 3eqtrd wph cC cY cmul
-      co cT cmul co cC cY cT cmul co cmul co cE cX cmul co cT cmul co cE cX
-      cT cmul co cmul co cmin wph cC cY cT wph cC ppprojmuli.1 recnd wph cY
-      ppprojmuli.5 recnd wph cT ppprojmuli.7 recnd mulassd wph cE cX cT wph
-      cE ppprojmuli.2 recnd wph cX ppprojmuli.4 recnd wph cT ppprojmuli.7
-      recnd mulassd oveq12d eqtrd $.
+      cmul co cmin cC cY cT cmul co cmul co cE cX cT cmul co cmul co wph cW cZ
+      cT cmul co cmul co cW cZ cmul co cT cmul co cC cY cmul co cE cX cmul co
+      cmin co cT cmul co cC cY cmul co cT cmul co cE cX cmul co cT cmul co
+      cmin co wph cW cZ cmul co cT cmul co cW cZ cT cmul co cmul co wph cW cZ
+      cT wph cW ppprojmuli.3 recnd wph cZ ppprojmuli.6 recnd wph cT
+      ppprojmuli.7 recnd mulassd eqcomd wph cW cZ cmul co cC cY cmul co cE cX
+      cmul co cmin co cT cmul ppprojmuli.i oveq1d wph cC cY cmul co cE cX cmul
+      co cT wph cC cY cmul co wph cC cY ppprojmuli.1 ppprojmuli.5 remulcld
+      recnd wph cE cX cmul co wph cE cX ppprojmuli.2 ppprojmuli.4 remulcld
+      recnd wph cT ppprojmuli.7 recnd subdird 3eqtrd wph cC cY cT wph cC
+      ppprojmuli.1 recnd wph cY ppprojmuli.5 recnd wph cT ppprojmuli.7 recnd
+      mulassd wph cE cX cT wph cE ppprojmuli.2 recnd wph cX ppprojmuli.4 recnd
+      wph cT ppprojmuli.7 recnd mulassd ppoveqtr $.
 $}
 
 ${
@@ -118,51 +116,46 @@ ${
   ppprojcan.s $e |- ( ph -> ( A - ( B x. R ) ) = S ) $.
   ppprojcan $p |- ( ph -> ( ( C x. ( K x. K ) ) - ( E x. ( ( H x. R ) x. K )
     ) ) = ( S x. K ) ) $=
-    wph cC cK cK cmul co cmul co cE cH cR cmul co cK cmul co cmul co cmin co
-      cA cK cmul co cB cR cmul co cK cmul co cmin co cS cK cmul co wph cC cK
-      cK cmul co cmul co cA cK cmul co cE cH cR cmul co cK cmul co cmul co cB
-      cR cmul co cK cmul co cmin wph cC cK cK cmul co cmul co cC cK cmul co
-      cK cmul co cA cK cmul co wph cC cK cmul co cK cmul co cC cK cK cmul co
-      cmul co wph cC cK cK wph cC ppprojcan.3 recnd wph cK ppprojcan.6 recnd
-      wph cK ppprojcan.6 recnd mulassd eqcomd wph cC cK cmul co cA cK cmul
-      wph cC cK cmul co cA cK cdiv co cK cmul co cA wph cC cA cK cdiv co cK
-      cmul ppprojcan.c oveq1d wph cA cK wph cA ppprojcan.1 recnd wph cK
-      ppprojcan.6 recnd wph cK ppprojcan.k gt0ne0d divcan1d eqtrd oveq1d
-      eqtrd wph cE cH cR cmul co cK cmul co cmul co cE cH cR cmul co cmul co
-      cK cmul co cB cR cmul co cK cmul co wph cE cH cR cmul co cmul co cK
-      cmul co cE cH cR cmul co cK cmul co cmul co wph cE cH cR cmul co cK wph
-      cE ppprojcan.4 recnd wph cH cR cmul co wph cH cR ppprojcan.5
+    wph cC cK cK cmul co cmul co cE cH cR cmul co cK cmul co cmul cmin cA cK
+      cmul co cB cR cmul co cK cmul co cS cK cmul co wph cC cK cK cmul co cmul
+      co cC cK cmul co cK cmul co cA cK cmul co wph cC cK cmul co cK cmul co
+      cC cK cK cmul co cmul co wph cC cK cK wph cC ppprojcan.3 recnd wph cK
+      ppprojcan.6 recnd wph cK ppprojcan.6 recnd mulassd eqcomd wph cC cK cmul
+      co cA cK cmul wph cC cK cmul co cA cK cdiv co cK cmul co cA wph cC cA cK
+      cdiv co cK cmul ppprojcan.c oveq1d wph cA cK wph cA ppprojcan.1 recnd
+      wph cK ppprojcan.6 recnd wph cK ppprojcan.k gt0ne0d divcan1d eqtrd
+      oveq1d eqtrd wph cE cH cR cmul co cK cmul co cmul co cE cH cR cmul co
+      cmul co cK cmul co cB cR cmul co cK cmul co wph cE cH cR cmul co cmul co
+      cK cmul co cE cH cR cmul co cK cmul co cmul co wph cE cH cR cmul co cK
+      wph cE ppprojcan.4 recnd wph cH cR cmul co wph cH cR ppprojcan.5
       ppprojcan.7 remulcld recnd wph cK ppprojcan.6 recnd mulassd eqcomd wph
-      cE cH cR cmul co cmul co cB cR cmul co cK cmul wph cE cH cR cmul co
-      cmul co cE cH cmul co cR cmul co cB cR cmul co wph cE cH cmul co cR
-      cmul co cE cH cR cmul co cmul co wph cE cH cR wph cE ppprojcan.4 recnd
-      wph cH ppprojcan.5 recnd wph cR ppprojcan.7 recnd mulassd eqcomd wph cE
-      cH cmul co cB cR cmul wph cE cH cmul co cB cH cdiv co cH cmul co cB wph
-      cE cB cH cdiv co cH cmul ppprojcan.e oveq1d wph cB cH wph cB
-      ppprojcan.2 recnd wph cH ppprojcan.5 recnd wph cH ppprojcan.h gt0ne0d
-      divcan1d eqtrd oveq1d eqtrd oveq1d eqtrd oveq12d wph cA cB cR cmul co
-      cmin co cK cmul co cA cK cmul co cB cR cmul co cK cmul co cmin co cS cK
-      cmul co wph cA cB cR cmul co cK wph cA ppprojcan.1 recnd wph cB cR cmul
-      co wph cB cR ppprojcan.2 ppprojcan.7 remulcld recnd wph cK ppprojcan.6
-      recnd subdird wph cA cB cR cmul co cmin co cS cK cmul ppprojcan.s
-      oveq1d eqtr3d eqtrd $.
+      cE cH cR cmul co cmul co cB cR cmul co cK cmul wph cE cH cR cmul co cmul
+      co cE cH cmul co cR cmul co cB cR cmul co wph cE cH cmul co cR cmul co
+      cE cH cR cmul co cmul co wph cE cH cR wph cE ppprojcan.4 recnd wph cH
+      ppprojcan.5 recnd wph cR ppprojcan.7 recnd mulassd eqcomd wph cE cH cmul
+      co cB cR cmul wph cE cH cmul co cB cH cdiv co cH cmul co cB wph cE cB cH
+      cdiv co cH cmul ppprojcan.e oveq1d wph cB cH wph cB ppprojcan.2 recnd
+      wph cH ppprojcan.5 recnd wph cH ppprojcan.h gt0ne0d divcan1d eqtrd
+      oveq1d eqtrd oveq1d eqtrd wph cA cB cR cmul co cmin co cK cmul co cA cK
+      cmul co cB cR cmul co cK cmul co cmin co cS cK cmul co wph cA cB cR cmul
+      co cK wph cA ppprojcan.1 recnd wph cB cR cmul co wph cB cR ppprojcan.2
+      ppprojcan.7 remulcld recnd wph cK ppprojcan.6 recnd subdird wph cA cB cR
+      cmul co cmin co cS cK cmul ppprojcan.s oveq1d eqtr3d ppnested $.
 $}
 
 ${
   ppprojrec.1 $e |- ( ph -> W e. RR ) $.
   ppprojrec.w $e |- ( ph -> 0 < W ) $.
   ppprojrec $p |- ( ph -> ( W x. ( sqrt ` ( 1 / ( W ^ 2 ) ) ) ) = 1 ) $=
-    wph cW c1 cW c2 cexp co cdiv co csqrt cfv cmul co cW c1 cW cdiv co cmul
-      co c1 wph c1 cW c2 cexp co cdiv co csqrt cfv c1 cW cdiv co cW cmul wph
-      c1 cW c2 cexp co cdiv co csqrt cfv c1 csqrt cfv cW c2 cexp co csqrt cfv
-      cdiv co c1 cW cdiv co wph c1 cW c2 cexp co c1 cr wcel wph 1re a1i cc0
-      c1 cle wbr wph 0le1 a1i wph cW c2 cexp co wph cW ppprojrec.1 resqcld
-      wph cW ppprojrec.1 wph cW ppprojrec.w gt0ne0d sqgt0d elrpd sqrtdivd wph
-      c1 csqrt cfv c1 cW c2 cexp co csqrt cfv cW cdiv c1 csqrt cfv c1 wceq
+    wph cW c1 cW c2 cexp co cdiv co csqrt cfv cmul c1 cW cdiv co c1 wph c1 cW
+      c2 cexp co cdiv co csqrt cfv c1 csqrt cfv cW c2 cexp co csqrt cfv cdiv
+      c1 cW wph c1 cW c2 cexp co c1 cr wcel wph 1re a1i cc0 c1 cle wbr wph
+      0le1 a1i wph cW c2 cexp co wph cW ppprojrec.1 resqcld wph cW ppprojrec.1
+      wph cW ppprojrec.w gt0ne0d sqgt0d elrpd sqrtdivd c1 csqrt cfv c1 wceq
       wph sqrt1 a1i wph cW ppprojrec.1 wph cc0 cW cc0 cr wcel wph 0re a1i
-      ppprojrec.1 ppprojrec.w ltled sqrtsqd oveq12d eqtrd oveq2d wph c1 cW
-      wph c1 c1 cr wcel wph 1re a1i recnd wph cW ppprojrec.1 recnd wph cW
-      ppprojrec.w gt0ne0d divcan2d eqtrd $.
+      ppprojrec.1 ppprojrec.w ltled sqrtsqd ppoveqtr wph c1 cW wph c1 c1 cr
+      wcel wph 1re a1i recnd wph cW ppprojrec.1 recnd wph cW ppprojrec.w
+      gt0ne0d divcan2d ppovright $.
 $}
 
 ${
@@ -245,63 +238,57 @@ $( Affine linearity of the unnormalized pairing after clearing W. $)
     1st ` Y ) ) + ( ( 2nd ` Y ) x. ( 2nd ` Y ) ) ) ) ) - ( E x. ( 9 - ( ( (
     1st ` X ) x. ( 1st ` Y ) ) + ( ( 2nd ` X ) x. ( 2nd ` Y ) ) ) ) ) ) ) $=
     wph cC cE cW cX c1st cfv cY c1st cfv cmul co cX c2nd cfv cY c2nd cfv cmul
-      co caddc co cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
-      cmul co caddc co cZ c1st cfv cY c1st cfv cmul co cZ c2nd cfv cY c2nd
-      cfv cmul co caddc co ppproj.3 ppproj.4 ppproj.7 wph cX c1st cfv cY c1st
-      cfv cmul co cX c2nd cfv cY c2nd cfv cmul co wph cX c1st cfv cY c1st cfv
-      wph vu vv cX cP ppproj.p ppproj.x ppdisk1red wph vu vv cY cP ppproj.p
-      ppproj.y ppdisk1red remulcld wph cX c2nd cfv cY c2nd cfv wph vu vv cX
-      cP ppproj.p ppproj.x ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk2red remulcld readdcld wph cY c1st cfv cY c1st cfv cmul co cY
-      c2nd cfv cY c2nd cfv cmul co wph cY c1st cfv cY c1st cfv wph vu vv cY
-      cP ppproj.p ppproj.y ppdisk1red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk1red remulcld wph cY c2nd cfv cY c2nd cfv wph vu vv cY cP
-      ppproj.p ppproj.y ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk2red remulcld readdcld wph cZ c1st cfv cY c1st cfv cmul co cZ
-      c2nd cfv cY c2nd cfv cmul co wph cZ c1st cfv cY c1st cfv wph vu vv cZ
-      cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6
-      ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk1red wph vu vv cY
-      cP ppproj.p ppproj.y ppdisk1red remulcld wph cZ c2nd cfv cY c2nd cfv
+      co caddc co cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul
+      co caddc co cZ c1st cfv cY c1st cfv cmul co cZ c2nd cfv cY c2nd cfv cmul
+      co caddc co ppproj.3 ppproj.4 ppproj.7 wph cX c1st cfv cY c1st cfv cX
+      c2nd cfv cY c2nd cfv wph vu vv cX cP ppproj.p ppproj.x ppdisk1red wph vu
+      vv cY cP ppproj.p ppproj.y ppdisk1red wph vu vv cX cP ppproj.p ppproj.x
+      ppdisk2red wph vu vv cY cP ppproj.p ppproj.y ppdisk2red ppdotcl wph cY
+      c1st cfv cY c1st cfv cY c2nd cfv cY c2nd cfv wph vu vv cY cP ppproj.p
+      ppproj.y ppdisk1red wph vu vv cY cP ppproj.p ppproj.y ppdisk1red wph vu
+      vv cY cP ppproj.p ppproj.y ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
+      ppdisk2red ppdotcl wph cZ c1st cfv cY c1st cfv cZ c2nd cfv cY c2nd cfv
       wph vu vv cZ cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p ppproj.5
-      ppproj.6 ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk2red wph
-      vu vv cY cP ppproj.p ppproj.y ppdisk2red remulcld readdcld ppproj.w wph
-      cZ c1st cfv cY c1st cfv cmul co cZ c2nd cfv cY c2nd cfv cmul co cC cX
-      c1st cfv cY c1st cfv cmul co cE cX c2nd cfv cY c2nd cfv cmul co cW cY
-      c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co ppproj.3
-      ppproj.4 ppproj.7 wph cZ c1st cfv cY c1st cfv wph vu vv cZ cP ppproj.p
-      wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6 ppproj.7 ppproj.ne
-      ppproj.z ppproj.n ppprojmem ppdisk1red wph vu vv cY cP ppproj.p
-      ppproj.y ppdisk1red remulcld wph cZ c2nd cfv cY c2nd cfv wph vu vv cZ
-      cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6
-      ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk2red wph vu vv cY
-      cP ppproj.p ppproj.y ppdisk2red remulcld wph cX c1st cfv cY c1st cfv
-      wph vu vv cX cP ppproj.p ppproj.x ppdisk1red wph vu vv cY cP ppproj.p
-      ppproj.y ppdisk1red remulcld wph cX c2nd cfv cY c2nd cfv wph vu vv cX
-      cP ppproj.p ppproj.x ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk2red remulcld wph cY c1st cfv cY c1st cfv wph vu vv cY cP
-      ppproj.p ppproj.y ppdisk1red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk1red remulcld wph cY c2nd cfv cY c2nd cfv wph vu vv cY cP
-      ppproj.p ppproj.y ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk2red remulcld wph cC cY c1st cfv cE cW cX c1st cfv cY c1st cfv cZ
-      c1st cfv ppproj.3 ppproj.4 ppproj.7 wph vu vv cX cP ppproj.p ppproj.x
-      ppdisk1red wph vu vv cY cP ppproj.p ppproj.y ppdisk1red wph vu vv cZ cP
-      ppproj.p wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6 ppproj.7
-      ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk1red wph vu vv cY cP
-      ppproj.p ppproj.y ppdisk1red wph cW cZ c1st cfv cmul co cW cL cW cdiv
-      co cmul co cL cC cY c1st cfv cmul co cE cX c1st cfv cmul co cmin co wph
-      cZ c1st cfv cL cW cdiv co cW cmul wph cL cM cW cZ ppproj.z ppproj1
-      oveq2d wph cL cW wph cL ppproj.5 recnd wph cW ppproj.7 recnd ppproj.ne
-      divcan2d ppproj.l 3eqtrd ppprojmuli wph cC cY c2nd cfv cE cW cX c2nd
-      cfv cY c2nd cfv cZ c2nd cfv ppproj.3 ppproj.4 ppproj.7 wph vu vv cX cP
-      ppproj.p ppproj.x ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
-      ppdisk2red wph vu vv cZ cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p
+      ppproj.6 ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk1red wph
+      vu vv cY cP ppproj.p ppproj.y ppdisk1red wph vu vv cZ cP ppproj.p wph vv
+      vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6 ppproj.7 ppproj.ne ppproj.z
+      ppproj.n ppprojmem ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
+      ppdisk2red ppdotcl ppproj.w wph cZ c1st cfv cY c1st cfv cmul co cZ c2nd
+      cfv cY c2nd cfv cmul co cC cX c1st cfv cY c1st cfv cmul co cE cX c2nd
+      cfv cY c2nd cfv cmul co cW cY c1st cfv cY c1st cfv cmul co cY c2nd cfv
+      cY c2nd cfv cmul co ppproj.3 ppproj.4 ppproj.7 wph cZ c1st cfv cY c1st
+      cfv wph vu vv cZ cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p ppproj.5
+      ppproj.6 ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem ppdisk1red wph
+      vu vv cY cP ppproj.p ppproj.y ppdisk1red remulcld wph cZ c2nd cfv cY
+      c2nd cfv wph vu vv cZ cP ppproj.p wph vv vu cP cL cM cW cZ ppproj.p
       ppproj.5 ppproj.6 ppproj.7 ppproj.ne ppproj.z ppproj.n ppprojmem
-      ppdisk2red wph vu vv cY cP ppproj.p ppproj.y ppdisk2red wph cW cZ c2nd
-      cfv cmul co cW cM cW cdiv co cmul co cM cC cY c2nd cfv cmul co cE cX
-      c2nd cfv cmul co cmin co wph cZ c2nd cfv cM cW cdiv co cW cmul wph cL
-      cM cW cZ ppproj.z ppproj2 oveq2d wph cM cW wph cM ppproj.6 recnd wph cW
-      ppproj.7 recnd ppproj.ne divcan2d ppproj.m 3eqtrd ppprojmuli ppprojsum
-      ppprojfn $.
+      ppdisk2red wph vu vv cY cP ppproj.p ppproj.y ppdisk2red remulcld wph cX
+      c1st cfv cY c1st cfv wph vu vv cX cP ppproj.p ppproj.x ppdisk1red wph vu
+      vv cY cP ppproj.p ppproj.y ppdisk1red remulcld wph cX c2nd cfv cY c2nd
+      cfv wph vu vv cX cP ppproj.p ppproj.x ppdisk2red wph vu vv cY cP
+      ppproj.p ppproj.y ppdisk2red remulcld wph cY c1st cfv cY c1st cfv wph vu
+      vv cY cP ppproj.p ppproj.y ppdisk1red wph vu vv cY cP ppproj.p ppproj.y
+      ppdisk1red remulcld wph cY c2nd cfv cY c2nd cfv wph vu vv cY cP ppproj.p
+      ppproj.y ppdisk2red wph vu vv cY cP ppproj.p ppproj.y ppdisk2red
+      remulcld wph cC cY c1st cfv cE cW cX c1st cfv cY c1st cfv cZ c1st cfv
+      ppproj.3 ppproj.4 ppproj.7 wph vu vv cX cP ppproj.p ppproj.x ppdisk1red
+      wph vu vv cY cP ppproj.p ppproj.y ppdisk1red wph vu vv cZ cP ppproj.p
+      wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6 ppproj.7 ppproj.ne
+      ppproj.z ppproj.n ppprojmem ppdisk1red wph vu vv cY cP ppproj.p ppproj.y
+      ppdisk1red wph cW cZ c1st cfv cmul co cW cL cW cdiv co cmul co cL cC cY
+      c1st cfv cmul co cE cX c1st cfv cmul co cmin co wph cZ c1st cfv cL cW
+      cdiv co cW cmul wph cL cM cW cZ ppproj.z ppproj1 oveq2d wph cL cW wph cL
+      ppproj.5 recnd wph cW ppproj.7 recnd ppproj.ne divcan2d ppproj.l 3eqtrd
+      ppprojmuli wph cC cY c2nd cfv cE cW cX c2nd cfv cY c2nd cfv cZ c2nd cfv
+      ppproj.3 ppproj.4 ppproj.7 wph vu vv cX cP ppproj.p ppproj.x ppdisk2red
+      wph vu vv cY cP ppproj.p ppproj.y ppdisk2red wph vu vv cZ cP ppproj.p
+      wph vv vu cP cL cM cW cZ ppproj.p ppproj.5 ppproj.6 ppproj.7 ppproj.ne
+      ppproj.z ppproj.n ppprojmem ppdisk2red wph vu vv cY cP ppproj.p ppproj.y
+      ppdisk2red wph cW cZ c2nd cfv cmul co cW cM cW cdiv co cmul co cM cC cY
+      c2nd cfv cmul co cE cX c2nd cfv cmul co cmin co wph cZ c2nd cfv cM cW
+      cdiv co cW cmul wph cL cM cW cZ ppproj.z ppproj2 oveq2d wph cM cW wph cM
+      ppproj.6 recnd wph cW ppproj.7 recnd ppproj.ne divcan2d ppproj.m 3eqtrd
+      ppprojmuli ppprojsum ppprojfn $.
   ppprojsk $p |- ( ph -> ( W x. ( 9 - ( ( ( 1st ` Z ) x. ( 1st ` Y ) ) + ( (
     2nd ` Z ) x. ( 2nd ` Y ) ) ) ) ) = ( S x. ( sqrt ` ( 9 - ( ( ( 1st ` Y )
     x. ( 1st ` Y ) ) + ( ( 2nd ` Y ) x. ( 2nd ` Y ) ) ) ) ) ) ) $=
@@ -309,50 +296,40 @@ $( Affine linearity of the unnormalized pairing after clearing W. $)
       caddc co cmin co cmul co cC c9 cY c1st cfv cY c1st cfv cmul co cY c2nd
       cfv cY c2nd cfv cmul co caddc co cmin co cmul co cE c9 cX c1st cfv cY
       c1st cfv cmul co cX c2nd cfv cY c2nd cfv cmul co caddc co cmin co cmul
-      co cmin co cC c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd
-      cfv cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul
-      co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
-      cmul co cE c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv
-      cmul co caddc co cmin co csqrt cfv cX cY cD co csqrt cfv cmul co c9 cY
-      c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co
-      cmin co csqrt cfv cmul co cmul co cmin co cS c9 cY c1st cfv cY c1st cfv
-      cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co wph vv vu cA cB cC cD cP cS vi vj cE cL cM cW cX cY cZ ppproj.p
-      ppproj.d ppproj.x ppproj.y ppproj.1 ppproj.2 ppproj.3 ppproj.4 ppproj.5
-      ppproj.6 ppproj.7 ppproj.8 ppproj.s ppproj.a ppproj.c ppproj.e ppproj.w
-      ppproj.l ppproj.m ppproj.ne ppproj.z ppproj.n ppprojlin wph cC c9 cY
-      c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co
-      cmin co cmul co cC c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY
-      c2nd cfv cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv
-      cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co cmul co cE c9 cX c1st cfv cY c1st cfv cmul co cX c2nd cfv cY c2nd
-      cfv cmul co caddc co cmin co cmul co cE c9 cX c1st cfv cX c1st cfv cmul
-      co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cX cY cD
-      co csqrt cfv cmul co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cmul co cmin wph c9
-      cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc
-      co cmin co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
-      cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co
-      cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cC
-      cmul wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
-      cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co
-      cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co c9
-      cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc
-      co cmin co wph vv vu cY cP ppproj.p ppproj.y pplifthmul eqcomd oveq2d
-      wph c9 cX c1st cfv cY c1st cfv cmul co cX c2nd cfv cY c2nd cfv cmul co
-      caddc co cmin co c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd
-      cfv cmul co caddc co cmin co csqrt cfv cX cY cD co csqrt cfv cmul co c9
-      cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc
-      co cmin co csqrt cfv cmul co cE cmul wph vv vu cX cY cD cP vi vj
-      ppproj.p ppproj.d ppproj.x ppproj.y ppliftpair oveq2d oveq12d wph cA cB
-      cC cX cY cD co csqrt cfv cS cE c9 cX c1st cfv cX c1st cfv cmul co cX
-      c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv
+      co cmin co cC c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
+      cmul co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY
+      c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cmul co
+      cE c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co
+      caddc co cmin co csqrt cfv cX cY cD co csqrt cfv cmul co c9 cY c1st cfv
       cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co
+      csqrt cfv cmul co cmul co cmin co cS c9 cY c1st cfv cY c1st cfv cmul co
+      cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co wph
+      vv vu cA cB cC cD cP cS vi vj cE cL cM cW cX cY cZ ppproj.p ppproj.d
+      ppproj.x ppproj.y ppproj.1 ppproj.2 ppproj.3 ppproj.4 ppproj.5 ppproj.6
+      ppproj.7 ppproj.8 ppproj.s ppproj.a ppproj.c ppproj.e ppproj.w ppproj.l
+      ppproj.m ppproj.ne ppproj.z ppproj.n ppprojlin wph cC c9 cY c1st cfv cY
+      c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co c9 cY
+      c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co
+      cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cmul co cE c9 cX c1st cfv cY c1st
+      cfv cmul co cX c2nd cfv cY c2nd cfv cmul co caddc co cmin co c9 cX c1st
+      cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co
+      csqrt cfv cX cY cD co csqrt cfv cmul co c9 cY c1st cfv cY c1st cfv cmul
+      co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
+      cmin wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul
+      co caddc co cmin co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd
+      cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co c9 cY c1st
+      cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co
+      wph vv vu cY cP ppproj.p ppproj.y pplifthmul eqcomd wph vv vu cX cY cD
+      cP vi vj ppproj.p ppproj.d ppproj.x ppproj.y ppliftpair pprightpair wph
+      cA cB cC cX cY cD co csqrt cfv cS cE c9 cX c1st cfv cX c1st cfv cmul co
+      cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv c9 cY c1st
+      cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co
       csqrt cfv ppproj.1 ppproj.2 ppproj.3 ppproj.4 wph vv vu cX cP ppproj.p
-      ppproj.x pplifthre wph vv vu cY cP ppproj.p ppproj.y pplifthre wph vv
-      vu cX cY cD cP vi vj ppproj.p ppproj.d ppproj.x ppproj.y ppliftmre wph
-      vv vu cX cP ppproj.p ppproj.x pplifthpos wph vv vu cY cP ppproj.p
-      ppproj.y pplifthpos ppproj.c ppproj.e ppproj.a ppprojcan 3eqtrd $.
+      ppproj.x pplifthre wph vv vu cY cP ppproj.p ppproj.y pplifthre wph vv vu
+      cX cY cD cP vi vj ppproj.p ppproj.d ppproj.x ppproj.y ppliftmre wph vv
+      vu cX cP ppproj.p ppproj.x pplifthpos wph vv vu cY cP ppproj.p ppproj.y
+      pplifthpos ppproj.c ppproj.e ppproj.a ppprojcan 3eqtrd $.
 $( Two positive pairings force the time coordinate to be positive. $)
   ppprojpos $p |- ( ph -> 0 < W ) $=
     wph cc0 cW clt wbr cc0 cW c9 cZ c1st cfv cY c1st cfv cmul co cZ c2nd cfv
@@ -376,16 +353,14 @@ $( Two positive pairings force the time coordinate to be positive. $)
   ppprojwh $p |- ( ph -> ( W x. ( sqrt ` ( 9 - ( ( ( 1st ` Z ) x. ( 1st ` Z )
     ) + ( ( 2nd ` Z ) x. ( 2nd ` Z ) ) ) ) ) ) = 1 ) $=
     wph cW c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cW c1 cW c2 cexp co cdiv co csqrt
-      cfv cmul co c1 wph c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
-      c2nd cfv cmul co caddc co cmin co csqrt cfv c1 cW c2 cexp co cdiv co
-      csqrt cfv cW cmul wph c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
-      c2nd cfv cmul co caddc co cmin co c1 cW c2 cexp co cdiv co csqrt wph cL
-      cM cW cZ ppproj.z ppproj.n ppprojmag fveq2d oveq2d wph cW ppproj.7 wph
-      vv vu cA cB cC cD cP cS vi vj cE cL cM cW cX cY cZ ppproj.p ppproj.d
-      ppproj.x ppproj.y ppproj.1 ppproj.2 ppproj.3 ppproj.4 ppproj.5 ppproj.6
-      ppproj.7 ppproj.8 ppproj.s ppproj.a ppproj.c ppproj.e ppproj.w ppproj.l
-      ppproj.m ppproj.ne ppproj.z ppproj.n ppprojpos ppprojrec eqtrd $.
+      caddc co cmin co csqrt cfv cmul c1 cW c2 cexp co cdiv co csqrt cfv c1
+      wph c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
+      caddc co cmin co c1 cW c2 cexp co cdiv co csqrt wph cL cM cW cZ ppproj.z
+      ppproj.n ppprojmag fveq2d wph cW ppproj.7 wph vv vu cA cB cC cD cP cS vi
+      vj cE cL cM cW cX cY cZ ppproj.p ppproj.d ppproj.x ppproj.y ppproj.1
+      ppproj.2 ppproj.3 ppproj.4 ppproj.5 ppproj.6 ppproj.7 ppproj.8 ppproj.s
+      ppproj.a ppproj.c ppproj.e ppproj.w ppproj.l ppproj.m ppproj.ne ppproj.z
+      ppproj.n ppprojpos ppprojrec ppovright $.
 $( The normalized pairing of the starting and projected points is precisely S. $)
   ppprojm $p |- ( ph -> ( sqrt ` ( Y D Z ) ) = S ) $=
     wph cY cZ cD co csqrt cfv cZ cY cD co csqrt cfv cS wph vv vu cY cZ cD cP

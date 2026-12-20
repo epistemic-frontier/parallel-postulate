@@ -19,6 +19,15 @@ $( Eliminate the complementary coefficient. $)
 $}
 
 ${
+  ppunitre.1 $e |- ( ph -> A e. ( 0 [,] 1 ) ) $.
+  $( A real unit interval parameter is real. $)
+  ppunitre $p |- ( ph -> A e. RR ) $=
+    wph cA cr wcel cc0 cA cle wbr cA c1 cle wbr wph cA cc0 c1 cicc co wcel cA
+      cr wcel cc0 cA cle wbr cA c1 cle wbr w3a ppunitre.1 cA elicc01 sylib
+      simp1d $.
+$}
+
+${
   ppaschunit.1 $e |- ( ph -> R e. ( 0 [,] 1 ) ) $.
 $( Every unit-interval parameter gives two admissible affine weights. $)
   ppaschunit $p |- ( ph -> ( 0 <_ ( 1 - R ) /\ 0 <_ R /\ ( ( 1 - R ) + R ) =
@@ -26,15 +35,11 @@ $( Every unit-interval parameter gives two admissible affine weights. $)
     wph cc0 c1 cR cmin co cle wbr cc0 cR cle wbr c1 cR cmin co cR caddc co c1
       wceq wph cc0 c1 cR cmin co cle wbr cR c1 cle wbr wph cR cr wcel cc0 cR
       cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle
-      wbr cR c1 cle wbr w3a ppaschunit.1 cR elicc01 sylib simp3d wph c1 cR
-      wph 1red wph cR cr wcel cc0 cR cle wbr cR c1 cle wbr wph cR cc0 c1 cicc
-      co wcel cR cr wcel cc0 cR cle wbr cR c1 cle wbr w3a ppaschunit.1 cR
-      elicc01 sylib simp1d subge0d mpbird wph cR cr wcel cc0 cR cle wbr cR c1
-      cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle wbr cR c1 cle
-      wbr w3a ppaschunit.1 cR elicc01 sylib simp2d wph c1 cR wph 1cnd wph cR
-      wph cR cr wcel cc0 cR cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel
-      cR cr wcel cc0 cR cle wbr cR c1 cle wbr w3a ppaschunit.1 cR elicc01
-      sylib simp1d recnd npcand 3jca $.
+      wbr cR c1 cle wbr w3a ppaschunit.1 cR elicc01 sylib simp3d wph c1 cR wph
+      1red wph cR ppaschunit.1 ppunitre subge0d mpbird wph cR cr wcel cc0 cR
+      cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle
+      wbr cR c1 cle wbr w3a ppaschunit.1 cR elicc01 sylib simp2d wph c1 cR wph
+      1cnd wph cR wph cR ppaschunit.1 ppunitre recnd npcand 3jca $.
 $}
 
 ${
@@ -91,104 +96,78 @@ $( The two affine expressions for the intersection agree in each coordinate. $)
       co caddc co cR cY cmul co c1 cR cmin co cT cmul co cZ cmul co caddc co
       cQ cX cmul co caddc co c1 cR cmin co cU cmul co cR cY cmul co caddc co
       c1 cQ cmin co cV cmul co cQ cX cmul co caddc co wph cQ cX cmul co c1 cR
-      cmin co cT cmul co cZ cmul co caddc co cR cY cmul co caddc co cQ cX
-      cmul co cR cY cmul co caddc co c1 cR cmin co cT cmul co cZ cmul co
-      caddc co cR cY cmul co cQ cX cmul co caddc co c1 cR cmin co cT cmul co
-      cZ cmul co caddc co cR cY cmul co c1 cR cmin co cT cmul co cZ cmul co
-      caddc co cQ cX cmul co caddc co wph cQ cX cmul co c1 cR cmin co cT cmul
-      co cZ cmul co cR cY cmul co wph cQ cX wph cQ wph cQ cr wcel cc0 cQ cle
-      wbr cQ c1 cle wbr wph cQ cc0 c1 cicc co wcel cQ cr wcel cc0 cQ cle wbr
-      cQ c1 cle wbr w3a ppaschcoord.15 cQ elicc01 sylib simp1d recnd wph cX
-      ppaschcoord.1 recnd mulcld wph c1 cR cmin co cT cmul co cZ wph c1 cR
-      cmin co cT wph c1 cR cmin co wph c1 cR wph 1red wph cR cr wcel cc0 cR
-      cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle
-      wbr cR c1 cle wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d resubcld
+      cmin co cT cmul co cZ cmul co caddc co cR cY cmul co caddc co cQ cX cmul
+      co cR cY cmul co caddc co c1 cR cmin co cT cmul co cZ cmul co caddc co
+      cR cY cmul co cQ cX cmul co caddc co c1 cR cmin co cT cmul co cZ cmul co
+      caddc co cR cY cmul co c1 cR cmin co cT cmul co cZ cmul co caddc co cQ
+      cX cmul co caddc co wph cQ cX cmul co c1 cR cmin co cT cmul co cZ cmul
+      co cR cY cmul co wph cQ cX wph cQ wph cQ ppaschcoord.15 ppunitre recnd
+      wph cX ppaschcoord.1 recnd mulcld wph c1 cR cmin co cT cmul co cZ wph c1
+      cR cmin co cT wph c1 cR cmin co wph c1 cR wph 1red wph cR ppaschcoord.14
+      ppunitre resubcld recnd wph cT ppaschcoord.5 recnd mulcld wph cZ
+      ppaschcoord.3 recnd mulcld wph cR cY wph cR wph cR ppaschcoord.14
+      ppunitre recnd wph cY ppaschcoord.2 recnd mulcld add32d wph cQ cX cmul
+      co cR cY cmul co caddc co cR cY cmul co cQ cX cmul co caddc co c1 cR
+      cmin co cT cmul co cZ cmul co caddc wph cQ cX cmul co cR cY cmul co wph
+      cQ cX wph cQ wph cQ ppaschcoord.15 ppunitre recnd wph cX ppaschcoord.1
+      recnd mulcld wph cR cY wph cR wph cR ppaschcoord.14 ppunitre recnd wph
+      cY ppaschcoord.2 recnd mulcld ppaddswap oveq1d wph cR cY cmul co cQ cX
+      cmul co c1 cR cmin co cT cmul co cZ cmul co wph cR cY wph cR wph cR
+      ppaschcoord.14 ppunitre recnd wph cY ppaschcoord.2 recnd mulcld wph cQ
+      cX wph cQ wph cQ ppaschcoord.15 ppunitre recnd wph cX ppaschcoord.1
+      recnd mulcld wph c1 cR cmin co cT cmul co cZ wph c1 cR cmin co cT wph c1
+      cR cmin co wph c1 cR wph 1red wph cR ppaschcoord.14 ppunitre resubcld
       recnd wph cT ppaschcoord.5 recnd mulcld wph cZ ppaschcoord.3 recnd
-      mulcld wph cR cY wph cR wph cR cr wcel cc0 cR cle wbr cR c1 cle wbr wph
-      cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle wbr cR c1 cle wbr w3a
-      ppaschcoord.14 cR elicc01 sylib simp1d recnd wph cY ppaschcoord.2 recnd
-      mulcld add32d wph cQ cX cmul co cR cY cmul co caddc co cR cY cmul co cQ
-      cX cmul co caddc co c1 cR cmin co cT cmul co cZ cmul co caddc wph cQ cX
-      cmul co cR cY cmul co wph cQ cX wph cQ wph cQ cr wcel cc0 cQ cle wbr cQ
-      c1 cle wbr wph cQ cc0 c1 cicc co wcel cQ cr wcel cc0 cQ cle wbr cQ c1
-      cle wbr w3a ppaschcoord.15 cQ elicc01 sylib simp1d recnd wph cX
-      ppaschcoord.1 recnd mulcld wph cR cY wph cR wph cR cr wcel cc0 cR cle
-      wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle wbr
-      cR c1 cle wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d recnd wph cY
-      ppaschcoord.2 recnd mulcld addcomd oveq1d wph cR cY cmul co cQ cX cmul
-      co c1 cR cmin co cT cmul co cZ cmul co wph cR cY wph cR wph cR cr wcel
-      cc0 cR cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0
-      cR cle wbr cR c1 cle wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d
-      recnd wph cY ppaschcoord.2 recnd mulcld wph cQ cX wph cQ wph cQ cr wcel
-      cc0 cQ cle wbr cQ c1 cle wbr wph cQ cc0 c1 cicc co wcel cQ cr wcel cc0
-      cQ cle wbr cQ c1 cle wbr w3a ppaschcoord.15 cQ elicc01 sylib simp1d
-      recnd wph cX ppaschcoord.1 recnd mulcld wph c1 cR cmin co cT cmul co cZ
-      wph c1 cR cmin co cT wph c1 cR cmin co wph c1 cR wph 1red wph cR cr
-      wcel cc0 cR cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel
-      cc0 cR cle wbr cR c1 cle wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d
-      resubcld recnd wph cT ppaschcoord.5 recnd mulcld wph cZ ppaschcoord.3
-      recnd mulcld add32d 3eqtrd wph c1 cR cmin co cU cmul co cQ cX cmul co
-      c1 cR cmin co cT cmul co cZ cmul co caddc co cR cY cmul co caddc wph c1
-      cR cmin co cU cmul co c1 cR cmin co cS cX cmul co cT cZ cmul co caddc
-      co cmul co c1 cR cmin co cS cX cmul co cmul co c1 cR cmin co cT cZ cmul
-      co cmul co caddc co cQ cX cmul co c1 cR cmin co cT cmul co cZ cmul co
-      caddc co wph cU cS cX cmul co cT cZ cmul co caddc co c1 cR cmin co cmul
+      mulcld add32d 3eqtrd wph c1 cR cmin co cU cmul co cQ cX cmul co c1 cR
+      cmin co cT cmul co cZ cmul co caddc co cR cY cmul co caddc wph c1 cR
+      cmin co cU cmul co c1 cR cmin co cS cX cmul co cT cZ cmul co caddc co
+      cmul co c1 cR cmin co cS cX cmul co cmul co c1 cR cmin co cT cZ cmul co
+      cmul co caddc co cQ cX cmul co c1 cR cmin co cT cmul co cZ cmul co caddc
+      co wph cU cS cX cmul co cT cZ cmul co caddc co c1 cR cmin co cmul
       ppaschcoord.16 oveq2d wph c1 cR cmin co cS cX cmul co cT cZ cmul co wph
-      c1 cR cmin co wph c1 cR wph 1red wph cR cr wcel cc0 cR cle wbr cR c1
-      cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle wbr cR c1 cle
-      wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d resubcld recnd wph cS cX
-      wph cS ppaschcoord.4 recnd wph cX ppaschcoord.1 recnd mulcld wph cT cZ
-      wph cT ppaschcoord.5 recnd wph cZ ppaschcoord.3 recnd mulcld adddid wph
-      c1 cR cmin co cS cX cmul co cmul co cQ cX cmul co c1 cR cmin co cT cZ
-      cmul co cmul co c1 cR cmin co cT cmul co cZ cmul co caddc wph c1 cR
-      cmin co cS cmul co cX cmul co c1 cR cmin co cS cX cmul co cmul co cQ cX
-      cmul co wph c1 cR cmin co cS cX wph c1 cR cmin co wph c1 cR wph 1red
-      wph cR cr wcel cc0 cR cle wbr cR c1 cle wbr wph cR cc0 c1 cicc co wcel
-      cR cr wcel cc0 cR cle wbr cR c1 cle wbr w3a ppaschcoord.14 cR elicc01
-      sylib simp1d resubcld recnd wph cS ppaschcoord.4 recnd wph cX
-      ppaschcoord.1 recnd mulassd wph c1 cR cmin co cS cmul co cQ cX cmul wph
-      c1 cR cmin co cS cmul co c1 cR cmin co c1 cT cmin co cmul co cQ wph cS
-      c1 cT cmin co c1 cR cmin co cmul wph cS cT ppaschcoord.4 ppaschcoord.5
-      ppaschcoord.8 ppaschcoord.9 ppaschcoord.10 ppaschsub oveq2d
-      ppaschcoord.18 eqtr4d oveq1d eqtr3d wph c1 cR cmin co cT cmul co cZ
-      cmul co c1 cR cmin co cT cZ cmul co cmul co wph c1 cR cmin co cT cZ wph
-      c1 cR cmin co wph c1 cR wph 1red wph cR cr wcel cc0 cR cle wbr cR c1
-      cle wbr wph cR cc0 c1 cicc co wcel cR cr wcel cc0 cR cle wbr cR c1 cle
-      wbr w3a ppaschcoord.14 cR elicc01 sylib simp1d resubcld recnd wph cT
-      ppaschcoord.5 recnd wph cZ ppaschcoord.3 recnd mulassd eqcomd oveq12d
-      3eqtrd oveq1d wph c1 cQ cmin co cV cmul co cR cY cmul co c1 cR cmin co
-      cT cmul co cZ cmul co caddc co cQ cX cmul co caddc wph c1 cQ cmin co cV
-      cmul co cR cY cmul co c1 cQ cmin co cN cmul co cZ cmul co caddc co cR
-      cY cmul co c1 cR cmin co cT cmul co cZ cmul co caddc co wph c1 cQ cmin
-      co cV cmul co c1 cQ cmin co cM cY cmul co cN cZ cmul co caddc co cmul
-      co c1 cQ cmin co cM cY cmul co cmul co c1 cQ cmin co cN cZ cmul co cmul
-      co caddc co cR cY cmul co c1 cQ cmin co cN cmul co cZ cmul co caddc co
-      wph cV cM cY cmul co cN cZ cmul co caddc co c1 cQ cmin co cmul
-      ppaschcoord.17 oveq2d wph c1 cQ cmin co cM cY cmul co cN cZ cmul co wph
-      c1 cQ cmin co wph c1 cQ wph 1red wph cQ cr wcel cc0 cQ cle wbr cQ c1
-      cle wbr wph cQ cc0 c1 cicc co wcel cQ cr wcel cc0 cQ cle wbr cQ c1 cle
-      wbr w3a ppaschcoord.15 cQ elicc01 sylib simp1d resubcld recnd wph cM cY
-      wph cM ppaschcoord.6 recnd wph cY ppaschcoord.2 recnd mulcld wph cN cZ
-      wph cN ppaschcoord.7 recnd wph cZ ppaschcoord.3 recnd mulcld adddid wph
-      c1 cQ cmin co cM cY cmul co cmul co cR cY cmul co c1 cQ cmin co cN cZ
-      cmul co cmul co c1 cQ cmin co cN cmul co cZ cmul co caddc wph c1 cQ
-      cmin co cM cmul co cY cmul co c1 cQ cmin co cM cY cmul co cmul co cR cY
-      cmul co wph c1 cQ cmin co cM cY wph c1 cQ cmin co wph c1 cQ wph 1red
-      wph cQ cr wcel cc0 cQ cle wbr cQ c1 cle wbr wph cQ cc0 c1 cicc co wcel
-      cQ cr wcel cc0 cQ cle wbr cQ c1 cle wbr w3a ppaschcoord.15 cQ elicc01
-      sylib simp1d resubcld recnd wph cM ppaschcoord.6 recnd wph cY
-      ppaschcoord.2 recnd mulassd wph c1 cQ cmin co cM cmul co cR cY cmul wph
-      c1 cQ cmin co cM cmul co c1 cQ cmin co c1 cN cmin co cmul co cR wph cM
-      c1 cN cmin co c1 cQ cmin co cmul wph cM cN ppaschcoord.6 ppaschcoord.7
-      ppaschcoord.11 ppaschcoord.12 ppaschcoord.13 ppaschsub oveq2d
-      ppaschcoord.19 eqtr4d oveq1d eqtr3d wph c1 cQ cmin co cN cmul co cZ
-      cmul co c1 cQ cmin co cN cZ cmul co cmul co wph c1 cQ cmin co cN cZ wph
-      c1 cQ cmin co wph c1 cQ wph 1red wph cQ cr wcel cc0 cQ cle wbr cQ c1
-      cle wbr wph cQ cc0 c1 cicc co wcel cQ cr wcel cc0 cQ cle wbr cQ c1 cle
-      wbr w3a ppaschcoord.15 cQ elicc01 sylib simp1d resubcld recnd wph cN
-      ppaschcoord.7 recnd wph cZ ppaschcoord.3 recnd mulassd eqcomd oveq12d
-      3eqtrd wph c1 cR cmin co cT cmul co cZ cmul co c1 cQ cmin co cN cmul co
-      cZ cmul co cR cY cmul co caddc wph c1 cR cmin co cT cmul co c1 cQ cmin
-      co cN cmul co cZ cmul ppaschcoord.20 oveq1d oveq2d eqtr4d oveq1d
-      3eqtr4d $.
+      c1 cR cmin co wph c1 cR wph 1red wph cR ppaschcoord.14 ppunitre resubcld
+      recnd wph cS cX wph cS ppaschcoord.4 recnd wph cX ppaschcoord.1 recnd
+      mulcld wph cT cZ wph cT ppaschcoord.5 recnd wph cZ ppaschcoord.3 recnd
+      mulcld adddid wph c1 cR cmin co cS cX cmul co cmul co cQ cX cmul co c1
+      cR cmin co cT cZ cmul co cmul co c1 cR cmin co cT cmul co cZ cmul co
+      caddc wph c1 cR cmin co cS cmul co cX cmul co c1 cR cmin co cS cX cmul
+      co cmul co cQ cX cmul co wph c1 cR cmin co cS cX wph c1 cR cmin co wph
+      c1 cR wph 1red wph cR ppaschcoord.14 ppunitre resubcld recnd wph cS
+      ppaschcoord.4 recnd wph cX ppaschcoord.1 recnd mulassd wph c1 cR cmin co
+      cS cmul co cQ cX cmul wph c1 cR cmin co cS cmul co c1 cR cmin co c1 cT
+      cmin co cmul co cQ wph cS c1 cT cmin co c1 cR cmin co cmul wph cS cT
+      ppaschcoord.4 ppaschcoord.5 ppaschcoord.8 ppaschcoord.9 ppaschcoord.10
+      ppaschsub oveq2d ppaschcoord.18 eqtr4d oveq1d eqtr3d wph c1 cR cmin co
+      cT cmul co cZ cmul co c1 cR cmin co cT cZ cmul co cmul co wph c1 cR cmin
+      co cT cZ wph c1 cR cmin co wph c1 cR wph 1red wph cR ppaschcoord.14
+      ppunitre resubcld recnd wph cT ppaschcoord.5 recnd wph cZ ppaschcoord.3
+      recnd mulassd eqcomd oveq12d 3eqtrd oveq1d wph c1 cQ cmin co cV cmul co
+      cR cY cmul co c1 cR cmin co cT cmul co cZ cmul co caddc co cQ cX cmul co
+      caddc wph c1 cQ cmin co cV cmul co cR cY cmul co c1 cQ cmin co cN cmul
+      co cZ cmul co caddc co cR cY cmul co c1 cR cmin co cT cmul co cZ cmul co
+      caddc co wph c1 cQ cmin co cV cmul co c1 cQ cmin co cM cY cmul co cN cZ
+      cmul co caddc co cmul co c1 cQ cmin co cM cY cmul co cmul co c1 cQ cmin
+      co cN cZ cmul co cmul co caddc co cR cY cmul co c1 cQ cmin co cN cmul co
+      cZ cmul co caddc co wph cV cM cY cmul co cN cZ cmul co caddc co c1 cQ
+      cmin co cmul ppaschcoord.17 oveq2d wph c1 cQ cmin co cM cY cmul co cN cZ
+      cmul co wph c1 cQ cmin co wph c1 cQ wph 1red wph cQ ppaschcoord.15
+      ppunitre resubcld recnd wph cM cY wph cM ppaschcoord.6 recnd wph cY
+      ppaschcoord.2 recnd mulcld wph cN cZ wph cN ppaschcoord.7 recnd wph cZ
+      ppaschcoord.3 recnd mulcld adddid wph c1 cQ cmin co cM cY cmul co cmul
+      co cR cY cmul co c1 cQ cmin co cN cZ cmul co cmul co c1 cQ cmin co cN
+      cmul co cZ cmul co caddc wph c1 cQ cmin co cM cmul co cY cmul co c1 cQ
+      cmin co cM cY cmul co cmul co cR cY cmul co wph c1 cQ cmin co cM cY wph
+      c1 cQ cmin co wph c1 cQ wph 1red wph cQ ppaschcoord.15 ppunitre resubcld
+      recnd wph cM ppaschcoord.6 recnd wph cY ppaschcoord.2 recnd mulassd wph
+      c1 cQ cmin co cM cmul co cR cY cmul wph c1 cQ cmin co cM cmul co c1 cQ
+      cmin co c1 cN cmin co cmul co cR wph cM c1 cN cmin co c1 cQ cmin co cmul
+      wph cM cN ppaschcoord.6 ppaschcoord.7 ppaschcoord.11 ppaschcoord.12
+      ppaschcoord.13 ppaschsub oveq2d ppaschcoord.19 eqtr4d oveq1d eqtr3d wph
+      c1 cQ cmin co cN cmul co cZ cmul co c1 cQ cmin co cN cZ cmul co cmul co
+      wph c1 cQ cmin co cN cZ wph c1 cQ cmin co wph c1 cQ wph 1red wph cQ
+      ppaschcoord.15 ppunitre resubcld recnd wph cN ppaschcoord.7 recnd wph cZ
+      ppaschcoord.3 recnd mulassd eqcomd oveq12d 3eqtrd wph c1 cR cmin co cT
+      cmul co cZ cmul co c1 cQ cmin co cN cmul co cZ cmul co cR cY cmul co
+      caddc wph c1 cR cmin co cT cmul co c1 cQ cmin co cN cmul co cZ cmul
+      ppaschcoord.20 oveq1d oveq2d eqtr4d oveq1d 3eqtr4d $.
 $}

@@ -4,22 +4,19 @@
     ppmdiskcb $p |- { <. r , q >. | ( r e. RR /\ q e. RR /\ ( ( r ^ 2 ) + ( q ^
       2 ) ) < 9 ) } = { <. u , v >. | ( u e. RR /\ v e. RR /\ ( ( u ^ 2 ) + ( v
       ^ 2 ) ) < 9 ) } $=
-      vr cv cr wcel vq cv cr wcel vr cv c2 cexp co vq cv c2 cexp co caddc co c9
-        clt wbr w3a vu cv cr wcel vv cv cr wcel vu cv c2 cexp co vv cv c2 cexp
-        co caddc co c9 clt wbr w3a vr vq vu vv vr cv vu cv wceq vq cv vv cv
-        wceq wa vr cv cr wcel vu cv cr wcel vq cv cr wcel vv cv cr wcel vr cv
-        c2 cexp co vq cv c2 cexp co caddc co c9 clt wbr vu cv c2 cexp co vv cv
-        c2 cexp co caddc co c9 clt wbr vr cv vu cv wceq vq cv vv cv wceq wa vr
-        cv vu cv cr vr cv vu cv wceq vq cv vv cv wceq simpl eleq1d vr cv vu cv
-        wceq vq cv vv cv wceq wa vq cv vv cv cr vr cv vu cv wceq vq cv vv cv
-        wceq simpr eleq1d vr cv vu cv wceq vq cv vv cv wceq wa vr cv c2 cexp co
-        vq cv c2 cexp co caddc co vu cv c2 cexp co vv cv c2 cexp co caddc co c9
-        clt vr cv vu cv wceq vq cv vv cv wceq wa vr cv c2 cexp co vu cv c2 cexp
-        co vq cv c2 cexp co vv cv c2 cexp co caddc vr cv vu cv wceq vq cv vv cv
-        wceq wa vr cv vu cv c2 cexp vr cv vu cv wceq vq cv vv cv wceq simpl
-        oveq1d vr cv vu cv wceq vq cv vv cv wceq wa vq cv vv cv c2 cexp vr cv
-        vu cv wceq vq cv vv cv wceq simpr oveq1d oveq12d breq1d 3anbi123d
-        cbvopabv $.
+    vr cv cr wcel vq cv cr wcel vr cv c2 cexp co vq cv c2 cexp co caddc co c9
+      clt wbr w3a vu cv cr wcel vv cv cr wcel vu cv c2 cexp co vv cv c2 cexp
+      co caddc co c9 clt wbr w3a vr vq vu vv vr cv vu cv wceq vq cv vv cv wceq
+      wa vr cv cr wcel vu cv cr wcel vq cv cr wcel vv cv cr wcel vr cv c2 cexp
+      co vq cv c2 cexp co caddc co c9 clt wbr vu cv c2 cexp co vv cv c2 cexp
+      co caddc co c9 clt wbr vr cv vu cv wceq vq cv vv cv wceq wa vr cv vu cv
+      cr vr cv vu cv wceq vq cv vv cv wceq simpl eleq1d vr cv vu cv wceq vq cv
+      vv cv wceq wa vq cv vv cv cr vr cv vu cv wceq vq cv vv cv wceq simpr
+      eleq1d vr cv vu cv wceq vq cv vv cv wceq wa vr cv c2 cexp co vq cv c2
+      cexp co caddc co vu cv c2 cexp co vv cv c2 cexp co caddc co c9 clt vr cv
+      vu cv wceq vq cv vv cv wceq wa vr cv c2 cexp vu cv vq cv c2 vv cv caddc
+      vr cv vu cv wceq vq cv vv cv wceq simpl vr cv vu cv wceq vq cv vv cv
+      wceq simpr ppleftpair breq1d 3anbi123d cbvopabv $.
   $}
 
   ${

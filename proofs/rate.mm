@@ -83,9 +83,9 @@
        strictly greater than one. $)
     ppxrate $p |- ( ph -> ( ( ( ( A ^ 2 ) + ( T ^ 2 ) ) - ( ( 2 x. ( A x. T )
       ) x. R ) ) = 1 <-> ( sqrt ` ( ( Y - 1 ) / ( X - 1 ) ) ) = T ) ) $=
-      wph cA c2 cexp co cT c2 cexp co caddc co c2 cA cT cmul co cmul co cR
-      cmul co cmin co c1 wceq cY c1 cmin co cX c1 cmin co cdiv co cT c2 cexp
-      co wceq cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cT wceq wph cA c2
+    wph cA c2 cexp co cT c2 cexp co caddc co c2 cA cT cmul co cmul co cR cmul
+      co cmin co c1 wceq cY c1 cmin co cX c1 cmin co cdiv co cT c2 cexp co
+      wceq cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cT wceq wph cA c2
       cexp co cT c2 cexp co caddc co c2 cA cT cmul co cmul co cR cmul co cmin
       co c1 wceq cY c1 cmin co cX c1 cmin co cT c2 cexp co cmul co wceq cY c1
       cmin co cX c1 cmin co cdiv co cT c2 cexp co wceq wph cA c2 cexp co cT c2
@@ -95,35 +95,34 @@
       co c2 cA cT cmul co cmul co cR cmul co cmin co cY cX c1 cmin co cT c2
       cexp co cmul co cmin co c1 wph cA c2 cexp co cT c2 cexp co caddc co c2
       cA cT cmul co cmul co cR cmul co cmin co cS c2 cexp co cR c2 cexp co c1
-      cmin co cT c2 cexp co cmul co cmin co cY cX c1 cmin co cT c2 cexp co
-      cmul co cmin co wph cA cR cS cT wph cA ppxrate.1 recnd wph cR ppxrate.2
-      recnd wph cS ppxrate.3 recnd wph cT ppxrate.4 recnd ppxrate.12 ppxid wph
-      cS c2 cexp co cY cR c2 cexp co c1 cmin co cT c2 cexp co cmul co cX c1
-      cmin co cT c2 cexp co cmul co cmin ppxrate.10 wph cR c2 cexp co c1 cmin
-      co cX c1 cmin co cT c2 cexp co cmul wph cR c2 cexp co cX c1 cmin
-      ppxrate.9 oveq1d oveq1d oveq12d eqtrd eqeq1d wph cY cX c1 cmin co cT c2
-      cexp co cmul co cmin co c1 wceq cX c1 cmin co cT c2 cexp co cmul co c1
-      caddc co cY wceq cY c1 cmin co cX c1 cmin co cT c2 cexp co cmul co wceq
-      wph cY cX c1 cmin co cT c2 cexp co cmul co c1 wph cY ppxrate.6 recnd wph
-      cX c1 cmin co cT c2 cexp co wph cX c1 wph cX ppxrate.5 recnd wph 1cnd
-      subcld wph cT wph cT ppxrate.4 recnd sqcld mulcld wph 1cnd subaddd wph
-      cY c1 cX c1 cmin co cT c2 cexp co cmul co wph cY ppxrate.6 recnd wph
-      1cnd wph cX c1 cmin co cT c2 cexp co wph cX c1 wph cX ppxrate.5 recnd
-      wph 1cnd subcld wph cT wph cT ppxrate.4 recnd sqcld mulcld subadd2d
-      bitr4d bitrd wph cY c1 cmin co cT c2 cexp co cX c1 cmin co wph cY c1 wph
-      cY ppxrate.6 recnd wph 1cnd subcld wph cT wph cT ppxrate.4 recnd sqcld
-      wph cX c1 wph cX ppxrate.5 recnd wph 1cnd subcld wph cX c1 cmin co wph
-      c1 cX clt wbr cc0 cX c1 cmin co clt wbr ppxrate.7 wph c1 cX wph 1red
-      ppxrate.5 posdifd mpbid gt0ne0d divmul2d bitr4d wph cY c1 cmin co cX c1
-      cmin co cdiv co cT wph cY c1 cmin co cX c1 cmin co wph cY c1 ppxrate.6
-      wph 1red resubcld wph cX c1 ppxrate.5 wph 1red resubcld wph cX c1 cmin
-      co wph c1 cX clt wbr cc0 cX c1 cmin co clt wbr ppxrate.7 wph c1 cX wph
-      1red ppxrate.5 posdifd mpbid gt0ne0d redivcld wph cY c1 cmin co cX c1
-      cmin co wph cY c1 ppxrate.6 wph 1red resubcld wph cX c1 cmin co wph cX
-      c1 ppxrate.5 wph 1red resubcld wph c1 cX clt wbr cc0 cX c1 cmin co clt
-      wbr ppxrate.7 wph c1 cX wph 1red ppxrate.5 posdifd mpbid elrpd wph cc0
-      cY c1 cmin co cle wbr c1 cY cle wbr ppxrate.8 wph cY c1 ppxrate.6 wph
-      1red subge0d mpbird divge0d ppxrate.4 ppxrate.11 sqrtsq2d bitr4d $.
+      cmin co cT c2 cexp co cmul co cmin cY cX c1 cmin co cT c2 cexp co cmul
+      co wph cA cR cS cT wph cA ppxrate.1 recnd wph cR ppxrate.2 recnd wph cS
+      ppxrate.3 recnd wph cT ppxrate.4 recnd ppxrate.12 ppxid ppxrate.10 wph
+      cR c2 cexp co c1 cmin co cX c1 cmin co cT c2 cexp co cmul wph cR c2 cexp
+      co cX c1 cmin ppxrate.9 oveq1d oveq1d ppoveqtr eqeq1d wph cY cX c1 cmin
+      co cT c2 cexp co cmul co cmin co c1 wceq cX c1 cmin co cT c2 cexp co
+      cmul co c1 caddc co cY wceq cY c1 cmin co cX c1 cmin co cT c2 cexp co
+      cmul co wceq wph cY cX c1 cmin co cT c2 cexp co cmul co c1 wph cY
+      ppxrate.6 recnd wph cX c1 cmin co cT c2 cexp co wph cX c1 wph cX
+      ppxrate.5 recnd wph 1cnd subcld wph cT wph cT ppxrate.4 recnd sqcld
+      mulcld wph 1cnd subaddd wph cY c1 cX c1 cmin co cT c2 cexp co cmul co
+      wph cY ppxrate.6 recnd wph 1cnd wph cX c1 cmin co cT c2 cexp co wph cX
+      c1 wph cX ppxrate.5 recnd wph 1cnd subcld wph cT wph cT ppxrate.4 recnd
+      sqcld mulcld subadd2d bitr4d bitrd wph cY c1 cmin co cT c2 cexp co cX c1
+      cmin co wph cY c1 wph cY ppxrate.6 recnd wph 1cnd subcld wph cT wph cT
+      ppxrate.4 recnd sqcld wph cX c1 wph cX ppxrate.5 recnd wph 1cnd subcld
+      wph cX c1 cmin co wph c1 cX clt wbr cc0 cX c1 cmin co clt wbr ppxrate.7
+      wph c1 cX wph 1red ppxrate.5 posdifd mpbid gt0ne0d divmul2d bitr4d wph
+      cY c1 cmin co cX c1 cmin co cdiv co cT wph cY c1 cmin co cX c1 cmin co
+      wph cY c1 ppxrate.6 wph 1red resubcld wph cX c1 ppxrate.5 wph 1red
+      resubcld wph cX c1 cmin co wph c1 cX clt wbr cc0 cX c1 cmin co clt wbr
+      ppxrate.7 wph c1 cX wph 1red ppxrate.5 posdifd mpbid gt0ne0d redivcld
+      wph cY c1 cmin co cX c1 cmin co wph cY c1 ppxrate.6 wph 1red resubcld
+      wph cX c1 cmin co wph cX c1 ppxrate.5 wph 1red resubcld wph c1 cX clt
+      wbr cc0 cX c1 cmin co clt wbr ppxrate.7 wph c1 cX wph 1red ppxrate.5
+      posdifd mpbid elrpd wph cc0 cY c1 cmin co cle wbr c1 cY cle wbr
+      ppxrate.8 wph cY c1 ppxrate.6 wph 1red subge0d mpbird divge0d ppxrate.4
+      ppxrate.11 sqrtsq2d bitr4d $.
   $}
 
   ${
@@ -381,6 +380,15 @@
       ppxdapos.2 ppxdapos.3 ppxdapos.4 ppxdtge mulge0d addgtge0d $.
   $}
 
+${
+  ppovright.1 $e |- ( ph -> B = D ) $.
+  ppovright.2 $e |- ( ph -> ( A C D ) = P ) $.
+  $( Replace the second input before using the evaluated result. $)
+  ppovright $p |- ( ph -> ( A C B ) = P ) $=
+    wph cA cB cC co cA cD cC co cP wph cB cD cA cC ppovright.1 oveq2d
+      ppovright.2 eqtrd $.
+$}
+
   ${
     ppxdpair.1 $e |- ( ph -> X e. RR ) $.
     ppxdpair.2 $e |- ( ph -> Y e. RR ) $.
@@ -390,28 +398,24 @@
     ppxdpair $p |- ( ph -> ( ( ( sqrt ` Y ) + ( ( sqrt ` X ) x. ( sqrt ` ( ( Y
       - 1 ) / ( X - 1 ) ) ) ) ) - ( ( sqrt ` ( ( Y - 1 ) / ( X - 1 ) ) ) x. (
       sqrt ` X ) ) ) = ( sqrt ` Y ) ) $=
-      wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt
+    wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt
       cfv cmul co caddc co cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cX
-      csqrt cfv cmul co cmin co cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1
-      cmin co cdiv co csqrt cfv cmul co caddc co cX csqrt cfv cY c1 cmin co cX
-      c1 cmin co cdiv co csqrt cfv cmul co cmin co cY csqrt cfv wph cY c1 cmin
-      co cX c1 cmin co cdiv co csqrt cfv cX csqrt cfv cmul co cX csqrt cfv cY
-      c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co cY csqrt cfv cX csqrt
-      cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co caddc co cmin
-      wph cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cX csqrt cfv wph cY c1
-      cmin co cX c1 cmin co cdiv co csqrt cfv wph cX cY ppxdpair.1 ppxdpair.2
-      ppxdpair.3 ppxdpair.4 ppxdtcl recnd wph cX csqrt cfv wph cX ppxdpair.1
-      wph cc0 c1 cX wph 0red wph 1red ppxdpair.1 cc0 c1 cle wbr wph 0le1 a1i
-      wph c1 cX wph 1red ppxdpair.1 ppxdpair.3 ltled letrd resqrtcld recnd
-      mulcomd oveq2d wph cY csqrt cfv cX csqrt cfv cY c1 cmin co cX c1 cmin co
-      cdiv co csqrt cfv cmul co wph cY csqrt cfv wph cY ppxdpair.2 wph cc0 c1
-      cY wph 0red wph 1red ppxdpair.2 cc0 c1 cle wbr wph 0le1 a1i ppxdpair.4
-      letrd resqrtcld recnd wph cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv
-      co csqrt cfv wph cX csqrt cfv wph cX ppxdpair.1 wph cc0 c1 cX wph 0red
-      wph 1red ppxdpair.1 cc0 c1 cle wbr wph 0le1 a1i wph c1 cX wph 1red
-      ppxdpair.1 ppxdpair.3 ltled letrd resqrtcld recnd wph cY c1 cmin co cX
-      c1 cmin co cdiv co csqrt cfv wph cX cY ppxdpair.1 ppxdpair.2 ppxdpair.3
-      ppxdpair.4 ppxdtcl recnd mulcld pncand eqtrd $.
+      csqrt cfv cmul co cmin cX csqrt cfv cY c1 cmin co cX c1 cmin co cdiv co
+      csqrt cfv cmul co cY csqrt cfv wph cY c1 cmin co cX c1 cmin co cdiv co
+      csqrt cfv cX csqrt cfv wph cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv
+      wph cX cY ppxdpair.1 ppxdpair.2 ppxdpair.3 ppxdpair.4 ppxdtcl recnd wph
+      cX csqrt cfv wph cX ppxdpair.1 wph cc0 c1 cX wph 0red wph 1red
+      ppxdpair.1 cc0 c1 cle wbr wph 0le1 a1i wph c1 cX wph 1red ppxdpair.1
+      ppxdpair.3 ltled letrd resqrtcld recnd mulcomd wph cY csqrt cfv cX csqrt
+      cfv cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv cmul co wph cY csqrt
+      cfv wph cY ppxdpair.2 wph cc0 c1 cY wph 0red wph 1red ppxdpair.2 cc0 c1
+      cle wbr wph 0le1 a1i ppxdpair.4 letrd resqrtcld recnd wph cX csqrt cfv
+      cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv wph cX csqrt cfv wph cX
+      ppxdpair.1 wph cc0 c1 cX wph 0red wph 1red ppxdpair.1 cc0 c1 cle wbr wph
+      0le1 a1i wph c1 cX wph 1red ppxdpair.1 ppxdpair.3 ltled letrd resqrtcld
+      recnd wph cY c1 cmin co cX c1 cmin co cdiv co csqrt cfv wph cX cY
+      ppxdpair.1 ppxdpair.2 ppxdpair.3 ppxdpair.4 ppxdtcl recnd mulcld pncand
+      ppovright $.
   $}
 
   ${
@@ -542,24 +546,19 @@
     ppxrpair $p |- ( ph -> ( ( S + ( R x. ( sqrt ` ( ( ( S ^ 2 ) - 1 ) / ( ( R
       ^ 2 ) - 1 ) ) ) ) ) - ( ( sqrt ` ( ( ( S ^ 2 ) - 1 ) / ( ( R ^ 2 ) - 1 )
       ) ) x. R ) ) = S ) $=
-      wph cS cR cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co
-      csqrt cfv cmul co caddc co cS c2 cexp co c1 cmin co cR c2 cexp co c1
-      cmin co cdiv co csqrt cfv cR cmul co cmin co cS cR cS c2 cexp co c1 cmin
-      co cR c2 cexp co c1 cmin co cdiv co csqrt cfv cmul co caddc co cR cS c2
-      cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co csqrt cfv cmul co
-      cmin co cS wph cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co
-      csqrt cfv cR cmul co cR cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin
-      co cdiv co csqrt cfv cmul co cS cR cS c2 cexp co c1 cmin co cR c2 cexp
-      co c1 cmin co cdiv co csqrt cfv cmul co caddc co cmin wph cS c2 cexp co
-      c1 cmin co cR c2 cexp co c1 cmin co cdiv co csqrt cfv cR wph cS c2 cexp
-      co c1 cmin co cR c2 cexp co c1 cmin co cdiv co csqrt cfv wph cR cS
-      ppxrpair.1 ppxrpair.2 ppxrpair.3 ppxrpair.4 ppxrtcl recnd wph cR
-      ppxrpair.1 recnd mulcomd oveq2d wph cS cR cS c2 cexp co c1 cmin co cR c2
-      cexp co c1 cmin co cdiv co csqrt cfv cmul co wph cS ppxrpair.2 recnd wph
-      cR cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co csqrt cfv
-      wph cR ppxrpair.1 recnd wph cS c2 cexp co c1 cmin co cR c2 cexp co c1
-      cmin co cdiv co csqrt cfv wph cR cS ppxrpair.1 ppxrpair.2 ppxrpair.3
-      ppxrpair.4 ppxrtcl recnd mulcld pncand eqtrd $.
+    wph cS cR cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co csqrt
+      cfv cmul co caddc co cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co
+      cdiv co csqrt cfv cR cmul co cmin cR cS c2 cexp co c1 cmin co cR c2 cexp
+      co c1 cmin co cdiv co csqrt cfv cmul co cS wph cS c2 cexp co c1 cmin co
+      cR c2 cexp co c1 cmin co cdiv co csqrt cfv cR wph cS c2 cexp co c1 cmin
+      co cR c2 cexp co c1 cmin co cdiv co csqrt cfv wph cR cS ppxrpair.1
+      ppxrpair.2 ppxrpair.3 ppxrpair.4 ppxrtcl recnd wph cR ppxrpair.1 recnd
+      mulcomd wph cS cR cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv
+      co csqrt cfv cmul co wph cS ppxrpair.2 recnd wph cR cS c2 cexp co c1
+      cmin co cR c2 cexp co c1 cmin co cdiv co csqrt cfv wph cR ppxrpair.1
+      recnd wph cS c2 cexp co c1 cmin co cR c2 cexp co c1 cmin co cdiv co
+      csqrt cfv wph cR cS ppxrpair.1 ppxrpair.2 ppxrpair.3 ppxrpair.4 ppxrtcl
+      recnd mulcld pncand ppovright $.
   $}
 
   ${

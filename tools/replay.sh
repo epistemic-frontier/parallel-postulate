@@ -2,6 +2,11 @@
 # Run at the repository root. A previously fetched build/deps is reusable.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+compressed=false
+if [[ ${1:-} == --compressed ]]; then
+  compressed=true
+  shift
+fi
 mkdir -p build/deps
 function checkout_pp_source() {
   local key="$1" repo rev target
@@ -22,3 +27,9 @@ for key in set.mm proof-scaffold metamath-exe; do checkout_pp_source "$key"; don
 cc -O2 build/deps/metamath-exe/src/*.c -lm -o build/metamath
 PYTHONPATH="$PWD/build/deps/proof-scaffold/src" python3 tools/check.py \
   --base build/deps/set.mm/set.mm --metamath build/metamath "$@"
+
+if [[ $compressed == true ]]; then
+  checkout_pp_source compression
+  PYTHONPATH="$PWD/build/deps/compression/src" python3 tools/test_compression.py
+  PYTHONPATH="$PWD/build/deps/compression/src" python3 tools/compress.py "$@"
+fi

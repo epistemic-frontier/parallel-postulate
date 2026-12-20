@@ -30,5 +30,9 @@
   "metamath-exe": {
     "repo": "metamath/metamath-exe",
     "commit": "580b4bd5ae6f2a0d746398b0033cddccba1b418b"
+  },
+  "compression": {
+    "repo": "epistemic-frontier/proof-scaffold",
+    "commit": "e1a59c2d5e677a918efcdc25993114df4a018fbd"
   }
 }

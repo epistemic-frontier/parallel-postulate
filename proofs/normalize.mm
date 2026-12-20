@@ -6,18 +6,17 @@ ${
   ppzeroend.st $e |- ( ph -> ( S + T ) = 1 ) $.
 $( At zero second weight the affine expression equals its first argument. $)
   ppzeroend $p |- ( ( ph /\ T = 0 ) -> ( ( S x. A ) + ( T x. B ) ) = A ) $=
-    wph cT cc0 wceq wa cS cA cmul co cT cB cmul co caddc co cS cA cmul co cT
-      cA cmul co caddc co cA wph cT cc0 wceq wa cT cB cmul co cT cA cmul co
-      cS cA cmul co caddc wph cT cc0 wceq wa cT cB cmul co cc0 cT cA cmul co
-      wph cT cc0 wceq wa cT cB cmul co cc0 cB cmul co cc0 wph cT cc0 wceq wa
-      cT cc0 cB cmul wph cT cc0 wceq simpr oveq1d wph cc0 cB cmul co cc0 wceq
-      cT cc0 wceq wph cB wph cB ppzeroend.r2 recnd mul02d adantr eqtrd wph cT
-      cc0 wceq wa cT cA cmul co cc0 cA cmul co cc0 wph cT cc0 wceq wa cT cc0
-      cA cmul wph cT cc0 wceq simpr oveq1d wph cc0 cA cmul co cc0 wceq cT cc0
-      wceq wph cA wph cA ppzeroend.r1 recnd mul02d adantr eqtrd eqtr4d oveq2d
-      wph cS cA cmul co cT cA cmul co caddc co cA wceq cT cc0 wceq wph cA cS
-      cT wph cA ppzeroend.r1 recnd wph cS ppzeroend.r3 recnd wph cT
-      ppzeroend.r4 recnd ppzeroend.st pprayconst adantr eqtrd $.
+    wph cT cc0 wceq wa cS cA cmul co cT cB cmul co caddc cT cA cmul co cA wph
+      cT cc0 wceq wa cT cB cmul co cc0 cT cA cmul co wph cT cc0 wceq wa cT cB
+      cmul co cc0 cB cmul co cc0 wph cT cc0 wceq wa cT cc0 cB cmul wph cT cc0
+      wceq simpr oveq1d wph cc0 cB cmul co cc0 wceq cT cc0 wceq wph cB wph cB
+      ppzeroend.r2 recnd mul02d adantr eqtrd wph cT cc0 wceq wa cT cA cmul co
+      cc0 cA cmul co cc0 wph cT cc0 wceq wa cT cc0 cA cmul wph cT cc0 wceq
+      simpr oveq1d wph cc0 cA cmul co cc0 wceq cT cc0 wceq wph cA wph cA
+      ppzeroend.r1 recnd mul02d adantr eqtrd eqtr4d wph cS cA cmul co cT cA
+      cmul co caddc co cA wceq cT cc0 wceq wph cA cS cT wph cA ppzeroend.r1
+      recnd wph cS ppzeroend.r3 recnd wph cT ppzeroend.r4 recnd ppzeroend.st
+      pprayconst adantr ppovright $.
 $}
 
 ${
@@ -48,42 +47,37 @@ $( Distinct first and middle points force a positive second weight. $)
       cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS
       cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
       caddc co cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
-      caddc co cY c2nd cfv wceq wa ppweightpos.aff simpld simp2d wph cX cY
-      wne cT cc0 wne ppweightpos.ne wph cT cc0 cX cY wph cT cc0 wceq cX cY
-      wceq wph cT cc0 wceq wa vu vv cX cY cP ppweightpos.p wph cX cP wcel cT
-      cc0 wceq ppweightpos.m1 adantr wph cY cP wcel cT cc0 wceq
-      ppweightpos.m2 adantr wph cT cc0 wceq wa cS cX c1st cfv cmul co cT cZ
-      c1st cfv cmul co caddc co cX c1st cfv cY c1st cfv wph cX c1st cfv cZ
-      c1st cfv cS cT wph vu vv cX cP ppweightpos.p ppweightpos.m1 ppdisk1red
-      wph vu vv cZ cP ppweightpos.p ppweightpos.m3 ppdisk1red ppweightpos.r1
-      ppweightpos.r2 wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq
-      wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st
-      cfv cmul co cT cZ c1st cfv cmul co caddc co cY c1st cfv wceq cS cX c2nd
-      cfv cmul co cT cZ c2nd cfv cmul co caddc co cY c2nd cfv wceq wa
-      ppweightpos.aff simpld simp3d ppzeroend wph cS cX c1st cfv cmul co cT
-      cZ c1st cfv cmul co caddc co cY c1st cfv wceq cT cc0 wceq wph cS cX
-      c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cY c1st cfv wceq cS cX
-      c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cY c2nd cfv wceq wph
-      cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv
-      cmul co cT cZ c1st cfv cmul co caddc co cY c1st cfv wceq cS cX c2nd cfv
-      cmul co cT cZ c2nd cfv cmul co caddc co cY c2nd cfv wceq wa
-      ppweightpos.aff simprd simpld adantr eqtr3d wph cT cc0 wceq wa cS cX
-      c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cX c2nd cfv cY c2nd
-      cfv wph cX c2nd cfv cZ c2nd cfv cS cT wph vu vv cX cP ppweightpos.p
-      ppweightpos.m1 ppdisk2red wph vu vv cZ cP ppweightpos.p ppweightpos.m3
-      ppdisk2red ppweightpos.r1 ppweightpos.r2 wph cc0 cS cle wbr cc0 cT cle
-      wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT
-      caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
-      caddc co cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
-      caddc co cY c2nd cfv wceq wa ppweightpos.aff simpld simp3d ppzeroend
-      wph cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cY c2nd cfv
-      wceq cT cc0 wceq wph cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
-      caddc co cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co
-      caddc co cY c2nd cfv wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc
-      co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co
-      cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co
-      cY c2nd cfv wceq wa ppweightpos.aff simprd simprd adantr eqtr3d
-      ppdiskeqd ex necon3d mpd leneltd $.
+      caddc co cY c2nd cfv wceq wa ppweightpos.aff simpld simp2d wph cX cY wne
+      cT cc0 wne ppweightpos.ne wph cT cc0 cX cY wph cT cc0 wceq cX cY wceq
+      wph cT cc0 wceq wa vu vv cX cY cP ppweightpos.p wph cX cP wcel cT cc0
+      wceq ppweightpos.m1 adantr wph cY cP wcel cT cc0 wceq ppweightpos.m2
+      adantr wph cT cc0 wceq wa cS cX c1st cfv cmul co cT cZ c1st cfv cmul co
+      caddc co cX c1st cfv cY c1st cfv wph cX c1st cfv cZ c1st cfv cS cT wph
+      vu vv cX cP ppweightpos.p ppweightpos.m1 ppdisk1red wph vu vv cZ cP
+      ppweightpos.p ppweightpos.m3 ppdisk1red ppweightpos.r1 ppweightpos.r2
+      wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle
+      wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT
+      cZ c1st cfv cmul co caddc co cY c1st cfv wceq cS cX c2nd cfv cmul co cT
+      cZ c2nd cfv cmul co caddc co cY c2nd cfv wceq wa ppweightpos.aff simpld
+      simp3d ppzeroend wph cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc
+      co cY c1st cfv wceq cT cc0 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT
+      caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc
+      co cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc
+      co cY c2nd cfv wceq ppweightpos.aff simprld adantr eqtr3d wph cT cc0
+      wceq wa cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cX c2nd
+      cfv cY c2nd cfv wph cX c2nd cfv cZ c2nd cfv cS cT wph vu vv cX cP
+      ppweightpos.p ppweightpos.m1 ppdisk2red wph vu vv cZ cP ppweightpos.p
+      ppweightpos.m3 ppdisk2red ppweightpos.r1 ppweightpos.r2 wph cc0 cS cle
+      wbr cc0 cT cle wbr cS cT caddc co c1 wceq wph cc0 cS cle wbr cc0 cT cle
+      wbr cS cT caddc co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv
+      cmul co caddc co cY c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv
+      cmul co caddc co cY c2nd cfv wceq wa ppweightpos.aff simpld simp3d
+      ppzeroend wph cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cY
+      c2nd cfv wceq cT cc0 wceq wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc
+      co c1 wceq w3a cS cX c1st cfv cmul co cT cZ c1st cfv cmul co caddc co cY
+      c1st cfv wceq cS cX c2nd cfv cmul co cT cZ c2nd cfv cmul co caddc co cY
+      c2nd cfv wceq ppweightpos.aff simprrd adantr eqtr3d ppdiskeqd ex necon3d
+      mpd leneltd $.
 $}
 
 ${
@@ -132,16 +126,14 @@ ${
 $( Normalize the two coefficients in a linear relation. $)
   ppafsolve $p |- ( ph -> Z = ( ( ( A / H ) x. Y ) - ( ( B / H ) x. X ) ) )
     $=
-    wph cZ cA cY cmul co cH cdiv co cB cX cmul co cH cdiv co cmin co cA cH
-      cdiv co cY cmul co cB cH cdiv co cX cmul co cmin co wph cA cY cmul co
-      cB cX cmul co cH cZ wph cA cY ppafsolve.r1 ppafsolve.r5 remulcld wph cB
-      cX ppafsolve.r2 ppafsolve.r4 remulcld ppafsolve.r3 ppafsolve.r6
+    wph cZ cA cY cmul co cH cdiv co cB cX cmul co cH cdiv co cmin cA cH cdiv
+      co cY cmul co cB cH cdiv co cX cmul co wph cA cY cmul co cB cX cmul co
+      cH cZ wph cA cY ppafsolve.r1 ppafsolve.r5 remulcld wph cB cX
+      ppafsolve.r2 ppafsolve.r4 remulcld ppafsolve.r3 ppafsolve.r6
       ppafsolve.nz wph cA cY cmul co cB cX cmul co cH cZ cmul co caddc co
-      ppafsolve.val eqcomd ppiso wph cA cY cmul co cH cdiv co cA cH cdiv co
-      cY cmul co cB cX cmul co cH cdiv co cB cH cdiv co cX cmul co cmin wph
-      cA cY cH ppafsolve.r1 ppafsolve.r5 ppafsolve.r3 ppafsolve.nz ppafquot
-      wph cB cX cH ppafsolve.r2 ppafsolve.r4 ppafsolve.r3 ppafsolve.nz
-      ppafquot oveq12d eqtrd $.
+      ppafsolve.val eqcomd ppiso wph cA cY cH ppafsolve.r1 ppafsolve.r5
+      ppafsolve.r3 ppafsolve.nz ppafquot wph cB cX cH ppafsolve.r2
+      ppafsolve.r4 ppafsolve.r3 ppafsolve.nz ppafquot ppoveqtr $.
 $}
 
 ${
@@ -163,24 +155,23 @@ $( Cancel the common height and regroup the lifted terms. $)
     wph cA cY cmul co cS cB cX cmul co cmul co cT cH cZ cmul co cmul co caddc
       co cS cB cmul co cX cmul co cT cH cmul co cZ cmul co caddc co wph cA cY
       cmul co cK cmul co cS cB cX cmul co cmul co cT cH cZ cmul co cmul co
-      caddc co cK cmul co wceq cA cY cmul co cS cB cX cmul co cmul co cT cH
-      cZ cmul co cmul co caddc co wceq wph cA cY cmul co cK cmul co cS cB cX
-      cmul co cK cmul co cmul co cT cH cZ cmul co cK cmul co cmul co caddc co
-      cS cB cX cmul co cmul co cT cH cZ cmul co cmul co caddc co cK cmul co
+      caddc co cK cmul co wceq cA cY cmul co cS cB cX cmul co cmul co cT cH cZ
+      cmul co cmul co caddc co wceq wph cA cY cmul co cK cmul co cS cB cX cmul
+      co cK cmul co cmul co cT cH cZ cmul co cK cmul co cmul co caddc co cS cB
+      cX cmul co cmul co cT cH cZ cmul co cmul co caddc co cK cmul co
       ppafcancel.val wph cB cX cmul co cH cZ cmul co cK cS cT wph cB cX
       ppafcancel.r2 ppafcancel.r5 remulcld wph cH cZ ppafcancel.r3
       ppafcancel.r7 remulcld ppafcancel.r4 ppafcancel.r8 ppafcancel.r9
-      ppcvxmul eqtr4d wph cA cY cmul co cS cB cX cmul co cmul co cT cH cZ
-      cmul co cmul co caddc co cK wph cA cY cmul co wph cA cY ppafcancel.r1
+      ppcvxmul eqtr4d wph cA cY cmul co cS cB cX cmul co cmul co cT cH cZ cmul
+      co cmul co caddc co cK wph cA cY cmul co wph cA cY ppafcancel.r1
       ppafcancel.r6 remulcld recnd wph cS cB cX cmul co cmul co cT cH cZ cmul
-      co cmul co caddc co wph cS cB cX cmul co cmul co cT cH cZ cmul co cmul
-      co wph cS cB cX cmul co ppafcancel.r8 wph cB cX ppafcancel.r2
-      ppafcancel.r5 remulcld remulcld wph cT cH cZ cmul co ppafcancel.r9 wph
-      cH cZ ppafcancel.r3 ppafcancel.r7 remulcld remulcld readdcld recnd wph
-      cK ppafcancel.r4 recnd ppafcancel.nz mulcan2d mpbid wph cS cB cmul co
-      cX cmul co cS cB cX cmul co cmul co cT cH cmul co cZ cmul co cT cH cZ
-      cmul co cmul co caddc wph cS cB cX wph cS ppafcancel.r8 recnd wph cB
-      ppafcancel.r2 recnd wph cX ppafcancel.r5 recnd mulassd wph cT cH cZ wph
-      cT ppafcancel.r9 recnd wph cH ppafcancel.r3 recnd wph cZ ppafcancel.r7
-      recnd mulassd oveq12d eqtr4d $.
+      co cmul co caddc co wph cS cB cX cmul co cT cH cZ cmul co ppafcancel.r8
+      wph cB cX ppafcancel.r2 ppafcancel.r5 remulcld ppafcancel.r9 wph cH cZ
+      ppafcancel.r3 ppafcancel.r7 remulcld ppdotcl recnd wph cK ppafcancel.r4
+      recnd ppafcancel.nz mulcan2d mpbid wph cS cB cmul co cX cmul co cS cB cX
+      cmul co cmul co cT cH cmul co cZ cmul co cT cH cZ cmul co cmul co caddc
+      wph cS cB cX wph cS ppafcancel.r8 recnd wph cB ppafcancel.r2 recnd wph
+      cX ppafcancel.r5 recnd mulassd wph cT cH cZ wph cT ppafcancel.r9 recnd
+      wph cH ppafcancel.r3 recnd wph cZ ppafcancel.r7 recnd mulassd oveq12d
+      eqtr4d $.
 $}

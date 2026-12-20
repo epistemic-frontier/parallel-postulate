@@ -174,6 +174,16 @@
         ppmgcb.p ppmgcb.d ppmgcb.i istrkgcb mpbir2an $.
   $}
 
+${
+  ppinmem.1 $e |- A e. B $.
+  ppinmem.2 $e |- A e. C $.
+  $( Use the reverse direction of intersection membership. Each input occurs
+     once in the expanded proof. $)
+  ppinmem $p |- A e. ( B i^i C ) $=
+    cA cB wcel cA cC wcel cA cB cC cin wcel ppinmem.1 ppinmem.2 cA cB cC cin
+      wcel cA cB wcel cA cC wcel wa cA cB cC elin biimpri mp2an $.
+$}
+
   ${
     $d P f i p x y z $.
     $d I f i p x y z $.
@@ -190,27 +200,26 @@
     $( Assemble exactly the four components of df-trkg. No dimension axiom or
       Euclidean axiom occurs. $)
     ppmassemble $p |- G e. TarskiG $=
-      cG cstrkgc cstrkgb cin cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv
-        csn cdif vz cv vx cv vy cv vi cv co wcel vx cv vz cv vy cv vi cv co
-        wcel vy cv vx cv vz cv vi cv co wcel w3o vz vp cv crab cmpo wceq vi vf
-        cv citv cfv wsbc vp vf cv cbs cfv wsbc vf cab cin cin cstrkg cG cstrkgc
-        cstrkgb cin cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv csn cdif vz
-        cv vx cv vy cv vi cv co wcel vx cv vz cv vy cv vi cv co wcel vy cv vx
-        cv vz cv vi cv co wcel w3o vz vp cv crab cmpo wceq vi vf cv citv cfv
-        wsbc vp vf cv cbs cfv wsbc vf cab cin cG cstrkgc cstrkgb ppmassemble.c
-        ppmassemble.b elini cG cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv
-        csn cdif vz cv vx cv vy cv vi cv co wcel vx cv vz cv vy cv vi cv co
-        wcel vy cv vx cv vz cv vi cv co wcel w3o vz vp cv crab cmpo wceq vi vf
-        cv citv cfv wsbc vp vf cv cbs cfv wsbc vf cab ppmassemble.cb cG vf cv
-        clng cfv vx vy vp cv vp cv vx cv csn cdif vz cv vx cv vy cv vi cv co
-        wcel vx cv vz cv vy cv vi cv co wcel vy cv vx cv vz cv vi cv co wcel
-        w3o vz vp cv crab cmpo wceq vi vf cv citv cfv wsbc vp vf cv cbs cfv
-        wsbc vf cab wcel cG cvv wcel cG clng cfv vx vy cP cP vx cv csn cdif vz
-        cv vx cv vy cv cI co wcel vx cv vz cv vy cv cI co wcel vy cv vx cv vz
-        cv cI co wcel w3o vz cP crab cmpo wceq cG cstrkgc ppmassemble.c elexi
-        ppmassemble.l vx vy vz cP vf vi cG cI cD vp ppmassemble.p ppmassemble.d
-        ppmassemble.i istrkgl mpbir2an elini elini vx vy vz vf vi vp df-trkg
-        eleqtrri $.
+    cG cstrkgc cstrkgb cin cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv csn
+      cdif vz cv vx cv vy cv vi cv co wcel vx cv vz cv vy cv vi cv co wcel vy
+      cv vx cv vz cv vi cv co wcel w3o vz vp cv crab cmpo wceq vi vf cv citv
+      cfv wsbc vp vf cv cbs cfv wsbc vf cab cin cin cstrkg cG cstrkgc cstrkgb
+      cin cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv csn cdif vz cv vx cv
+      vy cv vi cv co wcel vx cv vz cv vy cv vi cv co wcel vy cv vx cv vz cv vi
+      cv co wcel w3o vz vp cv crab cmpo wceq vi vf cv citv cfv wsbc vp vf cv
+      cbs cfv wsbc vf cab cin cG cstrkgc cstrkgb ppmassemble.c ppmassemble.b
+      ppinmem cG cstrkgcb vf cv clng cfv vx vy vp cv vp cv vx cv csn cdif vz
+      cv vx cv vy cv vi cv co wcel vx cv vz cv vy cv vi cv co wcel vy cv vx cv
+      vz cv vi cv co wcel w3o vz vp cv crab cmpo wceq vi vf cv citv cfv wsbc
+      vp vf cv cbs cfv wsbc vf cab ppmassemble.cb cG vf cv clng cfv vx vy vp
+      cv vp cv vx cv csn cdif vz cv vx cv vy cv vi cv co wcel vx cv vz cv vy
+      cv vi cv co wcel vy cv vx cv vz cv vi cv co wcel w3o vz vp cv crab cmpo
+      wceq vi vf cv citv cfv wsbc vp vf cv cbs cfv wsbc vf cab wcel cG cvv
+      wcel cG clng cfv vx vy cP cP vx cv csn cdif vz cv vx cv vy cv cI co wcel
+      vx cv vz cv vy cv cI co wcel vy cv vx cv vz cv cI co wcel w3o vz cP crab
+      cmpo wceq cG cstrkgc ppmassemble.c elexi ppmassemble.l vx vy vz cP vf vi
+      cG cI cD vp ppmassemble.p ppmassemble.d ppmassemble.i istrkgl mpbir2an
+      ppinmem ppinmem vx vy vz vf vi vp df-trkg eleqtrri $.
   $}
 
   ${

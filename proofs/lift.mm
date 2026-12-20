@@ -1,4 +1,14 @@
 ${
+  ppoveqtr.1 $e |- ( ph -> A = ( B D C ) ) $.
+  ppoveqtr.2 $e |- ( ph -> B = P ) $.
+  ppoveqtr.3 $e |- ( ph -> C = Q ) $.
+  $( Substitute both arguments on the right of an operation identity. $)
+  ppoveqtr $p |- ( ph -> A = ( P D Q ) ) $=
+    wph cA cB cC cD co cP cQ cD co ppoveqtr.1 wph cB cP cC cQ cD ppoveqtr.2
+      ppoveqtr.3 oveq12d eqtrd $.
+$}
+
+${
   ppliftgram.1 $e |- ( ph -> F e. RR ) $.
   ppliftgram.2 $e |- ( ph -> G e. RR ) $.
   ppliftgram.3 $e |- ( ph -> H e. RR ) $.
@@ -9,17 +19,15 @@ $( Remove the square from the Lorentz numerator on the positive sheet. $)
   ppliftgram $p |- ( ph -> ( sqrt ` ( ( H ^ 2 ) / ( F x. G ) ) ) = ( H / ( (
     sqrt ` F ) x. ( sqrt ` G ) ) ) ) $=
     wph cH c2 cexp co cF cG cmul co cdiv co csqrt cfv cH c2 cexp co csqrt cfv
-      cF cG cmul co csqrt cfv cdiv co cH cF csqrt cfv cG csqrt cfv cmul co
-      cdiv co wph cH c2 cexp co cF cG cmul co wph cH ppliftgram.3 resqcld wph
-      cH ppliftgram.3 sqge0d wph cF cG cmul co wph cF cG ppliftgram.1
-      ppliftgram.2 remulcld wph cF cG ppliftgram.1 ppliftgram.2 ppliftgram.4
-      ppliftgram.5 mulgt0d elrpd sqrtdivd wph cH c2 cexp co csqrt cfv cH cF
-      cG cmul co csqrt cfv cF csqrt cfv cG csqrt cfv cmul co cdiv wph cH
-      ppliftgram.3 wph cc0 cH cc0 cr wcel wph 0re a1i ppliftgram.3
-      ppliftgram.6 ltled sqrtsqd wph cF cG ppliftgram.1 wph cc0 cF cc0 cr
-      wcel wph 0re a1i ppliftgram.1 ppliftgram.4 ltled ppliftgram.2 wph cc0
-      cG cc0 cr wcel wph 0re a1i ppliftgram.2 ppliftgram.5 ltled sqrtmuld
-      oveq12d eqtrd $.
+      cF cG cmul co csqrt cfv cdiv cH cF csqrt cfv cG csqrt cfv cmul co wph cH
+      c2 cexp co cF cG cmul co wph cH ppliftgram.3 resqcld wph cH ppliftgram.3
+      sqge0d wph cF cG cmul co wph cF cG ppliftgram.1 ppliftgram.2 remulcld
+      wph cF cG ppliftgram.1 ppliftgram.2 ppliftgram.4 ppliftgram.5 mulgt0d
+      elrpd sqrtdivd wph cH ppliftgram.3 wph cc0 cH cc0 cr wcel wph 0re a1i
+      ppliftgram.3 ppliftgram.6 ltled sqrtsqd wph cF cG ppliftgram.1 wph cc0
+      cF cc0 cr wcel wph 0re a1i ppliftgram.1 ppliftgram.4 ltled ppliftgram.2
+      wph cc0 cG cc0 cr wcel wph 0re a1i ppliftgram.2 ppliftgram.5 ltled
+      sqrtmuld ppoveqtr $.
 $}
 
 ${

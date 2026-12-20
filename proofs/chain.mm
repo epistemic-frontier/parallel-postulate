@@ -29,63 +29,56 @@ $( Pair first with the middle point. $)
     ( 1st ` Z ) x. ( 1st ` Z ) ) + ( ( 2nd ` Z ) x. ( 2nd ` Z ) ) ) ) ) ) )
     x. ( sqrt ` ( X D Y ) ) ) ) ) $=
     wph cY cZ cD co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv
-      cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ
-      c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cdiv co cY cY cD co csqrt cfv cmul co cS c9 cX c1st cfv cX
-      c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd
-      cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cY cD co
-      csqrt cfv cmul co cmin co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd
-      cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ
-      c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cdiv co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv
-      cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st
-      cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin
-      co csqrt cfv cmul co cdiv co cX cY cD co csqrt cfv cmul co cmin co wph
-      cY cZ cD co csqrt cfv cZ cY cD co csqrt cfv c9 cY c1st cfv cY c1st cfv
-      cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT
-      c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co cY cY cD co csqrt cfv cmul
-      co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
-      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co cdiv co cX cY cD co csqrt cfv cmul co cmin co wph vv vu cY cZ cD cP
-      vi vj ppaffqy.p ppaffqy.d ppaffqy.m2 ppaffqy.m3 ppliftmcom wph vv vu cD
-      cP cS cT cY vi vj cX cY cZ ppaffqy.p ppaffqy.d ppaffqy.m1 ppaffqy.m2
-      ppaffqy.m3 ppaffqy.m2 ppaffqy.ne ppaffqy.r1 ppaffqy.r2 ppaffqy.aff
-      ppaffmove eqtrd wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
+      cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
       cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cmul co cdiv co cY cY cD co csqrt cfv cmul co c9 cY c1st cfv cY c1st
-      cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co cS c9 cX c1st cfv cX c1st
+      cmul co cdiv co cY cY cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st
       cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv
       cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv
-      cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cY cD co csqrt
-      cfv cmul co cmin wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
+      cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cY cD co csqrt cfv
+      cmul co cmin co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
+      co cdiv co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
+      co cdiv co cX cY cD co csqrt cfv cmul co cmin co wph cY cZ cD co csqrt
+      cfv cZ cY cD co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv
+      cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
       cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cmul co cdiv co cY cY cD co csqrt cfv cmul co c9 cY c1st cfv cY c1st
+      cmul co cdiv co cY cY cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st
+      cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv
+      cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cY cD co csqrt cfv
+      cmul co cmin co wph vv vu cY cZ cD cP vi vj ppaffqy.p ppaffqy.d
+      ppaffqy.m2 ppaffqy.m3 ppliftmcom wph vv vu cD cP cS cT cY vi vj cX cY cZ
+      ppaffqy.p ppaffqy.d ppaffqy.m1 ppaffqy.m2 ppaffqy.m3 ppaffqy.m2
+      ppaffqy.ne ppaffqy.r1 ppaffqy.r2 ppaffqy.aff ppaffmove eqtrd wph c9 cY
+      c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co
+      cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
+      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co cY cY cD co
+      csqrt cfv cmul co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
+      co cdiv co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
+      co cdiv co cX cY cD co csqrt cfv cmul co cmin wph c9 cY c1st cfv cY c1st
       cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv
       cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co c1 cmul co c9 cY c1st cfv cY
+      caddc co cmin co csqrt cfv cmul co cdiv co cY cY cD co csqrt cfv cmul c1
+      c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc
+      co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv
+      cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co wph vv vu
+      cY cD cP vi vj ppaffqy.p ppaffqy.d ppaffqy.m2 ppliftm1 wph c9 cY c1st
+      cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co
+      csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cdiv co wph c9 cY c1st cfv cY
       c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt
       cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cdiv co wph cY cY cD co csqrt cfv
-      c1 c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ
-      c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co
-      cmul wph vv vu cY cD cP vi vj ppaffqy.p ppaffqy.d ppaffqy.m2 ppliftm1
-      oveq2d wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
-      cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul
-      co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
-      cdiv co wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
-      cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul
-      co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
-      cdiv co wph vv vu cD cP cS cT vi vj cX cY cZ ppaffqy.p ppaffqy.d
-      ppaffqy.m1 ppaffqy.m2 ppaffqy.m3 ppaffqy.ne ppaffqy.r1 ppaffqy.r2
-      ppaffqy.aff ppalphare recnd mulridd eqtrd oveq1d eqtrd $.
+      co caddc co cmin co csqrt cfv cmul co cdiv co wph vv vu cD cP cS cT vi
+      vj cX cY cZ ppaffqy.p ppaffqy.d ppaffqy.m1 ppaffqy.m2 ppaffqy.m3
+      ppaffqy.ne ppaffqy.r1 ppaffqy.r2 ppaffqy.aff ppalphare recnd mulridd
+      ppovright oveq1d eqtrd $.
 $}
 
 ${
@@ -119,73 +112,51 @@ $( Pair next with the first point. $)
     x. ( sqrt ` ( 9 - ( ( ( 1st ` Z ) x. ( 1st ` Z ) ) + ( ( 2nd ` Z ) x. (
     2nd ` Z ) ) ) ) ) ) ) ) ) $=
     wph cX cZ cD co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv
-      cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ
-      c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cdiv co cY cX cD co csqrt cfv cmul co cS c9 cX c1st cfv cX
-      c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd
-      cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cX cD co
-      csqrt cfv cmul co cmin co c9 cY c1st cfv cY c1st cfv cmul co cY c2nd
-      cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ
-      c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cdiv co cX cY cD co csqrt cfv cmul co cS c9 cX c1st cfv cX
-      c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt
-      cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd
-      cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co cmin co wph cX
-      cZ cD co csqrt cfv cZ cX cD co csqrt cfv c9 cY c1st cfv cY c1st cfv
-      cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT
-      c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co cY cX cD co csqrt cfv cmul
-      co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
-      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co cdiv co cX cX cD co csqrt cfv cmul co cmin co wph vv vu cX cZ cD cP
-      vi vj ppaffqx.p ppaffqx.d ppaffqx.m1 ppaffqx.m3 ppliftmcom wph vv vu cD
-      cP cS cT cX vi vj cX cY cZ ppaffqx.p ppaffqx.d ppaffqx.m1 ppaffqx.m2
-      ppaffqx.m3 ppaffqx.m1 ppaffqx.ne ppaffqx.r1 ppaffqx.r2 ppaffqx.aff
-      ppaffmove eqtrd wph c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
+      cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st
       cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cmul co cdiv co cY cX cD co csqrt cfv cmul co c9 cY c1st cfv cY c1st
-      cfv cmul co cY c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv
-      cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co cX cY cD co csqrt cfv cmul
-      co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cdiv co cY cX cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st
+      cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv
+      cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cX cD co csqrt cfv
+      cmul co cmin c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co
+      cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv
+      co cX cY cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st cfv cmul co
+      cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9
+      cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co
+      cmin co csqrt cfv cmul co cdiv co wph cX cZ cD co csqrt cfv cZ cX cD co
+      csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv cmul co
+      cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv
+      co cY cX cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st cfv cmul co
+      cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9
+      cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co
+      cmin co csqrt cfv cmul co cdiv co cX cX cD co csqrt cfv cmul co cmin co
+      wph vv vu cX cZ cD cP vi vj ppaffqx.p ppaffqx.d ppaffqx.m1 ppaffqx.m3
+      ppliftmcom wph vv vu cD cP cS cT cX vi vj cX cY cZ ppaffqx.p ppaffqx.d
+      ppaffqx.m1 ppaffqx.m2 ppaffqx.m3 ppaffqx.m1 ppaffqx.ne ppaffqx.r1
+      ppaffqx.r2 ppaffqx.aff ppaffmove eqtrd wph cY cX cD co csqrt cfv cX cY
+      cD co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY c2nd cfv cY c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st cfv cZ c1st cfv
       cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co cdiv co cX cX cD co csqrt cfv cmul co cS c9 cX c1st cfv cX c1st cfv
-      cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
-      co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul
-      co caddc co cmin co csqrt cfv cmul co cdiv co cmin wph cY cX cD co
-      csqrt cfv cX cY cD co csqrt cfv c9 cY c1st cfv cY c1st cfv cmul co cY
-      c2nd cfv cY c2nd cfv cmul co caddc co cmin co csqrt cfv cT c9 cZ c1st
-      cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin
-      co csqrt cfv cmul co cdiv co cmul wph vv vu cY cX cD cP vi vj ppaffqx.p
-      ppaffqx.d ppaffqx.m2 ppaffqx.m1 ppliftmcom oveq2d wph cS c9 cX c1st cfv
-      cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co
-      csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cX cD co
-      csqrt cfv cmul co cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX
-      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv
-      cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co
-      csqrt cfv cmul co cdiv co c1 cmul co cS c9 cX c1st cfv cX c1st cfv cmul
-      co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
-      cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co wph cX cX cD co csqrt cfv c1
-      cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul
-      co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co
-      cdiv co cmul wph vv vu cX cD cP vi vj ppaffqx.p ppaffqx.d ppaffqx.m1
-      ppliftm1 oveq2d wph cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv
-      cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st
-      cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin
-      co csqrt cfv cmul co cdiv co wph cS c9 cX c1st cfv cX c1st cfv cmul co
-      cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT
-      c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co
-      caddc co cmin co csqrt cfv cmul co cdiv co wph vv vu cD cP cS cT vi vj
-      cX cY cZ ppaffqx.p ppaffqx.d ppaffqx.m1 ppaffqx.m2 ppaffqx.m3
-      ppaffqx.ne ppaffqx.r1 ppaffqx.r2 ppaffqx.aff ppbetare recnd mulridd
-      eqtrd oveq12d eqtrd $.
+      co cdiv co cmul wph vv vu cY cX cD cP vi vj ppaffqx.p ppaffqx.d
+      ppaffqx.m2 ppaffqx.m1 ppliftmcom oveq2d wph cS c9 cX c1st cfv cX c1st
+      cfv cmul co cX c2nd cfv cX c2nd cfv cmul co caddc co cmin co csqrt cfv
+      cmul co cT c9 cZ c1st cfv cZ c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cdiv co cX cX cD co csqrt cfv
+      cmul c1 cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd cfv
+      cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st cfv
+      cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv cmul
+      co cdiv co wph vv vu cX cD cP vi vj ppaffqx.p ppaffqx.d ppaffqx.m1
+      ppliftm1 wph cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX c2nd
+      cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ c1st
+      cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt cfv
+      cmul co cdiv co wph cS c9 cX c1st cfv cX c1st cfv cmul co cX c2nd cfv cX
+      c2nd cfv cmul co caddc co cmin co csqrt cfv cmul co cT c9 cZ c1st cfv cZ
+      c1st cfv cmul co cZ c2nd cfv cZ c2nd cfv cmul co caddc co cmin co csqrt
+      cfv cmul co cdiv co wph vv vu cD cP cS cT vi vj cX cY cZ ppaffqx.p
+      ppaffqx.d ppaffqx.m1 ppaffqx.m2 ppaffqx.m3 ppaffqx.ne ppaffqx.r1
+      ppaffqx.r2 ppaffqx.aff ppbetare recnd mulridd ppovright ppoveqtr $.
 $}
 
 ${

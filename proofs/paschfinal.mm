@@ -84,36 +84,53 @@ $( Inner Pasch on the open disk. $)
     wph vx vy vt cP cU vi vj vk cI cV cX cY cZ vs vr va ppasch7d.p ppasch7d.i
       wph vr cv cc0 c1 cicc co wcel wa vx vy cU cY cP c1 vr cv cmin co vr cv
       ppasch7d.p wph cU cP wcel vr cv cc0 c1 cicc co wcel ppasch7d.4 adantr
-      wph cY cP wcel vr cv cc0 c1 cicc co wcel ppasch7d.2 adantr wph vr cv
-      cc0 c1 cicc co wcel wa c1 vr cv wph vr cv cc0 c1 cicc co wcel wa 1red
-      wph vr cv cc0 c1 cicc co wcel wa vr cv cr wcel cc0 vr cv cle wbr vr cv
-      c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa vr cv cc0 c1 cicc co wcel
-      vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr w3a wph vr cv cc0 c1
-      cicc co wcel simpr vr cv elicc01 sylib simp1d resubcld wph vr cv cc0 c1
-      cicc co wcel wa vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr wph vr
-      cv cc0 c1 cicc co wcel wa vr cv cc0 c1 cicc co wcel vr cv cr wcel cc0
-      vr cv cle wbr vr cv c1 cle wbr w3a wph vr cv cc0 c1 cicc co wcel simpr
-      vr cv elicc01 sylib simp1d wph vr cv cc0 c1 cicc co wcel wa cc0 c1 vr
-      cv cmin co cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa vr
-      cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc co
-      wcel wa vr cv cc0 c1 cicc co wcel vr cv cr wcel cc0 vr cv cle wbr vr cv
-      c1 cle wbr w3a wph vr cv cc0 c1 cicc co wcel simpr vr cv elicc01 sylib
-      simp3d wph vr cv cc0 c1 cicc co wcel wa c1 vr cv wph vr cv cc0 c1 cicc
-      co wcel wa 1red wph vr cv cc0 c1 cicc co wcel wa vr cv cr wcel cc0 vr
-      cv cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa vr cv cc0
-      c1 cicc co wcel vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr w3a
-      wph vr cv cc0 c1 cicc co wcel simpr vr cv elicc01 sylib simp1d subge0d
-      mpbird wph vr cv cc0 c1 cicc co wcel wa vr cv cr wcel cc0 vr cv cle wbr
-      vr cv c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa vr cv cc0 c1 cicc co
-      wcel vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr w3a wph vr cv cc0
-      c1 cicc co wcel simpr vr cv elicc01 sylib simp2d wph vr cv cc0 c1 cicc
-      co wcel wa c1 vr cv wph vr cv cc0 c1 cicc co wcel wa 1cnd wph vr cv cc0
-      c1 cicc co wcel wa vr cv wph vr cv cc0 c1 cicc co wcel wa vr cv cr wcel
-      cc0 vr cv cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa vr
-      cv cc0 c1 cicc co wcel vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr
-      w3a wph vr cv cc0 c1 cicc co wcel simpr vr cv elicc01 sylib simp1d
-      recnd npcand ppdiskcvxd ppasch7d.1 ppasch7d.2 ppasch7d.3 ppasch7d.4
-      ppasch7d.5 ppaschred $.
+      wph cY cP wcel vr cv cc0 c1 cicc co wcel ppasch7d.2 adantr wph vr cv cc0
+      c1 cicc co wcel wa c1 vr cv wph vr cv cc0 c1 cicc co wcel wa 1red wph vr
+      cv cc0 c1 cicc co wcel wa vr cv wph vr cv cc0 c1 cicc co wcel simpr
+      ppunitre resubcld wph vr cv cc0 c1 cicc co wcel wa vr cv wph vr cv cc0
+      c1 cicc co wcel simpr ppunitre wph vr cv cc0 c1 cicc co wcel wa cc0 c1
+      vr cv cmin co cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc co wcel wa
+      vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr wph vr cv cc0 c1 cicc
+      co wcel wa vr cv cc0 c1 cicc co wcel vr cv cr wcel cc0 vr cv cle wbr vr
+      cv c1 cle wbr w3a wph vr cv cc0 c1 cicc co wcel simpr vr cv elicc01
+      sylib simp3d wph vr cv cc0 c1 cicc co wcel wa c1 vr cv wph vr cv cc0 c1
+      cicc co wcel wa 1red wph vr cv cc0 c1 cicc co wcel wa vr cv wph vr cv
+      cc0 c1 cicc co wcel simpr ppunitre subge0d mpbird wph vr cv cc0 c1 cicc
+      co wcel wa vr cv cr wcel cc0 vr cv cle wbr vr cv c1 cle wbr wph vr cv
+      cc0 c1 cicc co wcel wa vr cv cc0 c1 cicc co wcel vr cv cr wcel cc0 vr cv
+      cle wbr vr cv c1 cle wbr w3a wph vr cv cc0 c1 cicc co wcel simpr vr cv
+      elicc01 sylib simp2d wph vr cv cc0 c1 cicc co wcel wa c1 vr cv wph vr cv
+      cc0 c1 cicc co wcel wa 1cnd wph vr cv cc0 c1 cicc co wcel wa vr cv wph
+      vr cv cc0 c1 cicc co wcel wa vr cv wph vr cv cc0 c1 cicc co wcel simpr
+      ppunitre recnd npcand ppdiskcvxd ppasch7d.1 ppasch7d.2 ppasch7d.3
+      ppasch7d.4 ppasch7d.5 ppaschred $.
+$}
+
+${
+  $( Retain the first of two membership facts under a further premise. $)
+  ppkeepmem $p |- ( ( ( ( ph /\ x e. A ) /\ y e. A ) /\ ps ) -> x e. A ) $=
+    wph vx cv cA wcel wa vy cv cA wcel wa vx cv cA wcel wps wph vx cv cA wcel
+      wa vx cv cA wcel vy cv cA wcel wph vx cv cA wcel simpr adantr adantr $.
+$}
+
+${
+  $d A x $.
+  $d ph x $.
+  $d ph y $.
+  $d x y $.
+  ppgenpair.1 $e |- ( ( ( ph /\ y e. A ) /\ x e. A ) -> ps ) $.
+  $( Generalize two successive memberships in the same domain. $)
+  ppgenpair $p |- ( ph -> A. y e. A A. x e. A ps ) $=
+    wph wps vx cA wral vy cA wph vy cv cA wcel wa wps vx cA ppgenpair.1
+      ralrimiva ralrimiva $.
+$}
+
+${
+  ppaddmem.1 $e |- ( ph -> ps ) $.
+  $( Keep a conclusion when adjoining membership and a further premise. $)
+  ppaddmem $p |- ( ( ( ph /\ x e. A ) /\ ch ) -> ps ) $=
+    wph vx cv cA wcel wa wps wch wph wps vx cv cA wcel ppaddmem.1 adantr
+      adantr $.
 $}
 
 ${
@@ -132,37 +149,24 @@ $( Quantify all five input points as in the TarskiGB conjunct. $)
     b ) ) ) $=
     vu cv vb cv vd cv cI co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv
       vc cv cI co wcel va cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP
-      wral vu cP wral vd cP wral vc cP wral vb cP vb cv cP wcel vu cv vb cv
-      vd cv cI co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv vc cv cI
-      co wcel va cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP wral vu cP
-      wral vd cP wral vc cP vb cv cP wcel vc cv cP wcel wa vu cv vb cv vd cv
-      cI co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv vc cv cI co wcel
-      va cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP wral vu cP wral vd
-      cP vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vu cv vb cv vd cv cI
-      co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv vc cv cI co wcel va
-      cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP wral vu cP vb cv cP
-      wcel vc cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vu cv vb cv vd
+      wral vu cP wral vd cP wral vc cP wral vb cP vb cv cP wcel vu cv vb cv vd
       cv cI co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv vc cv cI co
-      wcel va cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP vb cv cP wcel
-      vc cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vv cv cP wcel wa vx
-      vy vt cP vu cv vi vj vk cI vv cv vb cv vc cv vd cv vs va ppasch7all.p
-      ppasch7all.i vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vu cv cP
-      wcel wa vb cv cP wcel vv cv cP wcel vb cv cP wcel vc cv cP wcel wa vd
-      cv cP wcel wa vb cv cP wcel vu cv cP wcel vb cv cP wcel vc cv cP wcel
-      wa vb cv cP wcel vd cv cP wcel vb cv cP wcel vb cv cP wcel vc cv cP
-      wcel vb cv cP wcel id adantr adantr adantr adantr vb cv cP wcel vc cv
-      cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vc cv cP wcel vv cv cP
-      wcel vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vc cv cP wcel vu
-      cv cP wcel vb cv cP wcel vc cv cP wcel wa vc cv cP wcel vd cv cP wcel
-      vb cv cP wcel vc cv cP wcel simpr adantr adantr adantr vb cv cP wcel vc
-      cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vd cv cP wcel vv cv cP
-      wcel vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vd cv cP wcel vu
-      cv cP wcel vb cv cP wcel vc cv cP wcel wa vd cv cP wcel simpr adantr
-      adantr vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa
-      vu cv cP wcel vv cv cP wcel vb cv cP wcel vc cv cP wcel wa vd cv cP
-      wcel wa vu cv cP wcel simpr adantr vb cv cP wcel vc cv cP wcel wa vd cv
-      cP wcel wa vu cv cP wcel wa vv cv cP wcel simpr ppasch7d ralrimiva
-      ralrimiva ralrimiva ralrimiva rgen $.
+      wcel va cv vv cv vb cv cI co wcel wa va cP wrex wi vv cP wral vu cP wral
+      vd vc cP vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vu cv vb cv vd
+      cv cI co wcel vv cv vc cv vd cv cI co wcel wa va cv vu cv vc cv cI co
+      wcel va cv vv cv vb cv cI co wcel wa va cP wrex wi vv vu cP vb cv cP
+      wcel vc cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vv cv cP wcel wa
+      vx vy vt cP vu cv vi vj vk cI vv cv vb cv vc cv vd cv vs va ppasch7all.p
+      ppasch7all.i vb cv cP wcel vc cv cP wcel wa vd cv cP wcel wa vb cv cP
+      wcel vv cv cP wcel vu cP vb cv cP wcel vb cv cP wcel vd cv cP wcel vc cP
+      vb cv cP wcel id ppaddmem ppaddmem vb cv cP wcel vc cv cP wcel wa vd cv
+      cP wcel wa vu cv cP wcel wa vc cv cP wcel vv cv cP wcel vb cv cP wcel vu
+      cv cP wcel vc vd cP ppkeepmem adantr vb cv cP wcel vc cv cP wcel wa vv
+      cv cP wcel vd vu cP ppkeepmem vb cv cP wcel vc cv cP wcel wa vd cv cP
+      wcel wa vu cv cP wcel wa vu cv cP wcel vv cv cP wcel vb cv cP wcel vc cv
+      cP wcel wa vd cv cP wcel wa vu cv cP wcel simpr adantr vb cv cP wcel vc
+      cv cP wcel wa vd cv cP wcel wa vu cv cP wcel wa vv cv cP wcel simpr
+      ppasch7d ppgenpair ppgenpair rgen $.
 $}
 
 ${

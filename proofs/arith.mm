@@ -24,6 +24,16 @@
   $}
 
   ${
+    ppaddswap.1 $e |- ( ph -> A e. CC ) $.
+    ppaddswap.2 $e |- ( ph -> B e. CC ) $.
+    $( Apply the commutative law to the joint domain test. Each domain proof
+       occurs once when the inference is unfolded. $)
+    ppaddswap $p |- ( ph -> ( A + B ) = ( B + A ) ) $=
+      wph cA cc wcel cB cc wcel cA cB caddc co cB cA caddc co wceq ppaddswap.1
+      ppaddswap.2 cA cB addcom syl2anc $.
+  $}
+
+  ${
     ppsepsum.1 $e |- ( ph -> B e. RR ) $.
     ppsepsum.2 $e |- ( ph -> C e. RR ) $.
     ppsepsum.3 $e |- ( ph -> S e. RR ) $.
@@ -52,7 +62,7 @@
       c2 cneg cmul co caddc co cT c3 cmul co cle wph cS c2 cneg cmul co cT cC
       cmul co wph cS c2 cneg cmul co wph cS c2 cneg ppsepsum.3 wph c2 c2 cr
       wcel wph 2re a1i renegcld remulcld recnd wph cT cC cmul co wph cT cC
-      ppsepsum.4 ppsepsum.2 remulcld recnd addcomd wph cC cT cS ppsepsum.2
+      ppsepsum.4 ppsepsum.2 remulcld recnd ppaddswap wph cC cT cS ppsepsum.2
       ppsepsum.4 ppsepsum.3 ppsepsum.6 ppsepsum.8 ppsepsum.7 ppseple eqbrtrd
       le2addd wph cS cT caddc co c3 cmul co cS c3 cmul co cT c3 cmul co caddc
       co c3 wph cS cT c3 wph cS ppsepsum.3 recnd wph cT ppsepsum.4 recnd c3 cc
@@ -60,6 +70,18 @@
       wph cS cT caddc co c1 c3 cmul ppsepsum.9 oveq1d wph c3 c3 cc wcel wph
       3cn a1i mullidd eqtrd eqtr3d breqtrd $.
   $}
+
+${
+  ppwall.1 $e |- ( ph -> ( A + B ) <_ 3 ) $.
+  $( A single upper bound on the sum excludes the opposite corner. $)
+  ppwall $p |- ( ph -> -. ( A = 2 /\ B = 2 ) ) $=
+    cA c2 wceq cB c2 wceq wa cA cB caddc co c3 cle wbr wph cA c2 wceq cB c2
+      wceq wa cA cB caddc co c3 cle wbr c4 c3 cle wbr c3 c4 clt wbr c4 c3 cle
+      wbr wn 3lt4 c3 c4 3re 4re ltnlei mpbi cA c2 wceq cB c2 wceq wa cA cB
+      caddc co c4 c3 cle cA c2 wceq cB c2 wceq wa cA cB caddc co c2 c2 caddc
+      co c4 cA c2 cB c2 caddc oveq12 2p2e4 eqtrdi breq1d mtbiri ppwall.1 nsyl3
+      $.
+$}
 
   ${
     ppsep.1 $e |- ( ph -> B e. RR ) $.
@@ -76,29 +98,9 @@
        scaled by 3 relative to the unit disc. $)
     ppsep $p |- ( ph -> -. ( ( ( S x. B ) + ( T x. -u 2 ) ) = 2 /\ ( ( S x. -u
       2 ) + ( T x. C ) ) = 2 ) ) $=
-      wph cS cB cmul co cT c2 cneg cmul co caddc co c2 wceq cS c2 cneg cmul co
-      cT cC cmul co caddc co c2 wceq wa c4 c3 cle wbr c4 c3 cle wbr wn wph c3
-      c4 clt wbr c4 c3 cle wbr wn 3lt4 c3 c4 3re 4re ltnlei mpbi a1i wph cS cB
-      cmul co cT c2 cneg cmul co caddc co c2 wceq cS c2 cneg cmul co cT cC
-      cmul co caddc co c2 wceq wa wa cS cB cmul co cT c2 cneg cmul co caddc co
-      cS c2 cneg cmul co cT cC cmul co caddc co caddc co c4 c3 cle cS cB cmul
-      co cT c2 cneg cmul co caddc co c2 wceq cS c2 cneg cmul co cT cC cmul co
-      caddc co c2 wceq wa cS cB cmul co cT c2 cneg cmul co caddc co cS c2 cneg
-      cmul co cT cC cmul co caddc co caddc co c4 wceq wph cS cB cmul co cT c2
-      cneg cmul co caddc co c2 wceq cS c2 cneg cmul co cT cC cmul co caddc co
-      c2 wceq wa cS cB cmul co cT c2 cneg cmul co caddc co cS c2 cneg cmul co
-      cT cC cmul co caddc co caddc co c2 c2 caddc co c4 cS cB cmul co cT c2
-      cneg cmul co caddc co c2 wceq cS c2 cneg cmul co cT cC cmul co caddc co
-      c2 wceq wa cS cB cmul co cT c2 cneg cmul co caddc co c2 cS c2 cneg cmul
-      co cT cC cmul co caddc co c2 caddc cS cB cmul co cT c2 cneg cmul co
-      caddc co c2 wceq cS c2 cneg cmul co cT cC cmul co caddc co c2 wceq simpl
-      cS cB cmul co cT c2 cneg cmul co caddc co c2 wceq cS c2 cneg cmul co cT
-      cC cmul co caddc co c2 wceq simpr oveq12d 2p2e4 eqtrdi adantl wph cS cB
-      cmul co cT c2 cneg cmul co caddc co cS c2 cneg cmul co cT cC cmul co
-      caddc co caddc co c3 cle wbr cS cB cmul co cT c2 cneg cmul co caddc co
-      c2 wceq cS c2 cneg cmul co cT cC cmul co caddc co c2 wceq wa wph cB cC
-      cS cT ppsep.1 ppsep.2 ppsep.3 ppsep.4 ppsep.5 ppsep.6 ppsep.7 ppsep.8
-      ppsep.9 ppsepsum adantr eqbrtrrd mtand $.
+    wph cS cB cmul co cT c2 cneg cmul co caddc co cS c2 cneg cmul co cT cC
+      cmul co caddc co wph cB cC cS cT ppsep.1 ppsep.2 ppsep.3 ppsep.4 ppsep.5
+      ppsep.6 ppsep.7 ppsep.8 ppsep.9 ppsepsum ppwall $.
   $}
 
   ${

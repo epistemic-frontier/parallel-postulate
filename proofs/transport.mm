@@ -268,21 +268,17 @@ ${
       wral vx cv va cv vy cv cI co wcel vy cT wral vx cS wral va cD wph va cv
       cD wcel wa vx cv cF cfv va cv cF cfv vy cv cF cfv cJ co wcel vx cv va cv
       vy cv cI co wcel vx vy cS cT wph va cv cD wcel wa vx cv cS wcel vy cv cT
-      wcel wa wa va cv vy cv vx cv cD cP cF cI cJ vq vp wph va cv cD wcel wa
-      cD cP cF wf1 vx cv cS wcel vy cv cT wcel wa wph cD cP cF wf1 va cv cD
-      wcel ppctpre.inj adantr adantr wph va cv cD wcel wa cF vp cv vq cv cI co
-      cima vp cv cF cfv vq cv cF cfv cJ co wceq vq cD wral vp cD wral vx cv cS
-      wcel vy cv cT wcel wa wph cF vp cv vq cv cI co cima vp cv cF cfv vq cv
-      cF cfv cJ co wceq vq cD wral vp cD wral va cv cD wcel ppctpre.seg adantr
-      adantr wph va cv cD wcel vx cv cS wcel vy cv cT wcel wa simplr wph va cv
-      cD wcel wa vx cv cS wcel vy cv cT wcel wa wa cT cD vy cv wph va cv cD
-      wcel wa cT cD wss vx cv cS wcel vy cv cT wcel wa wph cT cD wss va cv cD
-      wcel ppctpre.t adantr adantr wph va cv cD wcel wa vx cv cS wcel vy cv cT
-      wcel simprr sseldd wph va cv cD wcel wa vx cv cS wcel vy cv cT wcel wa
-      wa cS cD vx cv wph va cv cD wcel wa cS cD wss vx cv cS wcel vy cv cT
-      wcel wa wph cS cD wss va cv cD wcel ppctpre.s adantr adantr wph va cv cD
-      wcel wa vx cv cS wcel vy cv cT wcel simprl sseldd ppctbt 2ralbidva
-      rexbidva bitrd $.
+      wcel wa wa va cv vy cv vx cv cD cP cF cI cJ vq vp wph cD cP cF wf1 vx cv
+      cS wcel vy cv cT wcel wa va cD ppctpre.inj ppaddmem wph cF vp cv vq cv
+      cI co cima vp cv cF cfv vq cv cF cfv cJ co wceq vq cD wral vp cD wral vx
+      cv cS wcel vy cv cT wcel wa va cD ppctpre.seg ppaddmem wph va cv cD wcel
+      vx cv cS wcel vy cv cT wcel wa simplr wph va cv cD wcel wa vx cv cS wcel
+      vy cv cT wcel wa wa cT cD vy cv wph cT cD wss vx cv cS wcel vy cv cT
+      wcel wa va cD ppctpre.t ppaddmem wph va cv cD wcel wa vx cv cS wcel vy
+      cv cT wcel simprr sseldd wph va cv cD wcel wa vx cv cS wcel vy cv cT
+      wcel wa wa cS cD vx cv wph cS cD wss vx cv cS wcel vy cv cT wcel wa va
+      cD ppctpre.s ppaddmem wph va cv cD wcel wa vx cv cS wcel vy cv cT wcel
+      simprl sseldd ppctbt 2ralbidva rexbidva bitrd $.
 $}
 
 ${
@@ -331,21 +327,17 @@ ${
       vx cS wral vb cv vx cv vy cv cI co wcel vy cT wral vx cS wral vb cD wph
       vb cv cD wcel wa vb cv cF cfv vx cv cF cfv vy cv cF cfv cJ co wcel vb cv
       vx cv vy cv cI co wcel vx vy cS cT wph vb cv cD wcel wa vx cv cS wcel vy
-      cv cT wcel wa wa vx cv vy cv vb cv cD cP cF cI cJ vq vp wph vb cv cD
-      wcel wa cD cP cF wf1 vx cv cS wcel vy cv cT wcel wa wph cD cP cF wf1 vb
-      cv cD wcel ppctpost.inj adantr adantr wph vb cv cD wcel wa cF vp cv vq
-      cv cI co cima vp cv cF cfv vq cv cF cfv cJ co wceq vq cD wral vp cD wral
-      vx cv cS wcel vy cv cT wcel wa wph cF vp cv vq cv cI co cima vp cv cF
-      cfv vq cv cF cfv cJ co wceq vq cD wral vp cD wral vb cv cD wcel
-      ppctpost.seg adantr adantr wph vb cv cD wcel wa vx cv cS wcel vy cv cT
-      wcel wa wa cS cD vx cv wph vb cv cD wcel wa cS cD wss vx cv cS wcel vy
-      cv cT wcel wa wph cS cD wss vb cv cD wcel ppctpost.s adantr adantr wph
-      vb cv cD wcel wa vx cv cS wcel vy cv cT wcel simprl sseldd wph vb cv cD
-      wcel wa vx cv cS wcel vy cv cT wcel wa wa cT cD vy cv wph vb cv cD wcel
-      wa cT cD wss vx cv cS wcel vy cv cT wcel wa wph cT cD wss vb cv cD wcel
-      ppctpost.t adantr adantr wph vb cv cD wcel wa vx cv cS wcel vy cv cT
-      wcel simprr sseldd wph vb cv cD wcel vx cv cS wcel vy cv cT wcel wa
-      simplr ppctbt 2ralbidva rexbidva bitrd $.
+      cv cT wcel wa wa vx cv vy cv vb cv cD cP cF cI cJ vq vp wph cD cP cF wf1
+      vx cv cS wcel vy cv cT wcel wa vb cD ppctpost.inj ppaddmem wph cF vp cv
+      vq cv cI co cima vp cv cF cfv vq cv cF cfv cJ co wceq vq cD wral vp cD
+      wral vx cv cS wcel vy cv cT wcel wa vb cD ppctpost.seg ppaddmem wph vb
+      cv cD wcel wa vx cv cS wcel vy cv cT wcel wa wa cS cD vx cv wph cS cD
+      wss vx cv cS wcel vy cv cT wcel wa vb cD ppctpost.s ppaddmem wph vb cv
+      cD wcel wa vx cv cS wcel vy cv cT wcel simprl sseldd wph vb cv cD wcel
+      wa vx cv cS wcel vy cv cT wcel wa wa cT cD vy cv wph cT cD wss vx cv cS
+      wcel vy cv cT wcel wa vb cD ppctpost.t ppaddmem wph vb cv cD wcel wa vx
+      cv cS wcel vy cv cT wcel simprr sseldd wph vb cv cD wcel vx cv cS wcel
+      vy cv cT wcel wa simplr ppctbt 2ralbidva rexbidva bitrd $.
 $}
 
 ${

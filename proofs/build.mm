@@ -551,31 +551,23 @@
       nondegenerate directed line in the disk. $)
     ppma4ext $p |- A. x e. P A. y e. P A. a e. P A. b e. P ( x =/= y -> E. z e.
       P ( y e. ( x I z ) /\ ( y D z ) = ( a D b ) ) ) $=
-      vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb
-        cv cD co wceq wa vz cP wrex wi vb cP wral va cP wral vx vy cP vx cv cP
-        wcel vy cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy
-        cv vz cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb cP wral va cP
-        vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vx cv vy cv wne vy cv
-        vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz
-        cP wrex wi vb cP vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv
-        cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD
-        co va cv vb cv cD co wceq wa vz cP wrex vx cv cP wcel vy cv cP wcel wa
-        va cv cP wcel wa vb cv cP wcel wa vx cv vy cv wne wa vz vq vr vt cD cP
-        vi vj vk va cv vb cv cI vx cv vy cv vs ppma4ext.p ppma4ext.d ppma4ext.i
-        vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vx cv
-        cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa
-        vx cv cP wcel vb cv cP wcel vx cv cP wcel vy cv cP wcel wa vx cv cP
-        wcel va cv cP wcel vx cv cP wcel vy cv cP wcel simpl adantr adantr
-        adantr vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa
-        vy cv cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa va cv cP
-        wcel wa vy cv cP wcel vb cv cP wcel vx cv cP wcel vy cv cP wcel wa vy
-        cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel simpr adantr
-        adantr adantr vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP
-        wcel wa va cv cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa va
-        cv cP wcel wa va cv cP wcel vb cv cP wcel vx cv cP wcel vy cv cP wcel
-        wa va cv cP wcel simpr adantr adantr vx cv cP wcel vy cv cP wcel wa va
-        cv cP wcel wa vb cv cP wcel wa vb cv cP wcel vx cv vy cv wne vx cv cP
-        wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel simpr adantr vx cv
-        cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vx cv vy cv
-        wne simpr ppbuild ex ralrimiva ralrimiva rgen2a $.
+    vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv
+      cD co wceq wa vz cP wrex wi vb cP wral va cP wral vx vy cP vx cv cP wcel
+      vy cv cP wcel wa vx cv vy cv wne vy cv vx cv vz cv cI co wcel vy cv vz
+      cv cD co va cv vb cv cD co wceq wa vz cP wrex wi vb va cP vx cv cP wcel
+      vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vx cv vy cv wne vy cv
+      vx cv vz cv cI co wcel vy cv vz cv cD co va cv vb cv cD co wceq wa vz cP
+      wrex vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel wa vx
+      cv vy cv wne wa vz vq vr vt cD cP vi vj vk va cv vb cv cI vx cv vy cv vs
+      ppma4ext.p ppma4ext.d ppma4ext.i vx cv cP wcel vy cv cP wcel wa va cv cP
+      wcel wa vx cv cP wcel vx cv vy cv wne vb cP vx cv cP wcel vy cv cP wcel
+      wa vx cv cP wcel va cv cP wcel vx cv cP wcel vy cv cP wcel simpl adantr
+      ppaddmem vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel
+      wa vy cv cP wcel vx cv vy cv wne vx cv cP wcel vb cv cP wcel vy va cP
+      ppkeepmem adantr vx cv cP wcel vy cv cP wcel wa vx cv vy cv wne va vb cP
+      ppkeepmem vx cv cP wcel vy cv cP wcel wa va cv cP wcel wa vb cv cP wcel
+      wa vb cv cP wcel vx cv vy cv wne vx cv cP wcel vy cv cP wcel wa va cv cP
+      wcel wa vb cv cP wcel simpr adantr vx cv cP wcel vy cv cP wcel wa va cv
+      cP wcel wa vb cv cP wcel wa vx cv vy cv wne simpr ppbuild ex ppgenpair
+      pprguard $.
   $}

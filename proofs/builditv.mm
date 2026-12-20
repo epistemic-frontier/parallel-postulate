@@ -85,11 +85,10 @@ ${
       co caddc co c1 wph cE cW cC wph cE ppbuildwt.2 recnd wph cW ppbuildwt.3
       recnd wph cC ppbuildwt.1 recnd wph cC wph cC ppbuildwt.1 ppbuildwt.4
       elrpd rpne0d divdird wph cE cW caddc co cC cdiv co cC cC cdiv co c1 wph
-      cE cW caddc co cC cC cdiv wph cE cW caddc co cE cC cE cmin co caddc co
-      cC wph cW cC cE cmin co cE caddc ppbuildwt.7 oveq2d wph cE cC wph cE
-      ppbuildwt.2 recnd wph cC ppbuildwt.1 recnd pncan3d eqtrd oveq1d wph cC
-      wph cC ppbuildwt.1 recnd wph cC wph cC ppbuildwt.1 ppbuildwt.4 elrpd
-      rpne0d dividd eqtrd eqtr3d 3jca $.
+      cE cW caddc co cC cC cdiv wph cE cW caddc cC cE cmin co cC ppbuildwt.7
+      wph cE cC wph cE ppbuildwt.2 recnd wph cC ppbuildwt.1 recnd pncan3d
+      ppovright oveq1d wph cC wph cC ppbuildwt.1 recnd wph cC wph cC
+      ppbuildwt.1 ppbuildwt.4 elrpd rpne0d dividd eqtrd eqtr3d 3jca $.
 $}
 
 ${

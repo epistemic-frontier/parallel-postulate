@@ -8,30 +8,16 @@ $( Change the two coefficients of an affine witness by equality. $)
     0 <_ B /\ ( A + B ) = 1 ) /\ ( ( ( A x. ( 1st ` X ) ) + ( B x. ( 1st ` Y
     ) ) ) = ( 1st ` Z ) /\ ( ( A x. ( 2nd ` X ) ) + ( B x. ( 2nd ` Y ) ) ) =
     ( 2nd ` Z ) ) ) ) ) $=
-    wph cc0 cS cle wbr cc0 cT cle wbr cS cT caddc co c1 wceq w3a cc0 cA cle
-      wbr cc0 cB cle wbr cA cB caddc co c1 wceq w3a cS cX c1st cfv cmul co cT
-      cY c1st cfv cmul co caddc co cZ c1st cfv wceq cS cX c2nd cfv cmul co cT
-      cY c2nd cfv cmul co caddc co cZ c2nd cfv wceq wa cA cX c1st cfv cmul co
-      cB cY c1st cfv cmul co caddc co cZ c1st cfv wceq cA cX c2nd cfv cmul co
-      cB cY c2nd cfv cmul co caddc co cZ c2nd cfv wceq wa wph cc0 cS cle wbr
-      cc0 cA cle wbr cc0 cT cle wbr cc0 cB cle wbr cS cT caddc co c1 wceq cA
-      cB caddc co c1 wceq wph cS cA cc0 cle ppaschmat.1 breq2d wph cT cB cc0
-      cle ppaschmat.2 breq2d wph cS cT caddc co cA cB caddc co c1 wph cS cA
-      cT cB caddc ppaschmat.1 ppaschmat.2 oveq12d eqeq1d 3anbi123d wph cS cX
-      c1st cfv cmul co cT cY c1st cfv cmul co caddc co cZ c1st cfv wceq cA cX
-      c1st cfv cmul co cB cY c1st cfv cmul co caddc co cZ c1st cfv wceq cS cX
-      c2nd cfv cmul co cT cY c2nd cfv cmul co caddc co cZ c2nd cfv wceq cA cX
-      c2nd cfv cmul co cB cY c2nd cfv cmul co caddc co cZ c2nd cfv wceq wph
-      cS cX c1st cfv cmul co cT cY c1st cfv cmul co caddc co cA cX c1st cfv
-      cmul co cB cY c1st cfv cmul co caddc co cZ c1st cfv wph cS cX c1st cfv
-      cmul co cA cX c1st cfv cmul co cT cY c1st cfv cmul co cB cY c1st cfv
-      cmul co caddc wph cS cA cX c1st cfv cmul ppaschmat.1 oveq1d wph cT cB
-      cY c1st cfv cmul ppaschmat.2 oveq1d oveq12d eqeq1d wph cS cX c2nd cfv
+    wph cS cT cA cB cX c1st cfv cY c1st cfv cZ c1st cfv cX c2nd cfv cY c2nd
+      cfv cZ c2nd cfv wph cS cA cc0 cle ppaschmat.1 breq2d wph cT cB cc0 cle
+      ppaschmat.2 breq2d wph cS cT caddc co cA cB caddc co c1 wph cS cA cT cB
+      caddc ppaschmat.1 ppaschmat.2 oveq12d eqeq1d wph cS cX c1st cfv cmul co
+      cT cY c1st cfv cmul co caddc co cA cX c1st cfv cmul co cB cY c1st cfv
+      cmul co caddc co cZ c1st cfv wph cS cX c1st cfv cmul cA cT cY c1st cfv
+      cB caddc ppaschmat.1 ppaschmat.2 ppleftpair eqeq1d wph cS cX c2nd cfv
       cmul co cT cY c2nd cfv cmul co caddc co cA cX c2nd cfv cmul co cB cY
-      c2nd cfv cmul co caddc co cZ c2nd cfv wph cS cX c2nd cfv cmul co cA cX
-      c2nd cfv cmul co cT cY c2nd cfv cmul co cB cY c2nd cfv cmul co caddc
-      wph cS cA cX c2nd cfv cmul ppaschmat.1 oveq1d wph cT cB cY c2nd cfv
-      cmul ppaschmat.2 oveq1d oveq12d eqeq1d anbi12d anbi12d $.
+      c2nd cfv cmul co caddc co cZ c2nd cfv wph cS cX c2nd cfv cmul cA cT cY
+      c2nd cfv cB caddc ppaschmat.1 ppaschmat.2 ppleftpair eqeq1d ppwtpair $.
 $}
 
 ${
