@@ -1,0 +1,286 @@
+{
+  "route": "ray",
+  "extension_sha256": "8b72962b5417816b75fbca55bf22cf808fbb1c1695d4aca0878c47f9d909b707",
+  "full": {
+    "proofs": 49203,
+    "axioms_and_syntax": 3090,
+    "sha256": "7005aabe8c19ca4e720bd8d034588230db856d73687d54c5ead109bab03a4d61",
+    "metamath_exe": "pass"
+  },
+  "scaffold": {
+    "mmverify": "pass",
+    "proofsession_accepted": 24,
+    "truncated_rejected": 24,
+    "new_axioms": 0,
+    "disk_sha256": "7f291c19894323710e359d1ae44174e44b7065dc3534f97854624da03e04d902",
+    "closed": {
+      "ppflatld": "( EEG ` 2 ) TarskiGDim>= 2",
+      "ppflatud": "-. ( EEG ` 2 ) TarskiGDim>= 3",
+      "ppflat2": "( EEG ` 2 ) e. ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) )",
+      "pp2flatne": "( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) i^i TarskiGE ) =/= (/)",
+      "pp2kleinne": "( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) \\ TarskiGE ) =/= (/)",
+      "pp2indep": "( ( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) i^i TarskiGE ) =/= (/) /\\ ( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) \\ TarskiGE ) =/= (/) )"
+    },
+    "live_extension_proofs": 430,
+    "ax_labels": [
+      "ax-1",
+      "ax-10",
+      "ax-11",
+      "ax-12",
+      "ax-13",
+      "ax-1cn",
+      "ax-1ne0",
+      "ax-1rid",
+      "ax-2",
+      "ax-3",
+      "ax-4",
+      "ax-5",
+      "ax-6",
+      "ax-7",
+      "ax-8",
+      "ax-9",
+      "ax-addass",
+      "ax-addcl",
+      "ax-addrcl",
+      "ax-cnex",
+      "ax-cnre",
+      "ax-distr",
+      "ax-ext",
+      "ax-gen",
+      "ax-i2m1",
+      "ax-icn",
+      "ax-inf2",
+      "ax-mp",
+      "ax-mulass",
+      "ax-mulcl",
+      "ax-mulcom",
+      "ax-mulrcl",
+      "ax-nul",
+      "ax-pow",
+      "ax-pr",
+      "ax-pre-ltadd",
+      "ax-pre-lttri",
+      "ax-pre-lttrn",
+      "ax-pre-mulgt0",
+      "ax-pre-sup",
+      "ax-rep",
+      "ax-resscn",
+      "ax-rnegex",
+      "ax-rrecex",
+      "ax-sep",
+      "ax-un"
+    ],
+    "new_proofs": {
+      "ppflatld": {
+        "rpn": 1905,
+        "contract": "f6ebb558b7d604735b487b21e66f5e098f018c8af68b48b710321892c693c880",
+        "truncation": "final_stack_size",
+        "calls": [
+          "ppflatg"
+        ]
+      },
+      "pp2upper": {
+        "rpn": 5058,
+        "contract": "d72a5888be80007a409f3f5748a8382da57307db9644e5bd2a0b6757fff2b688",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2str": {
+        "rpn": 42,
+        "contract": "d29748eda65ef64a795f9447b034cc441a245099d532fbe72aa30728e8f0649d",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2upper",
+          "ppmbase",
+          "ppmdist",
+          "ppmitv"
+        ]
+      },
+      "pp2coord1": {
+        "rpn": 58,
+        "contract": "faf30a5245d5a8342bf9d72c107ce76fd39870977fef13f5f5b74eae3ba34238",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2coord2": {
+        "rpn": 58,
+        "contract": "51bcc46b588ec78f3fa956020fd96436afad9fe75ec080ede325fea1ab3f3f08",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2sum": {
+        "rpn": 362,
+        "contract": "3a206faeadd29bc035f8220656a41eb6cb9a232e5eb5b232921cccbd847402db",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2coord1",
+          "pp2coord2"
+        ]
+      },
+      "pp2cgr": {
+        "rpn": 307,
+        "contract": "b2f59ab5b6530e50b767c00ecc643f23ec3bbd2d5f865d17d6fa50094a4ec42a",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2sum"
+        ]
+      },
+      "pp2normal": {
+        "rpn": 313,
+        "contract": "285fa72522d467e154bd0897daecca7c07ef4503a7270d08c209bf3aac411f94",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2coord1",
+          "pp2coord2",
+          "ppeeeq"
+        ]
+      },
+      "pp2sq": {
+        "rpn": 214,
+        "contract": "0396558200c30418eda56781582967c0dbc396400853957ac483535d7e9547ae",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2expand": {
+        "rpn": 646,
+        "contract": "acf59874b1def2bbae5757ba00622ea4a3ace8edae0ef67f2e111eda8b6ea78b",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2sq"
+        ]
+      },
+      "pp2polar": {
+        "rpn": 1181,
+        "contract": "3f90f78e40e1773921b59927092f7621914cd0fdef647199c49f7a5d817b2d53",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2expand"
+        ]
+      },
+      "pp2bisect": {
+        "rpn": 83,
+        "contract": "4aceeccd3b16e57e5e8cd12a4315399d11b613876f4c875e629e26a5ee478e60",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2cgr",
+          "pp2coord1",
+          "pp2coord2",
+          "pp2polar"
+        ]
+      },
+      "pp2col": {
+        "rpn": 798,
+        "contract": "ed56ecbfbbc6ae6e99eca83d2b51cf430e29d1e2f4cae63e8fd3094d80e243c9",
+        "truncation": "final_stack_size",
+        "calls": [
+          "hcplane",
+          "pp2bisect",
+          "pp2coord1",
+          "pp2coord2",
+          "pp2normal",
+          "ppbt2w"
+        ]
+      },
+      "pp2flatall": {
+        "rpn": 1451,
+        "contract": "2a709db20d1ee8df5b9fb00bd48d61f59506eb243fdf5027320be3b5ed6bd8c5",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2col"
+        ]
+      },
+      "ppflatud": {
+        "rpn": 57,
+        "contract": "a68901bd3f327ba7dd04c68abd9f1261960c020d921e0a752d088c41d392a0cf",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2flatall",
+          "pp2upper",
+          "ppflatg"
+        ]
+      },
+      "ppkleinud": {
+        "rpn": 4332,
+        "contract": "005eedec5002e3086934b768bf83f593c714dbf055f173401b058e741f649cca",
+        "truncation": "final_stack_size",
+        "calls": [
+          "hckleinupper",
+          "pp2str",
+          "ppdiskex",
+          "ppkleing",
+          "ppmdex",
+          "ppmiex"
+        ]
+      },
+      "pp2dim": {
+        "rpn": 233,
+        "contract": "4581754ce18b2aba23a8c25a043ca197e9cb0711beb7d0d27bb1d9cf38c03837",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "ppflat2": {
+        "rpn": 7,
+        "contract": "02360a1fc0685149ef72aff90aba2e18592aee07d2d3652cba8ceefdbec5e453",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2dim",
+          "ppflatg",
+          "ppflatld",
+          "ppflatud"
+        ]
+      },
+      "pp2pos": {
+        "rpn": 91,
+        "contract": "e3df596b441e02c0f2d29fdcb702e47b548960bcd8b28f875b4c2d137bb18b55",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2flatne": {
+        "rpn": 6,
+        "contract": "a1df866af8b3f405896d4944783deb47d177a0ecd257ce9cbabac51719dbd6b1",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2pos",
+          "ppflat2",
+          "ppflatge"
+        ]
+      },
+      "ppklein2": {
+        "rpn": 970,
+        "contract": "338f9c07741e01667264c6a9aac1ba712d039384759699461ff4dea3c8b980fe",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2dim",
+          "ppkleing",
+          "ppkleinld",
+          "ppkleinud"
+        ]
+      },
+      "pp2neg": {
+        "rpn": 96,
+        "contract": "4c866293b31c1861223273b8fb8ea276edec2991837e9924590b59405ff034e8",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2kleinne": {
+        "rpn": 959,
+        "contract": "b0ed0aea072d1b50844ae4cadccee86507382fc60adb49ffe50b5a11f75b1e73",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2neg",
+          "ppklein2",
+          "ppkleinnot"
+        ]
+      },
+      "pp2indep": {
+        "rpn": 37,
+        "contract": "a470e684f6c710802bef344a599bddf27ae0bf7b9cd458ea935b63746ad77719",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2flatne",
+          "pp2kleinne"
+        ]
+      }
+    }
+  }
+}

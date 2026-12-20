@@ -94,6 +94,10 @@ These are results of two implementations and replay. They confer no personal aut
 
 [ff29af08](https://github.com/epistemic-frontier/parallel-postulate/commit/ff29af0806160ede1594a0fa0320bbe4ad6032ee) · [050d9058](https://github.com/epistemic-frontier/parallel-postulate/commit/050d9058d599f8ca7c0c7a7cb3b8e81dba15efe1) · [PR #3](https://github.com/epistemic-frontier/parallel-postulate/pull/3) · [check.py](../tools/check.py) · [compress.py](../tools/compress.py) · [report.json](../evidence/report.json) · [compression.json](../evidence/compression.json) · [check.py](../variants/check.py)
 
+## Two-dimensional application · 21 December 2026
+
+Mingli Yuan requested completion of the dimension axioms using Cayley geometry and ProofScaffold. OpenAI Codex assisted with the two bisector arguments, the conversion to `istrkg3ld`, the Metamath derivations, the replay scripts, the control tests and the bilingual notes. The [application](../variants/dimension-two/README.md) reuses the existing five-point obstruction and the Cayley affine lemmas. The [locked inputs](../variants/dimension-two/lock.json) and [machine checks](../variants/dimension-two/evidence/) document this extension separately from the original handoffs. No new human review is recorded.
+
 ## This record
 
 OpenAI Codex prepared this candidate metadata, compared the source artifacts and ran local checks on 20 December 2026. The request came from Mingli Yuan. This later work is separate from the historical contributions. No approval of this draft by the named contributor is assumed.

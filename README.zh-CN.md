@@ -10,7 +10,7 @@
 
 [`ppflatne`](proofs/flat.mm#L40) 给出另一个见证，即属于 `TarskiG ∩ TarskiGE` 的欧氏平面。[`ppindep`](proofs/total.mm#L266) 将两项结论合在一起，回答了 [set.mm #787 提出的模型分离问题](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392)。
 
-**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L329) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`），维数上界 A9 尚未纳入形式化。
+**结论的范围。** 在[固定版本的 `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) 中，这两个模型证明了 A10 相对于上述中性公理的模型论独立性。本项目没有另行编码形式演算，也没有形式化句法上的不可证性。`df-trkg` 不含两条维数公理。[`ppkleinld`](proofs/dim.mm#L329) 另证圆盘满足维数下界 A8（`TarskiGDim>= 2`）。[二维应用](variants/dimension-two/README.zh-CN.md)补证欧氏平面的 A8 和两个模型的 A9。闭合定理 `pp2indep` 将 A10 的模型分离限制在恰为二维的中性几何中。原有 400 条证明保持不变。
 
 ## 数学要点
 

@@ -1,0 +1,90 @@
+{
+  "inlined_to_selected": true,
+  "locked": [],
+  "before_sha256": "d80b7d7fab3dede70c75187622e3d669785131f3f9eb7b46eab01c7cb0d150dc",
+  "after_sha256": "e752a8978f8d4709ab149c3dc5b50133f6af5cf5ffa38953b75c30d66e3c0007",
+  "endpoint": "pp2indep",
+  "guard": "uniform",
+  "sharing": "logic",
+  "verified": true,
+  "before": {
+    "proofs": 37,
+    "operations": 24915,
+    "live_proofs": 37,
+    "live_operations": 24915
+  },
+  "after": {
+    "proofs": 53,
+    "operations": 22936,
+    "live_proofs": 53,
+    "live_operations": 22936
+  },
+  "operations_delta": -1979,
+  "bytes_delta": -1736,
+  "logical_steps_before": 717,
+  "logical_steps_after": 747,
+  "scanned": 37,
+  "skipped": {},
+  "search": {
+    "hidden_slots": 391,
+    "typed_matches": 792,
+    "supported": 15
+  },
+  "observations": [],
+  "sites": [],
+  "omitted_callers": [],
+  "plans": [
+    {
+      "callers": [],
+      "helpers": 16,
+      "operations_delta": -1979,
+      "unshared_delta": 0
+    }
+  ],
+  "selected": [],
+  "helpers": [
+    "pp2share1",
+    "pp2share2",
+    "pp2share3",
+    "pp2share4",
+    "pp2share5",
+    "pp2share6",
+    "pp2share7",
+    "pp2share8",
+    "pp2share9",
+    "pp2share10",
+    "pp2share11",
+    "pp2share12",
+    "pp2share13",
+    "pp2share14",
+    "pp2share15",
+    "pp2share16"
+  ],
+  "regressions": [],
+  "uniform_risks": [],
+  "edits": [
+    "pp2cgr",
+    "pp2kcol",
+    "pp2polar",
+    "pp2upper",
+    "pp2weight",
+    "ppflatld",
+    "ppflatud",
+    "ppkleinud"
+  ],
+  "endpoint_change": {
+    "height_zero_delta": 0,
+    "work_zero_delta": 0,
+    "operations_delta": 0,
+    "height_regression": null,
+    "work_regression": null,
+    "uses_changed": false,
+    "uses_before": [],
+    "uses_after": [],
+    "uses_delta": [],
+    "axioms_added": [],
+    "axioms_removed": [],
+    "dependencies_added": [],
+    "dependencies_removed": []
+  }
+}

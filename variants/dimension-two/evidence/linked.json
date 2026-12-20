@@ -1,0 +1,28 @@
+{
+  "proofs": 49066,
+  "axioms_and_syntax": 3090,
+  "sha256": "c7235835088cd428d40855d5e7e93833939007b4a145425dbc321551f75621be",
+  "metamath_exe": "pass",
+  "build_order": [
+    "setmm",
+    "parallel-postulate",
+    "cayley-affine",
+    "pp-dimension-two"
+  ],
+  "pins": {
+    "setmm": "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153",
+    "parallel-postulate": "8f1113d8f8e53cc4e2df42ea3021500f0e7a8d253ca6abb63aa00dfc20855e9e",
+    "cayley-affine": "0c10ae939ed08eb3af540afa07988fa59302a68a191324451fe69f0f4e7bb0b7",
+    "pp-dimension-two": "ce34c987918be79bba50fbc2ab4327758a047b8a368eae1225c41d5aa0c6ff14"
+  },
+  "pin_differences": [],
+  "mmverify": "pass",
+  "exact_statements": [
+    "pp2flatne",
+    "pp2indep",
+    "pp2kleinne",
+    "ppflat2",
+    "ppflatld",
+    "ppflatud"
+  ]
+}

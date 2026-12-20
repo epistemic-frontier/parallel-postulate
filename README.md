@@ -10,7 +10,7 @@
 
 [`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L266) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).
 
-**Scope.** The two models establish model-theoretic independence in the [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm). No separate proof calculus or syntactic unprovability claim is formalized. `df-trkg` omits both dimension axioms. [`ppkleinld`](proofs/dim.mm#L329) proves the lower bound A8 (`TarskiGDim>= 2`) for the disk. The upper bound A9 remains outside the formalization.
+**Scope.** The two models establish model-theoretic independence in the [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm). No separate proof calculus or syntactic unprovability claim is formalized. `df-trkg` omits both dimension axioms. [`ppkleinld`](proofs/dim.mm#L329) proves the lower bound A8 (`TarskiGDim>= 2`) for the disk. The separate [two-dimensional application](variants/dimension-two/README.md) proves A8 for the Euclidean plane and A9 for both models. Its closed theorem `pp2indep` separates A10 within the two-dimensional class. The original 400-proof package is unchanged.
 
 ## Mathematical Highlights
 
