@@ -1,0 +1,39 @@
+{
+  "snapshots": {
+    "parallel-postulate": "c7a1f8cf10c6735913da14b5788339ab6c6b9969",
+    "hyperbolic-cayley-model": "112ef47815fa313dfb0d7736d72896fa83c57c2d",
+    "proof-scaffold-authoring": "61658a67a551b000290444dac99c9465c1ed62d5",
+    "proof-scaffold-package": "e1a59c2d5e677a918efcdc25993114df4a018fbd",
+    "metamath-exe": "580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+    "set.mm": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
+  },
+  "sha256": {
+    "disk": "7f291c19894323710e359d1ae44174e44b7065dc3534f97854624da03e04d902",
+    "original": "6a36f9f475b6702b33cf6b4c24f1909c7b248b0320ef3f77b9b48f6ded09b367",
+    "cayley": "47f8ab13961263ec998c3ebc577a9dcef8764cc07e2f7e35580199aae8941559",
+    "application": "1f0cd67476be0e1e850ca6e6ad7e8340621fa71286b02134d2f7785ac1f34b60",
+    "affine-order.mm": "241db0d290f8bf64a4e2c694faf4c5ea13c318550c8ee0972a77b1b8d21d5f51",
+    "bisectors.mm": "030b91ec7ee757af70514e2a9038739e7db4e14850e0312e6d255d42cc980377",
+    "affine": "eb336747879cdafee970e26228b7b4c83590b8eeba150eb053b5889909dc88f0",
+    "direct": "c1ad99170c68ba32ee478488b021eebea7d454fbcce7402742e2da1d8a09e467",
+    "ray": "968b90ccf6435b567d353394c543771db121fd9dbee2f5cb145ef39f490ea528"
+  },
+  "routes": {
+    "direct": {
+      "imports": 411,
+      "added": 37,
+      "rpn": 24915
+    },
+    "ray": {
+      "imports": 561,
+      "added": 24,
+      "rpn": 19264
+    }
+  },
+  "packages": {
+    "setmm": "0bb0d48597ef21fe52ee35ff4ffe571247a184d84060e8fac7698a76ad417153",
+    "parallel-postulate": "8f1113d8f8e53cc4e2df42ea3021500f0e7a8d253ca6abb63aa00dfc20855e9e",
+    "cayley-affine": "0c10ae939ed08eb3af540afa07988fa59302a68a191324451fe69f0f4e7bb0b7",
+    "pp-dimension-two": "ce34c987918be79bba50fbc2ab4327758a047b8a368eae1225c41d5aa0c6ff14"
+  }
+}

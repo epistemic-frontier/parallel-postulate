@@ -11,6 +11,8 @@ The seven proofs live in the [Cayley application](https://github.com/epistemic-f
 
 These are separate builds. The standalone proof and the original normal RPN development each contain labels shared with the packaged proof. Do not load them together. The one-step interface test is excluded from the table. Storage figures measure decoded proof steps in the original representations.
 
+For the stronger endpoint `pp2indep` use the [separate two-dimensional application](dimension-two/README.md). Its proof counts are outside this table. [二维应用](dimension-two/README.zh-CN.md)另行验证两个模型的 A8 与 A9。
+
 ## Check both routes
 
 Use Python 3.11 or later, [ProofScaffold 0.1.0](https://github.com/epistemic-frontier/proof-scaffold/tree/e1a59c2d5e677a918efcdc25993114df4a018fbd), and the pinned set.mm and Metamath executable from the [project replay](../tools/replay.sh). From this repository root, point `CAYLEY` at a checkout containing the optional application. The two source trees need no particular relative layout.

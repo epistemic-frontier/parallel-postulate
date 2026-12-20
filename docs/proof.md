@@ -112,4 +112,4 @@ The three essential hypotheses of `ppmodel` specify the carrier, congruence test
 
 ## Scope
 
-A11 quantifies over power sets, so it includes every subset. The upper dimension axiom A9, equality of the entire atomic diagrams on the marked points, the sharp threshold for general parameters, the integral orbit and the general ordered-field results remain outside this formalization. The two manuscripts and their reserved identifiers are listed in the [README](../README.md).
+A11 quantifies over power sets, so it includes every subset. The [two-dimensional application](../variants/dimension-two/README.md) proves A8 and A9 for both structures and concludes with `pp2indep`. Equality of the entire atomic diagrams on the marked points, the sharp threshold for general parameters, the integral orbit and the general ordered-field results remain outside this formalization. The two manuscripts and their reserved identifiers are listed in the [README](../README.md).

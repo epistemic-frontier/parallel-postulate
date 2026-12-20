@@ -1,0 +1,416 @@
+{
+  "route": "direct",
+  "extension_sha256": "af7f9342a491dbf1db6a1c359b000c0f49c6fc6e92e514d41668eee684925c13",
+  "full": {
+    "proofs": 49066,
+    "axioms_and_syntax": 3090,
+    "sha256": "d80b7d7fab3dede70c75187622e3d669785131f3f9eb7b46eab01c7cb0d150dc",
+    "metamath_exe": "pass"
+  },
+  "before_mathboxes": {
+    "proofs": 31792,
+    "axioms_and_syntax": 1865,
+    "sha256": "b0cb134005de6bca1fef3b19d17d77028ad8fedeea0615e1cc41ce2082ca0ca4",
+    "metamath_exe": "pass"
+  },
+  "mutations_rejected": [
+    "pp2kcol",
+    "pp2col",
+    "ppflatud",
+    "pp2indep"
+  ],
+  "scaffold": {
+    "mmverify": "pass",
+    "proofsession_accepted": 37,
+    "truncated_rejected": 37,
+    "new_axioms": 0,
+    "disk_sha256": "7f291c19894323710e359d1ae44174e44b7065dc3534f97854624da03e04d902",
+    "closed": {
+      "ppflatld": "( EEG ` 2 ) TarskiGDim>= 2",
+      "ppflatud": "-. ( EEG ` 2 ) TarskiGDim>= 3",
+      "ppflat2": "( EEG ` 2 ) e. ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) )",
+      "pp2flatne": "( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) i^i TarskiGE ) =/= (/)",
+      "pp2kleinne": "( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) \\ TarskiGE ) =/= (/)",
+      "pp2indep": "( ( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) i^i TarskiGE ) =/= (/) /\\ ( ( ( TarskiG i^i ( `' TarskiGDim>= \" { 2 } ) ) \\ ( `' TarskiGDim>= \" { 3 } ) ) \\ TarskiGE ) =/= (/) )"
+    },
+    "live_extension_proofs": 402,
+    "ax_labels": [
+      "ax-1",
+      "ax-10",
+      "ax-11",
+      "ax-12",
+      "ax-13",
+      "ax-1cn",
+      "ax-1ne0",
+      "ax-1rid",
+      "ax-2",
+      "ax-3",
+      "ax-4",
+      "ax-5",
+      "ax-6",
+      "ax-7",
+      "ax-8",
+      "ax-9",
+      "ax-addass",
+      "ax-addcl",
+      "ax-addrcl",
+      "ax-cnex",
+      "ax-cnre",
+      "ax-distr",
+      "ax-ext",
+      "ax-gen",
+      "ax-i2m1",
+      "ax-icn",
+      "ax-inf2",
+      "ax-mp",
+      "ax-mulass",
+      "ax-mulcl",
+      "ax-mulcom",
+      "ax-mulrcl",
+      "ax-nul",
+      "ax-pow",
+      "ax-pr",
+      "ax-pre-ltadd",
+      "ax-pre-lttri",
+      "ax-pre-lttrn",
+      "ax-pre-mulgt0",
+      "ax-pre-sup",
+      "ax-rep",
+      "ax-resscn",
+      "ax-rnegex",
+      "ax-rrecex",
+      "ax-sep",
+      "ax-un"
+    ],
+    "new_proofs": {
+      "ppflatld": {
+        "rpn": 1905,
+        "contract": "f6ebb558b7d604735b487b21e66f5e098f018c8af68b48b710321892c693c880",
+        "truncation": "final_stack_size",
+        "calls": [
+          "ppflatg"
+        ]
+      },
+      "pp2upper": {
+        "rpn": 5058,
+        "contract": "d72a5888be80007a409f3f5748a8382da57307db9644e5bd2a0b6757fff2b688",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2str": {
+        "rpn": 42,
+        "contract": "d29748eda65ef64a795f9447b034cc441a245099d532fbe72aa30728e8f0649d",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2upper",
+          "ppmbase",
+          "ppmdist",
+          "ppmitv"
+        ]
+      },
+      "pp2coord1": {
+        "rpn": 58,
+        "contract": "faf30a5245d5a8342bf9d72c107ce76fd39870977fef13f5f5b74eae3ba34238",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2coord2": {
+        "rpn": 58,
+        "contract": "51bcc46b588ec78f3fa956020fd96436afad9fe75ec080ede325fea1ab3f3f08",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2sum": {
+        "rpn": 362,
+        "contract": "3a206faeadd29bc035f8220656a41eb6cb9a232e5eb5b232921cccbd847402db",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2coord1",
+          "pp2coord2"
+        ]
+      },
+      "pp2cgr": {
+        "rpn": 307,
+        "contract": "b2f59ab5b6530e50b767c00ecc643f23ec3bbd2d5f865d17d6fa50094a4ec42a",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2sum"
+        ]
+      },
+      "pp2normal": {
+        "rpn": 313,
+        "contract": "285fa72522d467e154bd0897daecca7c07ef4503a7270d08c209bf3aac411f94",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2coord1",
+          "pp2coord2",
+          "ppeeeq"
+        ]
+      },
+      "pp2sq": {
+        "rpn": 214,
+        "contract": "0396558200c30418eda56781582967c0dbc396400853957ac483535d7e9547ae",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2expand": {
+        "rpn": 646,
+        "contract": "acf59874b1def2bbae5757ba00622ea4a3ace8edae0ef67f2e111eda8b6ea78b",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2sq"
+        ]
+      },
+      "pp2polar": {
+        "rpn": 1181,
+        "contract": "3f90f78e40e1773921b59927092f7621914cd0fdef647199c49f7a5d817b2d53",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2expand"
+        ]
+      },
+      "pp2bisect": {
+        "rpn": 83,
+        "contract": "4aceeccd3b16e57e5e8cd12a4315399d11b613876f4c875e629e26a5ee478e60",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2cgr",
+          "pp2coord1",
+          "pp2coord2",
+          "pp2polar"
+        ]
+      },
+      "pp2col": {
+        "rpn": 798,
+        "contract": "ed56ecbfbbc6ae6e99eca83d2b51cf430e29d1e2f4cae63e8fd3094d80e243c9",
+        "truncation": "final_stack_size",
+        "calls": [
+          "hcplane",
+          "pp2bisect",
+          "pp2coord1",
+          "pp2coord2",
+          "pp2normal",
+          "ppbt2w"
+        ]
+      },
+      "pp2flatall": {
+        "rpn": 1451,
+        "contract": "2a709db20d1ee8df5b9fb00bd48d61f59506eb243fdf5027320be3b5ed6bd8c5",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2col"
+        ]
+      },
+      "ppflatud": {
+        "rpn": 57,
+        "contract": "a68901bd3f327ba7dd04c68abd9f1261960c020d921e0a752d088c41d392a0cf",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2flatall",
+          "pp2upper",
+          "ppflatg"
+        ]
+      },
+      "pp2cross": {
+        "rpn": 224,
+        "contract": "16673205fea48416301bccb0a824e751ebaef608edcf91529799d0b4df408f99",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2weight": {
+        "rpn": 256,
+        "contract": "4df1ceb878cfc9cadd6033c3f71cfadf4e4ce8e2bc87bcfb47676ea8a5b96aff",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2klaw": {
+        "rpn": 190,
+        "contract": "d41b4317230088d4627878ab0238b00a15ba89ea85a2c88994a06f773d75946c",
+        "truncation": "final_stack_size",
+        "calls": [
+          "hclinear",
+          "pp2weight"
+        ]
+      },
+      "pp2kheight": {
+        "rpn": 188,
+        "contract": "c425f3db5178e606493e58b61f89aff3892cf603f4c90ab3a683a068b624e4b4",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2kcancel": {
+        "rpn": 56,
+        "contract": "1224729d1c3b831bb0e7d0034095e73cbad48a9e490c8d0a388927345d1e7d7f",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2kzero": {
+        "rpn": 184,
+        "contract": "d54e111cc6cb3c8c8a4dcc3f294071cf118e91bd21573ddf65a2553d69558498",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2kcancel",
+          "pp2kheight"
+        ]
+      },
+      "pp2ksqrt": {
+        "rpn": 377,
+        "contract": "56fe9feeeb64ab38389f71a60a919cd5f807b10ed74cf54150c54252d2cabd3e",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2cross",
+          "ppdisknred",
+          "pplifthpos",
+          "pplifthre",
+          "ppliftquot"
+        ]
+      },
+      "pp2kline": {
+        "rpn": 147,
+        "contract": "b265418a44107be2f6ebeafd4ecfff91f6326ec74ee35375c137bb18a9eac564",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2klaw",
+          "pp2ksqrt",
+          "ppdisk1red",
+          "ppdisk2red",
+          "pplifthre"
+        ]
+      },
+      "pp2knz": {
+        "rpn": 543,
+        "contract": "fefdcb00b6747e3c6320aed5b1d626112d0c2dc261980739282792fa6e47e751",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2kzero"
+        ]
+      },
+      "pp2knormal": {
+        "rpn": 290,
+        "contract": "58860bcc5df95b1c8ce64fb18d8947dbec7c12f516cbced2e51f4d195694c7bc",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2knz",
+          "ppdisk1red",
+          "ppdisk2red",
+          "ppdiskpaird",
+          "pplifthpos",
+          "pplifthre"
+        ]
+      },
+      "pp2kitv": {
+        "rpn": 67,
+        "contract": "e0c073be50acad7d3674fbf3608a3f94c1329769a69eab1a3b7607bc72ff3c85",
+        "truncation": "final_stack_size",
+        "calls": [
+          "ppitv"
+        ]
+      },
+      "pp2kcol": {
+        "rpn": 1490,
+        "contract": "028caeddeb43a72cf56828bb129119edcace94df3883e0de0558642c59fd4e89",
+        "truncation": "final_stack_size",
+        "calls": [
+          "hcplane",
+          "pp2kitv",
+          "pp2kline",
+          "pp2knormal",
+          "ppdisk1red",
+          "ppdisk2red",
+          "ppdiskex",
+          "pplifthre"
+        ]
+      },
+      "pp2kall": {
+        "rpn": 986,
+        "contract": "97c6d12ca26a2407d5d4109fdcb770ffacebc3c10a8f2614eeef0360dba792d7",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2kcol"
+        ]
+      },
+      "ppkleinud": {
+        "rpn": 4985,
+        "contract": "005eedec5002e3086934b768bf83f593c714dbf055f173401b058e741f649cca",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2kall",
+          "pp2str",
+          "ppdiskex",
+          "ppkleing",
+          "ppmdex",
+          "ppmiex"
+        ]
+      },
+      "pp2dim": {
+        "rpn": 233,
+        "contract": "4581754ce18b2aba23a8c25a043ca197e9cb0711beb7d0d27bb1d9cf38c03837",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "ppflat2": {
+        "rpn": 7,
+        "contract": "02360a1fc0685149ef72aff90aba2e18592aee07d2d3652cba8ceefdbec5e453",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2dim",
+          "ppflatg",
+          "ppflatld",
+          "ppflatud"
+        ]
+      },
+      "pp2pos": {
+        "rpn": 91,
+        "contract": "e3df596b441e02c0f2d29fdcb702e47b548960bcd8b28f875b4c2d137bb18b55",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2flatne": {
+        "rpn": 6,
+        "contract": "a1df866af8b3f405896d4944783deb47d177a0ecd257ce9cbabac51719dbd6b1",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2pos",
+          "ppflat2",
+          "ppflatge"
+        ]
+      },
+      "ppklein2": {
+        "rpn": 970,
+        "contract": "338f9c07741e01667264c6a9aac1ba712d039384759699461ff4dea3c8b980fe",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2dim",
+          "ppkleing",
+          "ppkleinld",
+          "ppkleinud"
+        ]
+      },
+      "pp2neg": {
+        "rpn": 96,
+        "contract": "4c866293b31c1861223273b8fb8ea276edec2991837e9924590b59405ff034e8",
+        "truncation": "final_stack_size",
+        "calls": []
+      },
+      "pp2kleinne": {
+        "rpn": 959,
+        "contract": "b0ed0aea072d1b50844ae4cadccee86507382fc60adb49ffe50b5a11f75b1e73",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2neg",
+          "ppklein2",
+          "ppkleinnot"
+        ]
+      },
+      "pp2indep": {
+        "rpn": 37,
+        "contract": "a470e684f6c710802bef344a599bddf27ae0bf7b9cd458ea935b63746ad77719",
+        "truncation": "final_stack_size",
+        "calls": [
+          "pp2flatne",
+          "pp2kleinne"
+        ]
+      }
+    }
+  }
+}

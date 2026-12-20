@@ -4,15 +4,26 @@
 
 [Citation](CITATION.cff) · [Authorship and provenance](AUTHORSHIP_AND_PROVENANCE.md) · [AI contributions](docs/AI_ATTRIBUTION.md)
 
-[Package import and compact proof](variants/README.md) · The optional seven-proof application now lives in the Cayley repository. The [test consumer](variants/consumer/check.mm) imports its closed theorem in one step.
+[**`pp2indep`**](variants/dimension-two/separation.mm#L231) proves model-theoretic independence of Euclid’s axiom A10 in **two-dimensional neutral geometry with full continuity**. Five points in the real Beltrami–Klein disk witness the failure of A10. The Euclidean plane satisfies A10. Both models satisfy the dimension axioms A8 and A9.
 
-[**`ppnegative`**](proofs/total.mm#L214) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅`. Five points witness the failure of Euclid’s axiom A10 in the real Beltrami–Klein disk. The entire disk satisfies the neutral axioms of [`df-trkg`](https://us.metamath.org/mpeuni/df-trkg.html), including full continuity.
+| Model | A8 · Lower dimension | A9 · Upper dimension | A10 · Euclid’s axiom |
+|---|---|---|---|
+| Euclidean plane | [`ppflatld`](variants/dimension-two/common.mm#L5) | [`ppflatud`](variants/dimension-two/common.mm#L853) | [Holds · `ppflatge`](proofs/flat.mm#L25) |
+| Klein disk of radius 3 | [`ppkleinld`](proofs/dim.mm#L329) | [`ppkleinud`](variants/dimension-two/klein.mm#L661) | [Fails · `ppkleinnot`](proofs/klein.mm#L67) |
 
-[`ppflatne`](proofs/flat.mm#L40) gives the other witness, the Euclidean plane, in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L266) combines the two results, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392).
+The [two-dimensional application](variants/dimension-two/README.md) restricts `TarskiG` to structures satisfying `TarskiGDim>= 2` and failing `TarskiGDim>= 3`. The [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm) defines `TarskiG` independently of these two conditions. The closed theorem exhibits a model on each side of A10. No separate proof calculus or syntactic unprovability claim is formalized.
 
-**Scope.** The two models establish model-theoretic independence in the [pinned `set.mm`](https://github.com/metamath/set.mm/blob/4117c0ced28d4395f52d6f28021dbd4e7ee37e20/set.mm). No separate proof calculus or syntactic unprovability claim is formalized. `df-trkg` omits both dimension axioms. [`ppkleinld`](proofs/dim.mm#L329) proves the lower bound A8 (`TarskiGDim>= 2`) for the disk. The upper bound A9 remains outside the formalization.
+**Original result.** [`ppnegative`](proofs/total.mm#L214) proves `⊢ (TarskiG ∖ TarskiGE) ≠ ∅` and [`ppflatne`](proofs/flat.mm#L40) gives a witness in `TarskiG ∩ TarskiGE`. [`ppindep`](proofs/total.mm#L266) combines them, answering the [model-separation question in set.mm #787](https://github.com/metamath/set.mm/issues/787#issuecomment-1374552392). The original 400-proof package and the [seven-proof application and compact proof](variants/README.md) retain their existing interfaces. The [test consumer](variants/consumer/check.mm) imports `ppindep` in one step.
 
 ## Mathematical Highlights
+
+**Why A9 holds.** For distinct sites $U,V$, all points equidistant from them lie on a single line. In the disk put $h_X=\sqrt{9-\|X\|^2}$. Taking positive square roots in the Cayley congruence test gives [the affine equation](variants/dimension-two/klein.mm#L249)
+
+$$
+X\cdot(h_V U-h_U V)=9(h_V-h_U).
+$$
+
+If the normal vanished, any solution would force $h_U=h_V>0$ and hence $U=V$. In the plane, [polarization](variants/dimension-two/common.mm#L597) gives the normal $U-V$. In both cases one of any three equidistant points lies between the other two, including coincident points. [`pp2upper`](variants/dimension-two/common.mm#L132) rules out a dimension-three witness.
 
 **Stronger-than-first-order continuity.** A11 in [`df-trkgb`](https://us.metamath.org/mpeuni/df-trkgb.html) quantifies over all pairs of subsets of the point set (`~P p`). This is full second-order Dedekind continuity expressed in set theory. It implies every instance of [Tarski’s first-order schema](https://www.corelab.ntua.gr/studygroup/Tarski_ElGeom.pdf) for definable sets. The converse fails even for the plane over the real algebraic numbers, where the cut at $\pi$ has no separator. The disk [satisfies A11](proofs/dcont.mm#L26-L27) and still violates A10.
 
@@ -30,7 +41,7 @@ $$
 
 ## Reviewer's Map & Scope
 
-**Machine verification.** The reference verifier [`metamath-exe`](sources.json) checked all 400 new theorems (116,317 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
+**Original package.** The reference verifier [`metamath-exe`](sources.json) checked all 400 theorems (116,317 normal RPN proof tokens) against the pinned database. The extension adds no `$a` statements, constants or variables. The [report](evidence/report.json) records the three closed conclusions, their empty mandatory frames and their axiom dependencies.
 
 **Proof sharing.** All 381 theorem statements and mandatory frames from `0b88d88` are preserved, as are the six handoff proofs. The total falls by 1,527 tokens after charging all 19 new lemmas. The 354 proofs reachable from `ppindep` cost 105,286 tokens.
 
@@ -51,6 +62,7 @@ If you accept the `ppmodel` interface, the 11,735 tokens for `ppantistruct` cove
 
 | Documentation | English | 简体中文 |
 |---|---|---|
+| Dimension axioms and model separation | [Dimension two](variants/dimension-two/README.md) | [二维证明](variants/dimension-two/README.zh-CN.md) |
 | Geometry and theorem map | [Proof guide](docs/proof.md) | [证明导读](docs/proof.zh-CN.md) |
 | ProofScaffold and verification | [Collaboration and replay](docs/collaboration.md) | [协作与重放](docs/collaboration.zh-CN.md) |
 
@@ -75,7 +87,7 @@ skfd index build parallel-postulate
 
 [pyproject.toml](pyproject.toml) declares the [entry](package.mm), direct imports and expected payload hashes. `uv build` also produces a wheel for `skfd install`. The entry follows the 61 modules in `proofs/order`. This build checks 49,018 theorems including the 48,618 upstream proofs. Run `python3 tools/package.py --write` to regenerate the package sources after reviewing a change. Keep the archived sources and evidence for the original replay unchanged.
 
-## Replay
+## Replay the original package
 
 With Python 3.11+, Git, Bash and a C compiler, run the following from this repository. This route fetches the exact source revisions in [sources.json](sources.json). The separate verification archive includes offline dependencies and a top-level `verify.sh`.
 
@@ -95,7 +107,17 @@ cd build
 
 [proofs/order](proofs/order) is the ordered manifest. Concatenating the pinned database and exactly those fragments with a newline between adjacent files produces `build/parallel.mm`. The normal RPN files are the proof sources. No proof search, agent access or generated proof oracle is needed for replay.
 
-## Compressed replay
+## Replay the dimension axioms
+
+After `bash tools/replay.sh`, set `CAYLEY` to the root of the [pinned Cayley checkout](https://github.com/epistemic-frontier/hyperbolic-cayley-model/tree/112ef47815fa313dfb0d7736d72896fa83c57c2d). From the repository root, check the direct proof of `pp2indep` with Metamath C.
+
+```sh
+python3 variants/dimension-two/check.py build/deps/set.mm/set.mm "$CAYLEY" build/metamath --quick
+```
+
+The [direct proof](variants/dimension-two/evidence/direct.json) adds 11 Cayley lemmas and 37 proofs to the original 400. It verifies 49,066 proofs in total, or 31,792 before user mathboxes. The [positive-ray proof](variants/dimension-two/evidence/ray.json) uses the full Cayley package and verifies 49,203 proofs in a separate database. Both full builds pass ProofScaffold’s `mmverify` and Metamath C with no new axioms. See the [ProofScaffold commands](variants/dimension-two/README.md#reproduce-from-source) for both builds, regeneration, and the compressed link.
+
+## Compressed replay of the original package
 
 Run `bash tools/replay.sh --compressed` from the repository root. This first repeats the original audit, then fetches a separate [pinned](sources.json) ProofScaffold 0.1.0 checkout. The [encoder](tools/compress.py) changes only the text between `$=` and `$.` in project proofs. It decodes the result and matches every ordered RPN label for all 400 statements. The original proof files and verification records remain the source of truth.
 
