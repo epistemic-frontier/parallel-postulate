@@ -1,0 +1,7 @@
+# Experimental trace only. No deprecation of ppf1fd is intended.
+version = 1
+
+[[rule]]
+id = "demo-ppf1fd"
+kind = "avoid-call"
+value = "ppf1fd"

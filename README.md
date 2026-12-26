@@ -86,7 +86,7 @@ skfd verify parallel-postulate --level 1 --compressed
 skfd index build parallel-postulate
 ```
 
-The wheel includes `skfd-lint.toml` when present. Its rules advise downstream packages during `lint --review`. Adding or changing this file changes the payload hash, so consumers must update their pins.
+The wheel includes `skfd-lint.toml` when present. Its rules advise downstream packages during `lint --review`. Adding or changing this file changes the payload hash, so consumers must update their pins. This branch uses [a demonstration rule](skfd-lint.toml) to trace calls to `ppf1fd` in the Riemann mapping package. **`ppf1fd` remains supported.**
 
 The [A9 replay](variants/dimension-two/link.py) uses the [original package manifest](variants/dimension-two/parallel-postulate.toml) pinned to ProofScaffold 0.1.0. It checks the same proof files against the archived hashes.
 

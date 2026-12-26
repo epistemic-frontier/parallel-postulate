@@ -86,7 +86,7 @@ skfd verify parallel-postulate --level 1 --compressed
 skfd index build parallel-postulate
 ```
 
-若根目录有 `skfd-lint.toml`，构建 wheel 时会一并打包。下游包运行 `lint --review` 时会收到相应提示。新增或修改规则文件会改变包的内容摘要，下游需同步更新锁定值。
+若根目录有 `skfd-lint.toml`，构建 wheel 时会一并打包。下游包运行 `lint --review` 时会收到相应提示。新增或修改规则文件会改变包的内容摘要，下游需同步更新锁定值。本分支用[演示规则](skfd-lint.toml)追踪黎曼映射包对 `ppf1fd` 的调用。**`ppf1fd` 仍受支持。**
 
 [A9 重放](variants/dimension-two/link.py)沿用固定 ProofScaffold 0.1.0 的[原始包声明](variants/dimension-two/parallel-postulate.toml)，按存档摘要核对同一组证明文件。
 
