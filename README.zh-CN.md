@@ -72,7 +72,7 @@ $$
 
 本包直接引用固定的 `setmm`，导出 400 条定理，包括 `ppindep` 和从单射推出映射的 [`ppf1fd`](proofs/compat.mm)。[黎曼映射定理包](https://github.com/epistemic-frontier/riemann-mapping-theorem)在四处复用后者。依赖保持单向。
 
-使用 ProofScaffold 0.1.0，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。
+使用 ProofScaffold 0.3.1，将[指定版本的数据库](sources.json)保存为 `../set.mm`。从仓库根目录运行，选用新的安装目录。
 
 ```sh
 export SKFD_PATH="$PWD/.skfd-packages"
@@ -80,10 +80,15 @@ skfd install ../set.mm --name setmm --foundation
 python3 tools/package.py
 skfd install .
 skfd lint parallel-postulate
+skfd lint --review --json parallel-postulate
 skfd format --check .
 skfd verify parallel-postulate --level 1 --compressed
 skfd index build parallel-postulate
 ```
+
+若根目录有 `skfd-lint.toml`，构建 wheel 时会一并打包。下游包运行 `lint --review` 时会收到相应提示。新增或修改规则文件会改变包的内容摘要，下游需同步更新锁定值。
+
+[A9 重放](variants/dimension-two/link.py)沿用固定 ProofScaffold 0.1.0 的[原始包声明](variants/dimension-two/parallel-postulate.toml)，按存档摘要核对同一组证明文件。
 
 [pyproject.toml](pyproject.toml) 声明[入口](package.mm)、直接依赖和所需的内容摘要。`uv build` 可生成供 `skfd install` 使用的 wheel。入口按 `proofs/order` 依次引入 61 个模块。与上游 48,618 条证明合卷后，共验证 49,018 条。 修改后可用 `python3 tools/package.py --write` 重新生成入口及包文件。原始证明和验收记录另行保留，仍可按下节独立重放。
 

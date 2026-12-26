@@ -72,7 +72,7 @@ This installs the 400-proof distribution. The [seven-proof application](variants
 
 This native proof package imports the pinned `setmm` foundation. Its 400 theorems include `ppindep` and [`ppf1fd`](proofs/compat.mm), a deduction that an injection is a function. The [Riemann mapping package](https://github.com/epistemic-frontier/riemann-mapping-theorem) uses the latter in four proofs. The geometry package has no reverse dependency.
 
-Use ProofScaffold 0.1.0 with the [pinned database](sources.json) saved as `../set.mm`. Run from this checkout using a fresh proof path.
+Use ProofScaffold 0.3.1 with the [pinned database](sources.json) saved as `../set.mm`. Run from this checkout using a fresh proof path.
 
 ```sh
 export SKFD_PATH="$PWD/.skfd-packages"
@@ -80,10 +80,15 @@ skfd install ../set.mm --name setmm --foundation
 python3 tools/package.py
 skfd install .
 skfd lint parallel-postulate
+skfd lint --review --json parallel-postulate
 skfd format --check .
 skfd verify parallel-postulate --level 1 --compressed
 skfd index build parallel-postulate
 ```
+
+The wheel includes `skfd-lint.toml` when present. Its rules advise downstream packages during `lint --review`. Adding or changing this file changes the payload hash, so consumers must update their pins.
+
+The [A9 replay](variants/dimension-two/link.py) uses the [original package manifest](variants/dimension-two/parallel-postulate.toml) pinned to ProofScaffold 0.1.0. It checks the same proof files against the archived hashes.
 
 [pyproject.toml](pyproject.toml) declares the [entry](package.mm), direct imports and expected payload hashes. `uv build` also produces a wheel for `skfd install`. The entry follows the 61 modules in `proofs/order`. This build checks 49,018 theorems including the 48,618 upstream proofs. Run `python3 tools/package.py --write` to regenerate the package sources after reviewing a change. Keep the archived sources and evidence for the original replay unchanged.
 

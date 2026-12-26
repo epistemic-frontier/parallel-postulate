@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,13 @@ def link(database, cayley, exe, work):
     require(digest(database.read_bytes()) == PIN["sha256"], "wrong set.mm")
     (work / ".skfd").write_text('active = ["python"]\n[verifiers.python]\ncommand = '
                                  +json.dumps(sys.executable)+'\nargs = ["-m", "skfd.verifier.mmverify"]\n')
+    # Replay the provider manifest from lock.json's parallel-postulate snapshot.
+    # The current wheel can require a newer tool and ship optional review rules.
+    provider = work / "parallel-postulate"
+    provider.mkdir()
+    shutil.copyfile(HERE / "parallel-postulate.toml", provider / "pyproject.toml")
+    shutil.copyfile(ROOT / "package.mm", provider / "package.mm")
+    shutil.copytree(ROOT / "proofs", provider / "proofs")
     src = work / "affine"
     src.mkdir()
     (src / "package.mm").write_bytes(affine(cayley))
@@ -32,7 +40,7 @@ def link(database, cayley, exe, work):
         '[tool.skfd.dependency-sha256]\n'
         + "".join(f'{k} = "{pins[k]}"\n' for k in ("setmm","parallel-postulate")))
     names = ["setmm","parallel-postulate","cayley-affine","pp-dimension-two"]
-    for i,(name,path) in enumerate(zip(names,[database,ROOT,src,HERE],strict=True)):
+    for i,(name,path) in enumerate(zip(names,[database,provider,src,HERE],strict=True)):
         flags = ["--name","setmm","--foundation"] if i == 0 else []
         unit = json.loads(skfd("install",path.resolve(),"--sha256",pins[name],*flags))
         require(unit["name"] == name and unit["sha256"] == pins[name] and
